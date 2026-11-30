@@ -29,17 +29,17 @@
       "range": 0.06
     },
     "dxy": {
-      "close": 104.21,
-      "change": 0.2,
-      "change_pct": 0.19,
+      "close": 104.22,
+      "change": 0.21,
+      "change_pct": 0.2,
       "high": 104.26,
       "low": 103.99,
       "range": 0.27
     },
     "usdtwd": {
-      "close": 32.93,
-      "change": 0.01,
-      "change_pct": 0.03,
+      "close": 32.92,
+      "change": 0.0,
+      "change_pct": 0.0,
       "high": 33.01,
       "low": 32.9,
       "range": 0.11
@@ -150,17 +150,17 @@
       "taiex": 11.7
     }
   ],
-  "updated_at": "2026年11月30日 16:10",
+  "updated_at": "2026年11月30日 17:51",
   "news": [
-    {
-      "title": "【盤前焦點】美股期貨勁揚 法人：台股選後拚重返4萬點12月波動收斂股市",
-      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPMVlSYnVJQ2JaeWxGSU1NSUNzeE5ZLTIwcFhuMWVfSktlR1lUckxvampYbnRGSTltdFlLZ2Q2MWZPaFlnRlZJT3VNNGhiSVVPZkp5bUZ1LU9qZ0lZZU5kaXFycnVRcjExcmlvRGhSTDMxTlVjYjRGRExXdklKRF9PTzFvRTdxTmhGMTh4UVZGMFRLVkhZblpYNVBqWS1LVWl5bnViMFI5VlVka2U4NHAxOC03S1NBekh5MDNTSDhqdm5uelg1RVZNeVVSZU1oMklEZVlvbmJwWkdPbXFFTndHeW1aSThTcjhUSHpNaV81TnI2bVA5RFI4bDNKSUhGNzktdlV4V0hoWEZhUEpSQVpRZWNzWGxKT0QyajhHUHhSRGxCVF9yekZXdllsekx5aG8ySE5BeDVHdWxiU244N1VxVmJvcEoyenhBc002U0RGeS00OFhPUXlwZnViWXQ3MTlKd1lBaHNUaHNSMmtGbWxKTXhQcHg3b2w2cmVWZllwSkpYbkN6RTlTaGFDalBPTlhNRHNFbGRuSU12dlk?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 00:41:53 GMT"
-    },
     {
       "title": "外資今年大賣台股3.5兆！阮慕驊曝台積電、0050占9成：留意2008劇本股市",
       "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPMjA1cUtsdkQwemZRYWRIeWpDLXFNMk9DSWxQREJzRWtubW9fYnV2ckhCWFcyZWd1TEFIeExMd3l3dWYtSkw2VXdjUkFESXdrRnBaa0Z4UGEwTGlyLW1hR0t2ckpCc1FpSjNhVDlkYXBUOHdHUW90WDNYUWdKN3ZXTGstUGc3RFJQNnVob1F4dDZrNUw0em9rZ3B5czFhZFFLRkJCWVZoOS1jMi1KMk5zMVlGUzBmaXZCWjdFWHN6THg3anE1WFk5VTZjT0pJTTRhTXNqQTZTemVYVm14X3JkMmF5NmMzX0habUFYNHlzbkZLV0tfd2UtSEdPeFhZb0prYWE4TGZXNjRyWWdORzA1b2ltQWdJZzZnOTd4dlFGeVI2LVVYRUZCUW8tb0t5VmFmdG1STjBTU3B5QTJ1ZlI3YURuMmhhZkhVTVp6bVNDWl9Rck9IV01fTlhucWJBbnhhODJ1WnRvSUlmdFU3SGxrXzV4YWI0V1k?oc=5",
       "pubDate": "Sun, 29 Nov 2026 14:28:29 GMT"
+    },
+    {
+      "title": "【盤前焦點】美股期貨勁揚 法人：台股選後拚重返4萬點12月波動收斂股市",
+      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPMVlSYnVJQ2JaeWxGSU1NSUNzeE5ZLTIwcFhuMWVfSktlR1lUckxvampYbnRGSTltdFlLZ2Q2MWZPaFlnRlZJT3VNNGhiSVVPZkp5bUZ1LU9qZ0lZZU5kaXFycnVRcjExcmlvRGhSTDMxTlVjYjRGRExXdklKRF9PTzFvRTdxTmhGMTh4UVZGMFRLVkhZblpYNVBqWS1LVWl5bnViMFI5VlVka2U4NHAxOC03S1NBekh5MDNTSDhqdm5uelg1RVZNeVVSZU1oMklEZVlvbmJwWkdPbXFFTndHeW1aSThTcjhUSHpNaV81TnI2bVA5RFI4bDNKSUhGNzktdlV4V0hoWEZhUEpSQVpRZWNzWGxKT0QyajhHUHhSRGxCVF9yekZXdllsekx5aG8ySE5BeDVHdWxiU244N1VxVmJvcEoyenhBc002U0RGeS00OFhPUXlwZnViWXQ3MTlKd1lBaHNUaHNSMmtGbWxKTXhQcHg3b2w2cmVWZllwSkpYbkN6RTlTaGFDalBPTlhNRHNFbGRuSU12dlk?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 00:41:53 GMT"
     },
     {
       "title": "台股震蕩怎麼買？外資每週押寶名單藏玄機 主動式ETF10進7、「這檔」狂吸121億元躍居第一股市",
@@ -168,14 +168,14 @@
       "pubDate": "Sun, 29 Nov 2026 10:30:00 GMT"
     },
     {
-      "title": "台股收復4萬！12月ETF除息名單出爐 「這檔」單月殖利率衝2.05%股市",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOZW5UYnBVenlkc1RWQTdhaWVlMGowZXc1VTFWRGJwS2VSZ2g5enNmcG5IMGVMMHcxVWFXMU9uZmdoZ2xSOUZITGV6X0JJamZqUlhsUEVoOG45dzFUNWpBT2pSdnYwSHVmQ3RHYXd3Z1F3N0p3TEwwV2NLczFNb2JwMFBqN1RsZEUtemtPYVQ1TTFjbHBCNGp3akJVSXRnRVluaDdSNVU0UUpqc1lMSndhS1JlVzdTUDJnWmNjV3VQRnlqQUZKM0hzdUpiWTdKMF9wLTlVdFRMQ29WQXEzM2IyTGJ2bXRZQjlFWkJNN2FoVzBad29peXZkU1ZvTzdVV1JnQ0NfM0VFcGdUSVJSX2pLZE5xd1V0X3ZpaWI3Xzd3WDZUTUFGRUxqWjMxa2twOGVDWHdGY1Vpa2h6WE4wajQ0VTg0STNQVm5pQTZXbnZXb0d6LTNSLXBRT3RJM3A?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 06:02:58 GMT"
+      "title": "配息不輸00919！「高股息金絲雀」00713配1.25元 殖利率破8％股市",
+      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPYWhpMko3cGdnWUdlSkVuOW82enJmcWRSaVBxMmZIQWIyMXJPWnMxNTZ5YWsyWFpfZ1VKU2hnX2VpMUtfNERNQjJJRFhTVGRYenI1MTlpYktaU3llamwxRDZGWXhKdVc3N0RJSld2cGdSTlVPTjk1RmJOTWlNNDlnekxzLWY3aUp3ekhnTnFXS1FmeldJcjFkM2NiUFk4V3h3b2hJOU1lc05FbVY5T3VSMHg4UU5aTTNpZ1pKd3ZMVmFZSzI5bjI5RldYb3lOcDlWUVBMdkkyaHhmbVVGQVNsYmkxZ3RkcF9mYWxKTGprRFF6Z2lKZ2pfZXRFTERvYnBNdi1uaEJJaURCWUROcXhKamFMSlptajczYlNEZERKS3g1WjlFWFZtbGxxS21lc0pqSDFZdTk0d3ZJMHVvM29oUk52bVlmWXE3NlFUZGlMV1h0WDk5WDB1WnlLekdScjQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 08:53:13 GMT"
     },
     {
-      "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了股市",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNS3ByZFc4VXIyaENfX0Y3STFhOGZ3QUJIS2FHNjUzcTVVLUhwUjZoTThHaFItUXg5eDhZTnAxVHNnZkFhUUR0elBlcGlsSk5kbEEwUlhadV96MGx1S0NkVnFibldXTHpuaEk0b1lzb2I5ZkdRcTQ2VjgxeU9lM1QxTHVkTnI4STFkM09XSjdFSjNOREpLZWNKVzdEVGJuRWJqTHZURm04NG9CYW1Ua09abXYzdDZyLVdaenpOeGNqYXpkZzlOaWNzUUhRaW9uZkVfSUY0WG5DTFNGSEFmWFpnRFNzT3BFRTBxQkFFWGZKS0Y0bXF0VUdyOGxhUFFuUjhKNXUwLVo0eVo1QUtoamNzZkdEMmFVbk5sSjNiWUJhbVVmUFY1NmUybXBpXzk2UUxLb0NMVUJ2cnVId1F5TEZWLTZYTWd0UGdyYVJyejI3dUFob01tWFI0MmpTSUlDeVRTVUE?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 06:21:00 GMT"
+      "title": "台股狂飆1811點是逃命波？專家揭誘多地雷：空頭年迎血腥聖誕股市",
+      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQOTY1X214X2lDbUh4cGlMVEpDZUFqazM1c2RBVU02QzY5MjdqZktpc00yNDFlNU5lM2pDNnVDcmdrb0l6SnlkWmUwbW5YMmtqSExiRzZNcjdZQkJTSXN3cTRadzJIbFVPaUdaN2l4QlJhQ2JvOGc1eTZSdF9ac3FhRTJjLTN4dEl5cjl0SVJUZUxOSnB5OE5kd201YVpLeHJKOGtMMGZaMkV5WHlCRXIxakNGOGo1cDRDRGY0Yy1WYVJMd1lWakhCMS15SHMwM1dTZ0w1TThIUHFPZ2FzcTJxU3JjS2stOTZUcVNVbXlBcFNHSVRlcHh4dDZCRFhHQlg2ZnZ4ZEYzbEtCcV90d2pjbUtWcEMtOUtSTzRlZFhITk9yanhRdU5lTDdkU00zZ0tmQ09TYUtlUE93azRfTU1aR0lnMGZUM3JCc040aEx5VlpUNHkwREg3N0oxaDdlalR0WWxPMC1pczVmRDc5UnFpcUIwZkNtRFctZXlxNkxCWTE1T28?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 08:27:21 GMT"
     }
   ]
 }
