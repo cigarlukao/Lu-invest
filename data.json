@@ -1,64 +1,64 @@
 {
-  "trade_date": "2026/11/27",
-  "total_value": 3161450,
-  "baseline_diff": -229180,
-  "baseline_diff_pct": -6.76,
+  "trade_date": "2026/11/30",
+  "total_value": 3209710,
+  "baseline_diff": -180920,
+  "baseline_diff_pct": -5.34,
   "taiex": {
-    "close": 39308.08,
-    "change": 156.27,
-    "change_pct": 0.4,
-    "high": 39495.41,
-    "low": 38890.53,
-    "range": 604.88
+    "close": 41119.55,
+    "change": 1811.47,
+    "change_pct": 4.61,
+    "high": 41208.27,
+    "low": 39904.07,
+    "range": 1304.2
   },
   "macro": {
     "tsmc": {
-      "close": 2180.0,
-      "change": 35.0,
-      "change_pct": 1.63,
-      "high": 2180.0,
-      "low": 2135.0,
-      "range": 45.0
+      "close": 2280.0,
+      "change": 100.0,
+      "change_pct": 4.59,
+      "high": 2295.0,
+      "low": 2205.0,
+      "range": 90.0
     },
     "us10y": {
-      "close": 4.85,
-      "change": -0.05,
-      "change_pct": -1.02,
-      "high": 4.86,
-      "low": 4.8,
+      "close": 4.94,
+      "change": 0.09,
+      "change_pct": 1.86,
+      "high": 4.94,
+      "low": 4.88,
       "range": 0.06
     },
     "dxy": {
-      "close": 103.83,
-      "change": 0.16,
-      "change_pct": 0.15,
-      "high": 103.87,
-      "low": 103.64,
-      "range": 0.23
+      "close": 104.21,
+      "change": 0.2,
+      "change_pct": 0.19,
+      "high": 104.26,
+      "low": 103.99,
+      "range": 0.27
     },
     "usdtwd": {
       "close": 32.93,
-      "change": -0.26,
-      "change_pct": -0.78,
+      "change": 0.01,
+      "change_pct": 0.03,
       "high": 33.01,
       "low": 32.9,
       "range": 0.11
     },
     "nasdaq": {
-      "close": 23585.8,
-      "change": -147.74,
-      "change_pct": -0.62,
-      "high": 23627.45,
-      "low": 22632.4,
-      "range": 995.05
+      "close": 24129.5,
+      "change": 543.7,
+      "change_pct": 2.31,
+      "high": 24149.09,
+      "low": 23690.6,
+      "range": 458.49
     },
     "sox": {
-      "close": 8774.86,
-      "change": -57.64,
-      "change_pct": -0.65,
-      "high": 8781.01,
-      "low": 8129.24,
-      "range": 651.77
+      "close": 9186.71,
+      "change": 411.85,
+      "change_pct": 4.69,
+      "high": 9213.64,
+      "low": 8789.31,
+      "range": 424.33
     }
   },
   "etfs": [
@@ -66,116 +66,116 @@
       "id": "0056.TW",
       "name": "元大高股息",
       "lots": 21,
-      "close": 46.97,
-      "change": -0.52,
-      "change_pct": -1.09,
-      "market_val": 986370,
-      "volume": 34921,
-      "weight": 31.2
+      "close": 48.19,
+      "change": 1.22,
+      "change_pct": 2.6,
+      "market_val": 1011990,
+      "volume": 44617,
+      "weight": 31.53
     },
     {
       "id": "00919.TW",
       "name": "群益台灣精選高息",
       "lots": 25,
-      "close": 28.72,
-      "change": -0.1,
-      "change_pct": -0.35,
-      "market_val": 718000,
-      "volume": 36682,
-      "weight": 22.71
+      "close": 28.92,
+      "change": 0.2,
+      "change_pct": 0.7,
+      "market_val": 723000,
+      "volume": 69174,
+      "weight": 22.53
     },
     {
       "id": "00713.TW",
       "name": "元大台灣高息低波",
       "lots": 10,
-      "close": 59.75,
-      "change": -0.25,
-      "change_pct": -0.42,
-      "market_val": 597500,
-      "volume": 5100,
-      "weight": 18.9
+      "close": 60.0,
+      "change": 0.25,
+      "change_pct": 0.42,
+      "market_val": 600000,
+      "volume": 3844,
+      "weight": 18.69
     },
     {
       "id": "00878.TW",
       "name": "國泰永續高股息",
       "lots": 17,
-      "close": 29.26,
-      "change": -0.26,
-      "change_pct": -0.88,
-      "market_val": 497420,
-      "volume": 30684,
-      "weight": 15.73
+      "close": 29.84,
+      "change": 0.58,
+      "change_pct": 1.98,
+      "market_val": 507280,
+      "volume": 42054,
+      "weight": 15.8
     },
     {
       "id": "00918.TW",
       "name": "大華優利高填息30",
       "lots": 12,
-      "close": 30.18,
-      "change": -0.12,
-      "change_pct": -0.4,
-      "market_val": 362160,
-      "volume": 13741,
-      "weight": 11.46
+      "close": 30.62,
+      "change": 0.44,
+      "change_pct": 1.46,
+      "market_val": 367440,
+      "volume": 17314,
+      "weight": 11.45
     }
   ],
   "chart": [
     {
-      "date": "11/20",
+      "date": "11/23",
       "lu": 0.0,
       "taiex": 0.0
     },
     {
-      "date": "11/23",
-      "lu": 0.49,
-      "taiex": 2.16
-    },
-    {
       "date": "11/24",
-      "lu": 9.29,
-      "taiex": 11.35
+      "lu": 8.76,
+      "taiex": 8.99
     },
     {
       "date": "11/25",
-      "lu": 2.15,
-      "taiex": 6.0
+      "lu": 1.66,
+      "taiex": 3.76
     },
     {
       "date": "11/26",
-      "lu": 5.41,
-      "taiex": 8.65
+      "lu": 4.89,
+      "taiex": 6.36
     },
     {
       "date": "11/27",
-      "lu": 4.68,
-      "taiex": 9.09
+      "lu": 4.18,
+      "taiex": 6.78
+    },
+    {
+      "date": "11/30",
+      "lu": 5.77,
+      "taiex": 11.7
     }
   ],
-  "updated_at": "2026年11月27日 17:40",
+  "updated_at": "2026年11月30日 16:10",
   "news": [
     {
-      "title": "台股狂飆956點別高興太早！陳嘉偉喊「最後逃命」示警12月五大利空：恐跌破35542點股市",
-      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOeXczbmF0OEVpNUJFNC05dS1GRldpRXIzeDhMNkRHQnVrVXlMaXFPTklxRFM1NXZ3Sm5oY1BfODdQamdCSktsWGlnWExqVUZJNjNpZ3RFTjBNdmZPNk4tYWlxY1hObnVSWnZvUUNXWEtTeXVjUnF4ZWtBRE5wU1NTai1xT3lXZERhOEctQTFKNFlpcWZ3T2wxZVozNEdTYTZ5Y0dVNlhZVFBWZlNaWVg1MGdhYkZsb2FLdnRiYjNnT292R1E1ck9uTlN2b3pRbXJ2NDdLNkJtaVhtaXM2QlFZNzN6TnE4LWhBSW82ZlZUUmpWa2NocmJvNWxFOE5FdGNGNmQ0d2szcmNMd2s5d0JEeUNJa3ZzNmgycjdiQU5oODd6MEpoVWZoelhPR2RGNlBkUGxRZjJabkh2X1dSQVhXYm53UHJhbzRNS2Y3UFl5LUtuVHhLS05qTWVMaFZHQ2RMOUxWa3FSTlJuQXVzQy1yQ0ZfZXBIRGlzRkNjbEZjVk5FOEhQSG91UHpBeGR2RkdmeF81QjZfTkJ5WWpKeVdMOGpEMEtBa0FMbFFvZWlPdl9UMVAxOW03aDFRNFpUelBiWUlZREpKdUY1UQ?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 14:12:00 GMT"
+      "title": "【盤前焦點】美股期貨勁揚 法人：台股選後拚重返4萬點12月波動收斂股市",
+      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPMVlSYnVJQ2JaeWxGSU1NSUNzeE5ZLTIwcFhuMWVfSktlR1lUckxvampYbnRGSTltdFlLZ2Q2MWZPaFlnRlZJT3VNNGhiSVVPZkp5bUZ1LU9qZ0lZZU5kaXFycnVRcjExcmlvRGhSTDMxTlVjYjRGRExXdklKRF9PTzFvRTdxTmhGMTh4UVZGMFRLVkhZblpYNVBqWS1LVWl5bnViMFI5VlVka2U4NHAxOC03S1NBekh5MDNTSDhqdm5uelg1RVZNeVVSZU1oMklEZVlvbmJwWkdPbXFFTndHeW1aSThTcjhUSHpNaV81TnI2bVA5RFI4bDNKSUhGNzktdlV4V0hoWEZhUEpSQVpRZWNzWGxKT0QyajhHUHhSRGxCVF9yekZXdllsekx5aG8ySE5BeDVHdWxiU244N1VxVmJvcEoyenhBc002U0RGeS00OFhPUXlwZnViWXQ3MTlKd1lBaHNUaHNSMmtGbWxKTXhQcHg3b2w2cmVWZllwSkpYbkN6RTlTaGFDalBPTlhNRHNFbGRuSU12dlk?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 00:41:53 GMT"
     },
     {
-      "title": "大立光國巨紅燈雙響炮！台積尾盤挨刀翻黑 台股照漲956點攻回3萬9｜Yahoo財經掃描股市",
-      "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOeVExZXU5cFdCbUJ5VTFrVEZqWnhuR2hTc3k3aWUySktMVGVObUYzX0xMSlE2ZS1SdGZMelpaM0R5eTVscDdfNDFLWVo1ZGtucnF2ZlF1bkg2cUZuS1NTMDlEbGEzb09MQVQ5SkZQVjNKdFNHSGUzOWxwYzQwZ0pKUVMwLXJyaFhwWVgwNU5URFQzWXFjaWtWVmluUWZqcGlTTGVDbTBLeERUTXBUSzNLRVB3a09fczRzU0xEbUdTUGIyTnEyZ3JrNTl2SHEzb19kaHhSX0ZFOUZUWTdqQ2J0S2hDR0k0UDUwNlV4X1VuVXNGcU9Ea2FkbDBPekUwVFc5akdDdlVreUVGRGtZT3ltNnhqemF0STUzQmJHdkNoRTBWWHQyQ3Z3dGVXcnd0YjFCS3ZTZWM0TEpPWUFWdExkX3lzZ2ZXOFg3ZnFobjF0b2pRWkRTLUQ1ZFFnVmtlYWdXU1hpQlAzWDU4bXduODV6WDRfTlRYZEF3RzBJRmFJQzZYQ3I0d2xkVDdCeTFhazVjWlY3RXJmb3F2ZzhKdENITU9qbEE1dTN3V25FZi0xQUVxQy1GU1pNcHFJeHF1cXJEeHhSeWZ0OTVzVF9QUHQ4RlFYbF9lcWlqckVxbHhaWlBPRlpXd1JNSEhR?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 09:09:40 GMT"
+      "title": "外資今年大賣台股3.5兆！阮慕驊曝台積電、0050占9成：留意2008劇本股市",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPMjA1cUtsdkQwemZRYWRIeWpDLXFNMk9DSWxQREJzRWtubW9fYnV2ckhCWFcyZWd1TEFIeExMd3l3dWYtSkw2VXdjUkFESXdrRnBaa0Z4UGEwTGlyLW1hR0t2ckpCc1FpSjNhVDlkYXBUOHdHUW90WDNYUWdKN3ZXTGstUGc3RFJQNnVob1F4dDZrNUw0em9rZ3B5czFhZFFLRkJCWVZoOS1jMi1KMk5zMVlGUzBmaXZCWjdFWHN6THg3anE1WFk5VTZjT0pJTTRhTXNqQTZTemVYVm14X3JkMmF5NmMzX0habUFYNHlzbkZLV0tfd2UtSEdPeFhZb0prYWE4TGZXNjRyWWdORzA1b2ltQWdJZzZnOTd4dlFGeVI2LVVYRUZCUW8tb0t5VmFmdG1STjBTU3B5QTJ1ZlI3YURuMmhhZkhVTVp6bVNDWl9Rck9IV01fTlhucWJBbnhhODJ1WnRvSUlmdFU3SGxrXzV4YWI0V1k?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 14:28:29 GMT"
     },
     {
-      "title": "越跌越買！抄底族搶買0050、00981A、00406A 一周吸金破千億元股市",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPVk1RN20zTnk0allLb1I1MUxWeXprX25sRWlBYk95bTF2X0gxZnpnaE96MlhRZ0FaMTNGbWsydE1iUDd5VVBJOVBDU3g1N0dWSVZ4WXZ4VkZweklMemVEZnpzTVBGOVhEWHVVdWtqWGc4UWpMTms0U1BEZWxjQmE2Z0VfX0RrQ1dRQ2RZNU1MUVFmN05GRU5vUURSc0dHLVhLU1BhbkozSGE1SUtJcjZoNWdaem5sVkR3OFlZZWhkaF9ITk5yTm1NSllNMUFRYUJaaDh6UEZXOFFDMERkNFVac0NoYnhuc0dsVHoyRkkyT0FjWlc4V2tyY2hfQlpCcnpKSHQzeHRENFRmNnF5alVfR3JlXzNYYW8yQTlhWUExSnZTWmg0YVRaOHFyNjdsdURMeWlPM0lfRmpBZXd2NzB0SXEzYzd1cFJZOWZ5WDB3V0tLS1lHY29xME85UjVKblQwcHc?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 07:13:13 GMT"
+      "title": "台股震蕩怎麼買？外資每週押寶名單藏玄機 主動式ETF10進7、「這檔」狂吸121億元躍居第一股市",
+      "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOdTRFTkpMUDFBYkU2cEpMZzRNbzh0ZHRpVDNtQWR2TV95X051cXdrWUxaOXF3ejJHaUwtbEJPbHpuRl9JMUJDZi1ndElzVmVaMHA2VElpemxUOWdRUDBVeUJlT3pwbDJ3QXg0MDlqQzZVN09wWmt5MG1SbHkybnh4TmNlajd3YXVHNzdpa2VkbE5nTVhoQUMzVFRrNV9aZFotWjBqMkVOTnZJVC1TbkZHLVVXbTEwc1ZsSGlmM3J5UkdoVFFtZUpwQnhLcnBVRi1faVZUbUlEYlNER05TWlloMnpiXzhjLUVoRmxzeHotNW5aTnJRYTVzSmNhMTNYN2N2OFJtVU12WF9MVVZFYWdvbHFkUE5FRUF1ZGRkeFNxWlZqM3B6UWRGY0RTVTk2Z0NSTVNGTW9YYVJKY3NFVU0wMG8xZFlGX1dhdFJCOEtJSi1rV0taYmQycEwxYkY3d1l3MDE0TTJ1OXhpQktVMjUxNUtHRk1SckRYUmlyYnlJRGk3cC1hQ2lZR01ZazNBQk1EYnpVRjVRWXl6THl0UG9HOUl6X2swT0xMcjN2ZWJoVjZBSmwzV2NhcHdaQjV0Z2xqZWJpQ0JnNmJvdVdvcFU0aERjVjRSYnhvdDdFeXZreHA?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 10:30:00 GMT"
     },
     {
-      "title": "三大法人再賣200億元！台股強拉尾盤站穩3萬9 股民怨：放假加班也要賣股市",
-      "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNTVZxaGt6VEllQWhHMVlOSHlid2paVU0zaWMyczJTLU12R1FMY1A0TVFfaXRkUGRDSklWWDFOVlV1NENNNnZxbUVzclFiM0RJcHNQSGo4QnJlaEpUNGdiQXlUM3RZV0o4V2tMeFphTE1qUmR1bGIyVnVwX25za2lOekdqY2ZYWHNBb2FsNW12dlhsZEVocFZjSmJFRjJWQ09CQWgtNjJGOEVYN3o3cXNqMy1mSkJYd3VoY0tlaDk3N3JUOTlHUW11eEIxNU1YTS1UZmZ5YTJjdHUtNDBrMXNGSk1pbDB1T2t6QzM4UkxYbzdyeGdtU25xby1Oc2dObHh2SmZYS1lkUWdFb3hrdXhpWG9KTHdJUjhzZEg4dzVzTldnUllKYkV1UENTMjFwanBLQnJNMjVCbFFrVW9fTnFyWWxxS0JmRFlDTHFVSFpTcXRlN2FkX2hhZHhHZS15eDFoQnpqQngxdlJOdmpfWmlFWHc0LVpPakxaR1h1ZzlUUlNpczFnM3J2Q1EwRWhwUUstOU1KUFlVTFVnYzZybjdWZUtmN0EzZlNqSlE?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 09:08:00 GMT"
+      "title": "台股收復4萬！12月ETF除息名單出爐 「這檔」單月殖利率衝2.05%股市",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOZW5UYnBVenlkc1RWQTdhaWVlMGowZXc1VTFWRGJwS2VSZ2g5enNmcG5IMGVMMHcxVWFXMU9uZmdoZ2xSOUZITGV6X0JJamZqUlhsUEVoOG45dzFUNWpBT2pSdnYwSHVmQ3RHYXd3Z1F3N0p3TEwwV2NLczFNb2JwMFBqN1RsZEUtemtPYVQ1TTFjbHBCNGp3akJVSXRnRVluaDdSNVU0UUpqc1lMSndhS1JlVzdTUDJnWmNjV3VQRnlqQUZKM0hzdUpiWTdKMF9wLTlVdFRMQ29WQXEzM2IyTGJ2bXRZQjlFWkJNN2FoVzBad29peXZkU1ZvTzdVV1JnQ0NfM0VFcGdUSVJSX2pLZE5xd1V0X3ZpaWI3Xzd3WDZUTUFGRUxqWjMxa2twOGVDWHdGY1Vpa2h6WE4wajQ0VTg0STNQVm5pQTZXbnZXb0d6LTNSLXBRT3RJM3A?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 06:02:58 GMT"
     },
     {
-      "title": "最受歡迎10大ETF一表看！0050、00878…前4大規模、人氣都完全制霸 00406A也上榜股市",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVmFjUWUxT0pOY3B6NDZLUVlsRVoxbnFMcUFVd05nR1VzRGJ3UWlRNUp0eEtnZ25FakYtY1dfZnZuX2pPQkpZd1k4SGZjbW56azRFSVhOWl93UElLbnpndFNOWjFOV2F6cllHM0lGUEE2Mmt1N0k4UTVfQkZKU05HdG5wOVFmRTZaRHJIU09tX2EzQUI3NTI3V1FlcGphdXJ5aUhfTDJjRzdIRDl1NTREZG00ZDdVYXpna0d6YUE1ZERINXMwOEQwQllyNHFoVVFjc2ZlZVgyNXlHRkkyYzFIS21QWmtWc01NVXM3SlZnTmFaaWs5Wkltaw?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 09:03:04 GMT"
+      "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了股市",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNS3ByZFc4VXIyaENfX0Y3STFhOGZ3QUJIS2FHNjUzcTVVLUhwUjZoTThHaFItUXg5eDhZTnAxVHNnZkFhUUR0elBlcGlsSk5kbEEwUlhadV96MGx1S0NkVnFibldXTHpuaEk0b1lzb2I5ZkdRcTQ2VjgxeU9lM1QxTHVkTnI4STFkM09XSjdFSjNOREpLZWNKVzdEVGJuRWJqTHZURm04NG9CYW1Ua09abXYzdDZyLVdaenpOeGNqYXpkZzlOaWNzUUhRaW9uZkVfSUY0WG5DTFNGSEFmWFpnRFNzT3BFRTBxQkFFWGZKS0Y0bXF0VUdyOGxhUFFuUjhKNXUwLVo0eVo1QUtoamNzZkdEMmFVbk5sSjNiWUJhbVVmUFY1NmUybXBpXzk2UUxLb0NMVUJ2cnVId1F5TEZWLTZYTWd0UGdyYVJyejI3dUFob01tWFI0MmpTSUlDeVRTVUE?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 06:21:00 GMT"
     }
   ]
 }
