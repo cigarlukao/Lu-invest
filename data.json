@@ -29,17 +29,17 @@
       "range": 0.06
     },
     "dxy": {
-      "close": 104.2,
-      "change": -0.19,
-      "change_pct": -0.18,
+      "close": 104.13,
+      "change": -0.26,
+      "change_pct": -0.25,
       "high": 104.43,
-      "low": 104.18,
-      "range": 0.25
+      "low": 103.94,
+      "range": 0.49
     },
     "usdtwd": {
-      "close": 32.91,
-      "change": -0.08,
-      "change_pct": -0.24,
+      "close": 32.9,
+      "change": -0.09,
+      "change_pct": -0.27,
       "high": 32.98,
       "low": 32.81,
       "range": 0.17
@@ -67,8 +67,8 @@
       "name": "元大高股息",
       "lots": 21,
       "close": 48.96,
-      "change": 1.99,
-      "change_pct": 4.24,
+      "change": 0.77,
+      "change_pct": 1.6,
       "market_val": 1028160,
       "volume": 36983,
       "weight": 31.84
@@ -141,7 +141,7 @@
     },
     {
       "date": "11/30",
-      "lu": -3.53,
+      "lu": -2.75,
       "taiex": 2.49
     },
     {
@@ -150,7 +150,7 @@
       "taiex": 3.53
     }
   ],
-  "updated_at": "2026年12月01日 16:59",
+  "updated_at": "2026年12月01日 18:59",
   "news": [
     {
       "title": "【Hot台股】SpaceX百萬衛星助攻華通連4燈！網驚「再一根漲停就一倍了」 分析師喊：抱緊股市",
@@ -163,19 +163,19 @@
       "pubDate": "Mon, 30 Nov 2026 13:30:00 GMT"
     },
     {
+      "title": "台股暴漲1811點「空軍投降」？專家揭恐怖數字：別急著當成主力進場股市",
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxOWlBqZXliamVtbE9NRUtMWHo2TzR3YkRSRnRLeXpaQzB1MHA2c09rT0Z5U201T0Q1N0s1Wk90WXJwV1d1ODk1TTUwZTkxQ2hCN2diMmRCOWtNR0xoamM2YmFCTzRUdm9VTTBPamF2RVV6blByWGdrRTRQVWM5ZDF0QTNxb0t5SFZBdjNuSVRTcEp6cjhHOS1ZZHRjLUJEZmJZOVBiY016YVNrLXNtU3FWUk9lOWF3bzVBTXVtTjdOYVlsMTBSaF9vR0VLOGx6dU9YRkZfMWN3U09MWjhBbVdUZzllTVNGbDdmQ3FpSi12X1BtOExKSHNwQnpVejZlSU4wWHp2aTRyeExuU2lOczMySjU5ZnkwSl85SFlOV3Z1ZzRoTEVUZ3JtVTVRTml4Q0MyaDV2bXpidkFOWXVVb09yS2pzUFNKcGlhU1IxT0Q4VHQ4RFAtVWtCNE00ZldlaWZ4bmdUR0czRm9kTjM2UGJzZlduLW1jZnpJcFNacEhjZGRXREVxeWNPOHVpdEdiLVpG?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 15:19:35 GMT"
+    },
+    {
       "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了股市",
       "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNS3ByZFc4VXIyaENfX0Y3STFhOGZ3QUJIS2FHNjUzcTVVLUhwUjZoTThHaFItUXg5eDhZTnAxVHNnZkFhUUR0elBlcGlsSk5kbEEwUlhadV96MGx1S0NkVnFibldXTHpuaEk0b1lzb2I5ZkdRcTQ2VjgxeU9lM1QxTHVkTnI4STFkM09XSjdFSjNOREpLZWNKVzdEVGJuRWJqTHZURm04NG9CYW1Ua09abXYzdDZyLVdaenpOeGNqYXpkZzlOaWNzUUhRaW9uZkVfSUY0WG5DTFNGSEFmWFpnRFNzT3BFRTBxQkFFWGZKS0Y0bXF0VUdyOGxhUFFuUjhKNXUwLVo0eVo1QUtoamNzZkdEMmFVbk5sSjNiWUJhbVVmUFY1NmUybXBpXzk2UUxLb0NMVUJ2cnVId1F5TEZWLTZYTWd0UGdyYVJyejI3dUFob01tWFI0MmpTSUlDeVRTVUE?oc=5",
       "pubDate": "Mon, 30 Nov 2026 06:21:00 GMT"
     },
     {
-      "title": "台股狂飆1811點是逃命波？專家揭誘多地雷：空頭年迎血腥聖誕股市",
-      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQOTY1X214X2lDbUh4cGlMVEpDZUFqazM1c2RBVU02QzY5MjdqZktpc00yNDFlNU5lM2pDNnVDcmdrb0l6SnlkWmUwbW5YMmtqSExiRzZNcjdZQkJTSXN3cTRadzJIbFVPaUdaN2l4QlJhQ2JvOGc1eTZSdF9ac3FhRTJjLTN4dEl5cjl0SVJUZUxOSnB5OE5kd201YVpLeHJKOGtMMGZaMkV5WHlCRXIxakNGOGo1cDRDRGY0Yy1WYVJMd1lWakhCMS15SHMwM1dTZ0w1TThIUHFPZ2FzcTJxU3JjS2stOTZUcVNVbXlBcFNHSVRlcHh4dDZCRFhHQlg2ZnZ4ZEYzbEtCcV90d2pjbUtWcEMtOUtSTzRlZFhITk9yanhRdU5lTDdkU00zZ0tmQ09TYUtlUE93azRfTU1aR0lnMGZUM3JCc040aEx5VlpUNHkwREg3N0oxaDdlalR0WWxPMC1pczVmRDc5UnFpcUIwZkNtRFctZXlxNkxCWTE1T28?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 08:27:21 GMT"
-    },
-    {
-      "title": "台股暴漲1811點「空軍投降」？專家揭恐怖數字：別急著當成主力進場股市",
-      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxOWlBqZXliamVtbE9NRUtMWHo2TzR3YkRSRnRLeXpaQzB1MHA2c09rT0Z5U201T0Q1N0s1Wk90WXJwV1d1ODk1TTUwZTkxQ2hCN2diMmRCOWtNR0xoamM2YmFCTzRUdm9VTTBPamF2RVV6blByWGdrRTRQVWM5ZDF0QTNxb0t5SFZBdjNuSVRTcEp6cjhHOS1ZZHRjLUJEZmJZOVBiY016YVNrLXNtU3FWUk9lOWF3bzVBTXVtTjdOYVlsMTBSaF9vR0VLOGx6dU9YRkZfMWN3U09MWjhBbVdUZzllTVNGbDdmQ3FpSi12X1BtOExKSHNwQnpVejZlSU4wWHp2aTRyeExuU2lOczMySjU5ZnkwSl85SFlOV3Z1ZzRoTEVUZ3JtVTVRTml4Q0MyaDV2bXpidkFOWXVVb09yS2pzUFNKcGlhU1IxT0Q4VHQ4RFAtVWtCNE00ZldlaWZ4bmdUR0czRm9kTjM2UGJzZlduLW1jZnpJcFNacEhjZGRXREVxeWNPOHVpdEdiLVpG?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 15:19:35 GMT"
+      "title": "選後法人齊買衝出史上第四大漲點！台股單月重挫4092點創「史上最慘11月」｜Yahoo財經掃描股市",
+      "link": "https://news.google.com/rss/articles/CBMimgRBVV95cUxNSW1KZ3dMT2thSVVHT0tvMFhmeHN6MzBsLXFxWjRnSGJQOWY2M3VzMkFuV0RQcG9NaWdEX2lsaGY5TWd1SGI3TkRkb2VwXzB6d1VPYmRfdnloOW9URmpySXh1MUh2Qlk1QnM3RHJPZ3RxdlRvVFBqeEZHQlZSbVlnOWNMUlg2UGZURUtWOUlyWlFGMDZJeUFkWTdWRFlvTnM5UGJSWE1zUkpPdTJwdVRNWEhfWENaWV90VHp2QTBtU0JvZVhLTjVWSzgyTTNKNnIyVHVEMTlNcnpha3dsYXhLamM1RTJld0dFbkpmWU14aHBZRThZVF9xanhnbnNYOUswM0t6WGZ3M09LQVFpV3NRRWdCN0pvSWpLM25ZMUtWc21aNnVDRHp6V2JoY3FHRWpaeXBCdW1xOElSMXVxTmV3RTk2bG1nOUZkZk5wUVdxZU44SmlrMGhuYnRRVzBSS0RFanBSRjFybjI0bzJ4d3NXXzJNd1FxNXg3dDkzTzVYX0R3cDZsVnhBajdjeG84MzVzc0ROTHlobkpSVmRPcHAydl9CLVVrMWZNRWhsUG5JeEdfSzRxM3ROTUJOR0ZuM2lpZzhHcTNqaU85a2Z2dWZ4dEU5ZUwyZHBocU5SemxPMXVJbmhGWGp0Q2xqNU9lQ1hVa0c3YllWcG9KUmh6cjM3cVlBVWZwdEI2RkR0RHRtN01NSFRKYy13OU5n?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 09:10:04 GMT"
     }
   ]
 }
