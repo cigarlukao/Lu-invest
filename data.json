@@ -29,12 +29,12 @@
       "range": 0.07
     },
     "dxy": {
-      "close": 104.71,
-      "change": -0.01,
-      "change_pct": -0.01,
-      "high": 104.78,
+      "close": 104.77,
+      "change": 0.05,
+      "change_pct": 0.05,
+      "high": 104.79,
       "low": 104.6,
-      "range": 0.18
+      "range": 0.19
     },
     "usdtwd": {
       "close": 32.97,
@@ -67,8 +67,8 @@
       "name": "元大高股息",
       "lots": 21,
       "close": 48.02,
-      "change": -0.17,
-      "change_pct": -0.35,
+      "change": -0.94,
+      "change_pct": -1.92,
       "market_val": 1008420,
       "volume": 41099,
       "weight": 31.62
@@ -78,8 +78,8 @@
       "name": "群益台灣精選高息",
       "lots": 25,
       "close": 28.63,
-      "change": -0.29,
-      "change_pct": -1.0,
+      "change": -0.3,
+      "change_pct": -1.04,
       "market_val": 715750,
       "volume": 200375,
       "weight": 22.44
@@ -89,8 +89,8 @@
       "name": "元大台灣高息低波",
       "lots": 10,
       "close": 59.7,
-      "change": -0.3,
-      "change_pct": -0.5,
+      "change": -0.35,
+      "change_pct": -0.58,
       "market_val": 597000,
       "volume": 3902,
       "weight": 18.72
@@ -100,8 +100,8 @@
       "name": "國泰永續高股息",
       "lots": 17,
       "close": 29.54,
-      "change": -0.3,
-      "change_pct": -1.01,
+      "change": -0.43,
+      "change_pct": -1.43,
       "market_val": 502180,
       "volume": 45112,
       "weight": 15.75
@@ -111,8 +111,8 @@
       "name": "大華優利高填息30",
       "lots": 12,
       "close": 30.47,
-      "change": -0.15,
-      "change_pct": -0.49,
+      "change": -0.17,
+      "change_pct": -0.55,
       "market_val": 365640,
       "volume": 55404,
       "weight": 11.47
@@ -141,7 +141,7 @@
     },
     {
       "date": "12/01",
-      "lu": 4.04,
+      "lu": 4.67,
       "taiex": 8.76
     },
     {
@@ -150,8 +150,13 @@
       "taiex": 8.0
     }
   ],
-  "updated_at": "2026年12月02日 17:00",
+  "updated_at": "2026年12月02日 18:53",
   "news": [
+    {
+      "title": "股神巴菲特沒騙人！遺囑點名「標普500」 股災4檔ETF幾乎沒跌股市",
+      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQa1Zub0hrQngwbi1MMm81SG03M0t4ZEgxT2V5eXp4b3hhc1NOWkVTci1hQ0F4cC0ta0cwTGxKWWlYM1BsSlJjSGNhcnFIbzFfeGZBUTBjRGt6LU5fSlJjUnNOc3E4a1hCSjlkZDI0TnBoR2ljU09WTm9RMlV0ZmlfMHJTOUktbVZ2MURzUkhiZW9Sd3NfeV9HQzd3aXdsRDFVNWstYzFLUGtRUE1fUW5lN21sWHpPbTRpck9FT0lRb1V0RVdmTU9IT29PakpkemJyd2JMdHotZ0xsV1FaZGhlTS1Jdy1qd1dERGtKbUJLMzFtNTRuYVl1YkNVOVRjNlRlaVJXaDFTZ203Wk50bDZkeVhfSlp6QktMbUhDZ2FSbFA1b3NNbXJLZkFDbDFpd1hDMWxPajYyelJ5UTQ4WWVZTjBlWlI2M01KWWFUNUpHUTF4SlAtVEN6Z1g4Znp5LWM5MHFqUVI1aDdXNFZkS3NxaXF2YzlNdGR6c3FTc09hTExuRS1xaUE?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 07:03:38 GMT"
+    },
     {
       "title": "1771點大震盪！ 台股「漲1115⭢跌288」全靠台積電撐盤股市",
       "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQMUJWS1RSamNsMlZCT0huSWE1ejNmVEQtTjU5Sy1CbTZaeURSZjJxYzAtcmpaSnU2V19PNHRFRmpza183djJFTVR4czdLVnllN0F0SFJRM3l0Wm01aTRDbG0tb3FOOW1ZdXE3TjAwOGhrWU8xUW8xQnA4X3hzOTJhblhHUFk3TU1tWThJMEtpZDZTUXhRRG5NZ0pTd202SkplaDJUNmthVVpKOEhqclNkRGlxOUdGZWxJa0NCNW1VYzAzUGZkdHpwam1uVGhBWkN4QVY5TVJnWkJJcndVWlZMbzllTWQ4UWt1bjV1b3pJVDVWLUM0cVNnOW9hVUMxVFh3cUVFYl94VjRPOUc1Umtja0VVLXhQYkk2d0J5TS1acVg3T1k?oc=5",
@@ -161,11 +166,6 @@
       "title": "盤中急殺千點！台股終場下跌288點 台積電逆勢上漲股市",
       "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNSWdJaGt3VTlDYXU0eUpPZmRqT2tIQ01yV2I4TE1wYXFlTW0wd3NobV9lOVhVZDA3Z0NJbk5NZUNwZWhKMGRDSERxV1hvMGhEYWlneGNCdW0tZ0ZodVgyWGNkZXJuV2dEODZTbWo5bTFOM1lEX3BoVmEtM2N6VFVLNi16cUU2cDRjX3d2cmI2Nk1JUEZFVW9Uc3hZUGlnMUF6NW5FSDlSMlFaOWR0UGxxbWlfWDBkbU1FcHhCejdXRkt5alZOeGZ5azltSzJjYmRCZEp2NTY1VC10TmNfNlZ2cHF1VmVFZktQMWlBVWNoSS0zOHI3aU03MzBncUZXaDNUYU1RNVdpOWNob3BveUxEQUxXWWhRSlJLTS0zZkR0X04tSGItOGV4MzAxYkFDdVhSNlRTUlZKNXptU3lHT0pWX002aS1VS1MxN2QyT3FsZ3d0QQ?oc=5",
       "pubDate": "Wed, 02 Dec 2026 06:06:34 GMT"
-    },
-    {
-      "title": "台股開高走低呈技術修正，台積電穩盤、聯發科受關注股市",
-      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPZ25hV2FaNlY3TUI3ZVV4WGVUTUtreFdiNUpQRUFjQ2F5SVUya0dpU0VmQVFEd3hZZUFHVGxJcmYyenBDczVoVFlQWkdYbVh5bXlmb1U2YmZzbjlPVW9oZE5oeWd3WnNLOHZtZHRmVzFtblJIcW5UeVNseEdyNjNyZS1YZ0NnNmtoSWZwcW1MSE1aTF9FcG00U0dhSDJHd0N4SGpRdTNrS1hpa2FjR2VDR1M4QVNoZzkycVE2cG1jYm1GaHM1MWk5MlBILVI3LTJsdHZZUkdiM3M5c1NmWGpXQWNIS0MyZmVySXhZaW9LQlFKUGsyT2JrMGtxdVEzTHA4MC0yUlRmSFRpcGRxeW9NWjI5SDlKN1RJV2xOVVpMeE1nSjA2UTNIVEZlNU9QczVzNFRQZ3hwUGoxZTlfTFp0RzVIY1BOanV2Z21QZEIzOEtzcjNtMHVVcWsycktZM2VaLWxyeHVR?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 04:02:44 GMT"
     },
     {
       "title": "主動統一台股增長ETF預計配息0.47元 掛牌後首次縮水股市",
