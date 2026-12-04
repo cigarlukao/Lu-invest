@@ -29,17 +29,17 @@
       "range": 0.08
     },
     "dxy": {
-      "close": 105.11,
-      "change": 0.07,
-      "change_pct": 0.07,
+      "close": 105.14,
+      "change": 0.1,
+      "change_pct": 0.1,
       "high": 105.16,
       "low": 105.04,
       "range": 0.12
     },
     "usdtwd": {
-      "close": 33.03,
-      "change": 0.07,
-      "change_pct": 0.21,
+      "close": 33.02,
+      "change": 0.06,
+      "change_pct": 0.18,
       "high": 33.06,
       "low": 32.89,
       "range": 0.17
@@ -150,7 +150,7 @@
       "taiex": 4.21
     }
   ],
-  "updated_at": "2026年12月04日 14:44",
+  "updated_at": "2026年12月04日 14:53",
   "news": [
     {
       "title": "台股反彈遇壓！台積電、聯發科成突破關鍵股市",
