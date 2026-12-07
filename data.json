@@ -121,49 +121,49 @@
   },
   "macro": {
     "tsmc": {
-      "close": 2260.0,
-      "change": -55.0,
-      "change_pct": -2.38,
-      "high": 2335.0,
-      "low": 2255.0,
-      "range": 80.0
+      "close": 2140.0,
+      "change": -120.0,
+      "change_pct": -5.31,
+      "high": 2235.0,
+      "low": 2140.0,
+      "range": 95.0
     },
     "us10y": {
-      "close": 5.01,
-      "change": -0.01,
-      "change_pct": -0.2,
+      "close": 5.0,
+      "change": -0.02,
+      "change_pct": -0.4,
       "high": 5.03,
       "low": 5.0,
       "range": 0.03
     },
     "dxy": {
-      "close": 104.66,
-      "change": -0.24,
-      "change_pct": -0.23,
+      "close": 104.65,
+      "change": -0.25,
+      "change_pct": -0.24,
       "high": 105.06,
       "low": 104.56,
       "range": 0.5
     },
     "usdtwd": {
-      "close": 32.95,
-      "change": 0.03,
-      "change_pct": 0.09,
+      "close": 32.97,
+      "change": 0.05,
+      "change_pct": 0.15,
       "high": 33.08,
       "low": 32.92,
       "range": 0.16
     },
     "nasdaq": {
-      "close": 23742.55,
-      "change": -444.23,
-      "change_pct": -1.84,
+      "close": 23826.04,
+      "change": -360.74,
+      "change_pct": -1.49,
       "high": 23971.64,
       "low": 23720.29,
       "range": 251.35
     },
     "sox": {
-      "close": 8944.05,
-      "change": -418.43,
-      "change_pct": -4.47,
+      "close": 8991.85,
+      "change": -370.63,
+      "change_pct": -3.96,
       "high": 9056.93,
       "low": 8835.48,
       "range": 221.45
@@ -280,8 +280,18 @@
       "taiex": 4.21
     }
   ],
-  "updated_at": "2026年12月08日 04:00",
+  "updated_at": "2026年12月08日 06:01",
   "news": [
+    {
+      "title": "台股血洗2077點！專家揭「2大主因」示警投資人全說了股市",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOc1FialdSMFp5VGhtRzNYZ0hvSUJzRXN2N0tNN0dWX2x5U1JnUDA4bUhuWDM5UGpKc0tSRXdPV0tJamRnNW1QNlZLd0tnekF3c242MWFydXdUVnBTUnJKdThIMDE2eU9lODNnRVoxYVloak5WOU5Yc3M1c1Nxa1RsWWtOME1BcDVNVFpNai16dzdwNzhHeVg3QVVhU1hxZnBtWEZmV1lMRW40aGtrMGFRU0J6VnliMWtqS0kzNXhIenowS0VtVERTeEpIRkVzbkVDSXdNNE5jSVNETEJ2alVKVEgtdmlZLXUwNlhfY2Z4RzlXUHNHcXloLWNjSm03SVpfallMM1R1X05kZ3JRS3MwUGhMXzhiVS13cnRZcnpPRVZqZnlDVTVVY3Jab1JuMVBSaWlZVVk3b3gtamxQWFd2T3M4WUJITWxabUE?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 13:12:38 GMT"
+    },
+    {
+      "title": "台股20倍本益比上看6萬點 張錫：AI進入檢驗期 緊抱龍頭賺耐心財股市",
+      "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOckpESnU4V1FvSkVTWlhraHZ3UVZ4Y2ctTU9Ca2NRSFRJWDN6aWJ6TTdJYllJNHVKUmJINkJ3TXM2eENNUnhiY1BwOUNDR0pZZmFuMEg3dTNoV2Y2UjB0czdQdjJLZC1oLVNacnZKSmFmNnBPZjhSVmZpbmNxMWFBeUVpbGVEb0R3VnhtbHAyRjZwVzBmSjJmV0Yzb0xQYTd5NmhyQ0RhUzBoYUFsaU9Za2pDdTU5V05zVFRwdm43d1VDUllXakREZ2Q4ZWlXaVp2TW91MDAycHFpdm5CWlJjR2ltbnBqVjh1Y1hGV1RCYjVJcjVSU2dUaGFWRGJCTFFfVmlHZlVvRm9kbE9IVGdVZEZLU3daN2hRMkVhVWNKeThHdzh0Tk01UzBxaGNCLUtxdlM4WFlXa29HaWJzYkxhd2VNaDBYUmtmUjNhLWM4MGVQTG9xbXJ6c0gxaFVDU3I5eUIyRGlvbzVzTmg5T3BCUUxma2RsNkdFZzBEYi1pTE55UEN3a1BYZkY4WDJBVnlkYVE?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 14:32:18 GMT"
+    },
     {
       "title": "台積電若飆5000元「買ETF虧大」？達人揭「不allin」關鍵曝光股市",
       "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNRHBzYk9PSFV5NkpTVHV3eFcwdUJPOVdsYW1ETVpoTlVtQjkzOC1CVjVuMl81MjMyd1RQRmw3MW40UTY4Mm1fZU9tNGJTVlNLWngxc0ppS3ZMa1d1YVhVdFVMcHc5akZIdEpPVTEyb0RNNEV6Skt1VHE2QzBoYlFkem9EUllOQ2t3OVFEbWxLMDNrYTVyaFBmNXh2RWY0bDhNQmpGZUFaTURJLTR1aGJNcGpHYU5YXzN3TFlmOWFrT1NiU19ocnktdFdoeHBJVmRIbUFBcF8tMW1CaGsybkVtM1g1N0dYRzl6N1ZmS0hsRl96NUJVZ05jb3UyX0wzUTJnVXgtNUFDUy11eExBUG9BT2U3eEEwTDIzRlFwSWdya1RFb3lGN21SemNxdWZNZ3N2UHJvZTB5OTc5Q0ZM?oc=5",
@@ -296,16 +306,6 @@
       "title": "【Hot台股】聯發科盤中急拉260元！網喊「快被國安買到紅了」 分析師：等利空消化再進場股市",
       "link": "https://news.google.com/rss/articles/CBMioARBVV95cUxNUDFzUWwtZ01GRldRaUdxYmRzbWwtOUJmZldJMnhNdHl6X2pSekEzeEVobGtMSmdvbk5hRllLOFZiRFBjd0ZfOTFnSHVFQU40TVFtZFFaTGdWVVlkU1loX01qWlotejNMd1BYbHZKdGJGWlVmMHhZbUtCN0twcHB2cHNvVVV5SzVFUEZLUzVVZGJ4dmhLYnh3SlpzQ3p4SVRWa2ROU3N1U19xT3lFdzVEaGVlOWJkUFozTVROcHlkUy1UcHJHS1owRG9mLU5RQmxzbktZZWpZYzA3S1c1QmhzTlBTMUNmZ2Z6OEI0OTBaSGhYMWNRYW03MVQ4aUswbzN0Yk1KOWZGdE9Jd00xSy16MF9ManMzUUpzTnhPN0ozLXRQN3kxQ2VCVFdlZXM1di1kZzByMlJKYmR5UlFWLURrdk43UTdTdGJrQ1k0TzhXVE4tc0NNaVRib1QxTmdkVmFGZ3A0b3NEVzA4bHJhMU1VSzlOTmpCWlB0aXhpWjFkeG9ud1hPcVNxamVobHV5Qm9wZlY5bHlzbldndzlWMDlieml2bEtjMXlNUnRHTmFnX3N5N2xNQmdrbTJvNEdJSVl1SEVDUHY3TFpfcThNTWRyWklJS2Y4a3pQTzhiTGQ0R19sWjVnVE5OdFhoaHAwdFozaUtyOEJyakFaNlJKaDdUZlNtYU8zNS0wODBEN2x6QW5adTRoV3V0TTcwa1I3ZUNk?oc=5",
       "pubDate": "Mon, 07 Dec 2026 05:33:46 GMT"
-    },
-    {
-      "title": "台股慘遭血洗！輝達財報延遲又牽出台灣出口疑雲 網憂「一串肉粽」恐還沒完股市",
-      "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNU1JPOFp1dl9jTDN0el9mVVZGYS1jd0lnM0ZvN3FWZGFPMnhXNTROanFVc1JiYWY1R2I3Y3B4S21vS0RBTzVacExybEFtcHpNTE45Qzl6UEZPTHl5SW5aUjVtV094TlNmMng2MWdaSFQ2YWtmbzRkOEpqeFBtT0hGR3lSXzkyUlF6M01XdHF1MnlJTmhuaVJkS2VsR0JsQmNvc2l1Qzh2YmwtNWlYazg3OW93SklHaWE5aGlnS2FXVXRuUXNuOHp0REVGOXRtaEthSXdBRWluakxIQ2lWWEJfVzF6WVE5UVJwUkp6T1pDbS14REdYcDRmVUNyTHlReG1BTERwQlVjZ2FITkhsalhRTUdwMVlfcHNoTXFVV0R2TW9JRmFHS0RkTDZ2aHI2ZTNoMFZSUHdfckVuajNJQU1fQUlYYVdwS180enZoRl9vbkVEYWpqTTFZemk2R1NmQnppa1BJV1RsZGdBMEMxeDU2cVBDaHd2OXFNZ01QaGhDTkd1ZFZkQjR3bFZhSnBSMXVEaGdLVkdiQWpGTXV1Z1JpTjlRNDhaSzV1S1E0cEQ3VUp6ZlZ5LUoyN1FpRkhicU9OUnFxdzdpY24?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 04:37:03 GMT"
-    },
-    {
-      "title": "輝達嚴查台廠！台股崩盤跌逾2千點 台達電逼近跌停股市",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOc1UxOUdySjJ6Z1poQllWQU1vRURZLUdsamJ4NV9QZGJLcXQ0Szg2TS1maV95ZUFBckVNWE9tRVVXN3dkTUJkLWFiekRmYXFiY0dWMy1KN1JaS1VhR1M5NXQ3Y0kzRm9JMkhCR2hsSHJBaldoUl9lUl9raFp1SXJWY0Z3RHZCbHNWUTktSGdobGpudkQ5dnBrbjRXckk0VGNacmxrUnBLV1VJb2c5ekN3MF9sNGw3XzVSbWMzaWZfTDVOaHdsbVNLZVk5VUZBUVZ4Z2Y5c0tCQmhGdHNpQ3piWGNQWndhZGJaRVBheXB0N3JleEg1d3AtVHBWaWFLX1pWOXpMek1sbmExTnlOamZLY0tyYmowVzJzWDE2dkxXVXl2VGcyVzNxdFJhRVd5ejlOQk9fZzgtQ2pXTmhLNUN4bmsyUTQtT3NEelFuT0YtRmJYM3BONFZ3TVVhTQ?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 01:41:19 GMT"
     }
   ]
 }
