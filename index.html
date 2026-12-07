@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>LU's 投資理財 - 股市儀表板</title>
+    <title>LU's 投資理財 - 家族分帳 ETF 儀表板</title>
 
-    <!-- 1. PWA & 多裝置 Icon 設定 (加入 ?v=2 強制瀏覽器更新快取) -->
-    <link rel="icon" type="image/png" sizes="32x32" href="./icon-512.png?v=2">
-    <link rel="icon" type="image/png" sizes="192x192" href="./icon-512.png?v=2">
-    <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png?v=2">
-    <link rel="shortcut icon" href="./icon-512.png?v=2">
+    <!-- 1. PWA & 多裝置 Icon 設定 -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./icon-512.png?v=3">
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-512.png?v=3">
+    <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png?v=3">
+    <link rel="shortcut icon" href="./icon-512.png?v=3">
 
     <!-- Apple iOS Safari 專用高畫質主畫面 PWA 設定 -->
-    <link rel="apple-touch-icon" sizes="192x192" href="./icon-512.png?v=2">
-    <link rel="apple-touch-icon" sizes="512x512" href="./icon-512.png?v=2">
+    <link rel="apple-touch-icon" sizes="192x192" href="./icon-512.png?v=3">
+    <link rel="apple-touch-icon" sizes="512x512" href="./icon-512.png?v=3">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -24,6 +24,12 @@
         :root {
             --yahoo-purple: #6001d2;
             --yahoo-purple-grad: linear-gradient(135deg, #6001d2, #8438df);
+            --yahoo-light-purple: #f3ebff;
+            --father-teal: #0d7a5f;
+            --father-teal-grad: linear-gradient(135deg, #0d7a5f, #159a78);
+            --father-light-teal: #e9f7f3;
+            --combined-slate: #2c3e50;
+            --combined-slate-grad: linear-gradient(135deg, #2c3e50, #465c71);
             --up-red: #ff333a;
             --down-green: #00a600;
             --bg-gray: #f5f8fa;
@@ -32,38 +38,95 @@
             --text-muted: #5a6673;
         }
 
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
-        body { background-color: var(--bg-gray); color: var(--text-main); padding: 4px; line-height: 1.4; overflow-x: hidden; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", Arial, sans-serif; }
+        body { background-color: var(--bg-gray); color: var(--text-main); padding: 4px; line-height: 1.45; overflow-x: hidden; }
         .dashboard-container { max-width: 1200px; margin: 0 auto; background: #fff; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); overflow: hidden; width: 100%; }
 
         /* 頂部導覽列 */
-        .header-nav { display: flex; align-items: flex-start; justify-content: space-between; padding: 10px 12px; border-bottom: 1px solid var(--border-color); flex-direction: column; gap: 8px; }
-        .header-title-box h1 { color: var(--yahoo-purple); font-size: 22px; font-weight: 900; letter-spacing: 0.5px; margin-bottom: 2px; }
-        .today-date { font-size: 12px; font-weight: bold; color: var(--text-muted); display: flex; align-items: center; gap: 4px; }
-        
+        .header-nav { display: flex; align-items: flex-start; justify-content: space-between; padding: 12px 14px; border-bottom: 1px solid var(--border-color); flex-direction: column; gap: 8px; }
+        .header-title-box h1 { color: var(--yahoo-purple); font-size: 22px; font-weight: 900; letter-spacing: 0.5px; margin-bottom: 2px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .version-pill { font-size: 11px; font-weight: 800; background: var(--yahoo-light-purple); color: var(--yahoo-purple); padding: 2px 8px; border-radius: 999px; letter-spacing: 0; }
+        .today-date { font-size: 12px; font-weight: bold; color: var(--text-muted); display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+
         .header-tabs { display: flex; gap: 6px; font-size: 11px; font-weight: bold; color: var(--text-muted); flex-wrap: wrap; width: 100%; }
-        .header-tabs .tab { padding: 3px 6px; border-radius: 4px; background: #f0f2f5; }
+        .header-tabs .tab { padding: 3px 8px; border-radius: 4px; background: #f0f2f5; }
         .header-tabs .tab.active { background: var(--yahoo-purple-grad); color: white; }
 
         /* 分頁工具列 */
         .toolbar { display: flex; padding: 6px 10px 0; border-bottom: 1px solid var(--border-color); background: #fff; gap: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; width: 100%; }
-        .toolbar-tab { padding: 8px 10px; font-size: 12px; font-weight: bold; color: var(--text-muted); cursor: pointer; border: 2px solid transparent; border-bottom: none; border-radius: 6px 6px 0 0; transition: 0.3s; white-space: nowrap; flex-shrink: 0; }
+        .toolbar-tab { padding: 9px 12px; font-size: 13px; font-weight: bold; color: var(--text-muted); cursor: pointer; border: 2px solid transparent; border-bottom: none; border-radius: 6px 6px 0 0; transition: 0.2s; white-space: nowrap; flex-shrink: 0; }
+        .toolbar-tab:hover { color: var(--yahoo-purple); }
         .toolbar-tab.active { color: var(--yahoo-purple); border-color: var(--border-color); border-bottom-color: #fff; margin-bottom: -2px; background: #fff; }
 
-        /* 總資產看板 */
-        .summary-section { padding: 12px; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid var(--border-color); }
-        .total-value-title { font-size: 12px; color: var(--text-muted); margin-right: 4px; font-weight: bold; }
-        .total-value { font-size: 24px; font-weight: 900; letter-spacing: -0.5px; }
-        .total-currency { font-size: 13px; font-weight: bold; color: var(--text-muted); margin-left: 3px; }
-        .pl-box { border-top: 1px solid var(--border-color); padding-top: 8px; display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; }
-        
+        /* 家族總資產看板與雙帳戶卡片 */
+        .overview-wrapper { padding: 12px; border-bottom: 1px solid var(--border-color); background: #fff; display: flex; flex-direction: column; gap: 12px; }
+        .combined-banner { background: linear-gradient(135deg, #faf7ff 0%, #f3faf8 100%); border: 1px solid var(--border-color); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+        .combined-top { display: flex; flex-direction: column; gap: 8px; justify-content: space-between; }
+        .total-value-title { font-size: 12px; color: var(--text-muted); font-weight: bold; display: block; margin-bottom: 2px; }
+        .total-value { font-size: 26px; font-weight: 900; letter-spacing: -0.5px; color: var(--text-main); }
+        .total-currency { font-size: 12px; font-weight: bold; color: var(--text-muted); margin-left: 4px; }
+        .reorg-badge { font-size: 11px; color: #475569; background: rgba(255,255,255,0.85); border: 1px solid #dbe2ea; padding: 4px 8px; border-radius: 6px; font-weight: 600; display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+
+        .pl-metrics { display: flex; gap: 16px; flex-wrap: wrap; border-top: 1px dashed #d6dce3; padding-top: 8px; }
+        .pl-metric-item { min-width: 120px; }
+
+        /* 比例視覺長條 */
+        .ratio-bar-wrap { display: flex; flex-direction: column; gap: 4px; }
+        .ratio-bar { width: 100%; height: 10px; border-radius: 999px; overflow: hidden; display: flex; background: #e9edf2; }
+        .ratio-seg-brother { background: var(--yahoo-purple-grad); height: 100%; transition: width 0.4s ease; }
+        .ratio-seg-father { background: var(--father-teal-grad); height: 100%; transition: width 0.4s ease; }
+        .ratio-labels { display: flex; justify-content: space-between; font-size: 11px; font-weight: bold; color: var(--text-muted); flex-wrap: wrap; gap: 6px; }
+
+        /* 大哥 vs 父親 雙帳戶摘要卡片 */
+        .account-cards-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+        .account-card { border-radius: 10px; padding: 12px 14px; border: 1.5px solid var(--border-color); background: #fff; display: flex; flex-direction: column; gap: 6px; transition: box-shadow 0.2s, transform 0.2s; }
+        .account-card.brother { border-color: #d6bcfa; background: linear-gradient(180deg, #fbf8ff 0%, #ffffff 100%); }
+        .account-card.father { border-color: #a7dfd0; background: linear-gradient(180deg, #f3fbf8 0%, #ffffff 100%); }
+        .account-card-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+        .account-badge { font-size: 12px; font-weight: 900; padding: 3px 9px; border-radius: 999px; display: inline-flex; align-items: center; gap: 4px; }
+        .account-badge.brother { background: var(--yahoo-purple); color: #fff; }
+        .account-badge.father { background: var(--father-teal); color: #fff; }
+        .account-lots-tag { font-size: 12px; font-weight: 800; color: var(--text-muted); }
+        .account-val-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+        .account-val { font-size: 22px; font-weight: 900; font-family: "Arial", sans-serif; letter-spacing: -0.3px; }
+        .account-val.brother { color: var(--yahoo-purple); }
+        .account-val.father { color: var(--father-teal); }
+        .account-sub-row { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 12px; color: var(--text-muted); border-top: 1px solid rgba(0,0,0,0.06); padding-top: 6px; }
+
+        /* 檢視模式切換膠囊 */
+        .view-switcher-bar { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; background: #fafbfc; border-bottom: 1px solid var(--border-color); flex-wrap: wrap; gap: 8px; }
+        .view-switcher-label { font-size: 12px; font-weight: 800; color: var(--text-muted); }
+        .view-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+        .view-pill { border: 1px solid #d0d7de; background: #fff; color: var(--text-muted); font-size: 12px; font-weight: 800; padding: 5px 11px; border-radius: 999px; cursor: pointer; transition: 0.2s; }
+        .view-pill:hover { border-color: var(--yahoo-purple); color: var(--yahoo-purple); }
+        .view-pill.active { background: var(--yahoo-purple); border-color: var(--yahoo-purple); color: #fff; }
+        .view-pill.active.father-pill { background: var(--father-teal); border-color: var(--father-teal); }
+        .view-pill.active.combined-pill { background: var(--combined-slate); border-color: var(--combined-slate); }
+
+        /* 分帳表格區塊 */
+        .portfolio-block { border-bottom: 6px solid var(--bg-gray); }
+        .portfolio-block.hidden { display: none; }
+        .portfolio-header { padding: 11px 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; background: #fff; border-bottom: 1px solid var(--border-color); }
+        .portfolio-header.brother-hdr { border-left: 5px solid var(--yahoo-purple); background: #fcfaff; }
+        .portfolio-header.father-hdr { border-left: 5px solid var(--father-teal); background: #f5fbf9; }
+        .portfolio-header.combined-hdr { border-left: 5px solid var(--combined-slate); background: #f8fafc; }
+        .portfolio-title { font-size: 15px; font-weight: 900; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+        .portfolio-title.brother { color: var(--yahoo-purple); }
+        .portfolio-title.father { color: var(--father-teal); }
+        .portfolio-title.combined { color: var(--combined-slate); }
+        .portfolio-meta { font-size: 12px; font-weight: bold; color: var(--text-muted); }
+
         /* ETF 行情表格 */
         .table-responsive { overflow-x: auto; width: 100%; -webkit-overflow-scrolling: touch; }
-        table { width: 100%; border-collapse: collapse; min-width: 580px; }
-        th { background: var(--yahoo-purple-grad); color: #ffffff; text-align: right; padding: 8px 6px; font-size: 12px; font-weight: bold; white-space: nowrap; cursor: pointer; user-select: none; }
-        th:first-child, td:first-child { text-align: left; padding-left: 10px; }
-        td { padding: 8px 6px; border-bottom: 1px solid var(--border-color); text-align: right; font-size: 13px; vertical-align: middle; }
-        
+        table.etf-table { width: 100%; border-collapse: collapse; min-width: 600px; }
+        table.etf-table th { background: var(--yahoo-purple-grad); color: #ffffff; text-align: right; padding: 8px 6px; font-size: 12px; font-weight: bold; white-space: nowrap; cursor: pointer; user-select: none; }
+        table.etf-table.father-table th { background: var(--father-teal-grad); }
+        table.etf-table.combined-table th { background: var(--combined-slate-grad); }
+        table.etf-table th:first-child, table.etf-table td:first-child { text-align: left; padding-left: 10px; }
+        table.etf-table td { padding: 8px 6px; border-bottom: 1px solid var(--border-color); text-align: right; font-size: 13px; vertical-align: middle; }
+        table.etf-table tfoot td { background: #f8f9fb; font-weight: 900; border-top: 2px solid #d5dbe2; border-bottom: none; font-size: 13px; }
+        .table-footnote { padding: 8px 12px; font-size: 12px; color: var(--text-muted); background: #fafcfd; border-top: 1px dashed var(--border-color); }
+
         .stock-id { font-size: 14px; font-weight: 900; color: #0057b8; text-decoration: none; display: inline-block; margin-right: 4px; }
         .stock-name { font-size: 11px; color: var(--text-muted); display: block; font-weight: bold; margin-top: 1px; }
         .num-strong { font-family: "Arial", sans-serif; font-weight: 900; font-size: 14px; }
@@ -71,83 +134,100 @@
         .text-up { color: var(--up-red); }
 
         /* 區塊標題 */
-        .section-title { font-size: 15px; font-weight: 900; padding: 12px 10px 8px; background: #fff; border-top: 6px solid var(--bg-gray); color: var(--text-main); display: flex; align-items: center; gap: 4px; }
-        
+        .section-title { font-size: 15px; font-weight: 900; padding: 12px 12px 8px; background: #fff; border-top: 6px solid var(--bg-gray); color: var(--text-main); display: flex; align-items: center; gap: 6px; }
+
         /* 走勢圖 */
-        .chart-wrapper { position: relative; padding: 10px; width: 100%; background: #fff; border-top: 6px solid var(--bg-gray); }
-        .chart-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 8px; flex-direction: column; gap: 4px; }
+        .chart-wrapper { position: relative; padding: 12px; width: 100%; background: #fff; }
+        .chart-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 8px; flex-direction: column; gap: 6px; }
         .chart-title-text { font-size: 15px; font-weight: 900; color: var(--text-main); margin: 0; }
-        .chart-legend { display: flex; gap: 8px; font-size: 11px; font-weight: bold; flex-wrap: wrap; }
-        
-        #chartTooltip { 
-            position: absolute; display: none; background: rgba(0, 0, 0, 0.9); color: #fff; 
-            padding: 8px 12px; border-radius: 6px; font-size: 12px; font-weight: bold; 
-            pointer-events: none; transform: translate(-50%, -130%); z-index: 100; 
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3); white-space: nowrap; line-height: 1.4; 
+        .chart-legend { display: flex; gap: 10px; font-size: 11px; font-weight: bold; flex-wrap: wrap; }
+
+        #chartTooltip {
+            position: absolute; display: none; background: rgba(0, 0, 0, 0.92); color: #fff;
+            padding: 8px 12px; border-radius: 6px; font-size: 12px; font-weight: bold;
+            pointer-events: none; transform: translate(-50%, -125%); z-index: 100;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3); white-space: nowrap; line-height: 1.5;
         }
-        
-        .chart-container-box { position: relative; width: 100%; height: 170px; margin-bottom: 6px; }
-        .chart-performance { font-size: 14px; font-weight: 900; color: var(--down-green); padding: 6px 10px 10px; background: #fff; margin-top: 4px; border-bottom: 1px solid var(--border-color); }
+
+        .chart-container-box { position: relative; width: 100%; height: 175px; margin-bottom: 6px; }
+        .chart-performance { font-size: 13px; font-weight: 900; color: var(--yahoo-purple); padding: 8px 10px; background: #f8f5ff; border-radius: 6px; margin-top: 18px; border-left: 4px solid var(--yahoo-purple); }
 
         /* 深度報告卡片樣式 */
-        .report-container { padding: 0 10px 12px; display: flex; flex-direction: column; gap: 10px; background: #fff; }
-        .report-card { background: #fff; border: 1px solid var(--border-color); border-radius: 6px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.03); }
-        .report-header { background: var(--bg-gray); padding: 8px 12px; font-size: 13px; font-weight: 900; color: var(--yahoo-purple); border-bottom: 1px solid var(--border-color); display: flex; align-items: center; gap: 4px; }
-        .report-body { padding: 10px; font-size: 12px; color: #333; }
-        .report-body ul { margin-left: 14px; margin-top: 4px; display: flex; flex-direction: column; gap: 3px; }
-        .report-body li { line-height: 1.35; margin-bottom: 2px; }
-        .highlight-box { background: #f0e6ff; color: var(--yahoo-purple); padding: 8px 10px; border-radius: 4px; font-weight: bold; margin-top: 8px; font-size: 12px; line-height: 1.4; border-left: 3px solid var(--yahoo-purple); }
-        
-        .insight-grid { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 8px; }
-        .insight-item { background: #f9f9f9; padding: 8px; border-radius: 4px; border-left: 3px solid #0057b8; font-size: 12px; }
+        .report-container { padding: 0 12px 14px; display: flex; flex-direction: column; gap: 10px; background: #fff; }
+        .report-card { background: #fff; border: 1px solid var(--border-color); border-radius: 8px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.03); }
+        .report-header { background: var(--bg-gray); padding: 9px 12px; font-size: 13px; font-weight: 900; color: var(--yahoo-purple); border-bottom: 1px solid var(--border-color); display: flex; align-items: center; gap: 6px; }
+        .report-body { padding: 12px; font-size: 13px; color: #333; }
+        .report-body ul, .report-body ol { margin-left: 18px; margin-top: 6px; display: flex; flex-direction: column; gap: 4px; }
+        .report-body li { line-height: 1.5; }
+        .highlight-box { background: var(--yahoo-light-purple); color: var(--yahoo-purple); padding: 9px 11px; border-radius: 6px; font-weight: bold; margin-top: 10px; font-size: 12px; line-height: 1.5; border-left: 3px solid var(--yahoo-purple); }
+        .highlight-box.teal { background: var(--father-light-teal); color: var(--father-teal); border-left-color: var(--father-teal); }
+
+        .insight-grid { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 10px; }
+        .insight-item { background: #f9f9f9; padding: 10px; border-radius: 6px; border-left: 3px solid #0057b8; font-size: 12px; line-height: 1.5; }
+        .insight-item.purple { border-left-color: var(--yahoo-purple); background: #faf6ff; }
+        .insight-item.teal { border-left-color: var(--father-teal); background: #f3fbf8; }
         .insight-item.orange { border-left-color: #e68a00; }
         .insight-item.green { border-left-color: #00a600; }
-        .insight-item h4 { margin: 0 0 2px 0; color: var(--text-main); font-size: 13px; }
+        .insight-item h4 { margin: 0 0 4px 0; color: var(--text-main); font-size: 13px; }
 
-        /* 持股明細與股息表手機自適應 */
-        .div-subtitle { font-size: 14px; font-weight: 900; margin: 10px; color: var(--text-main); }
-        .tag-div { background-color: #e8f5e9; color: #2e7d32; padding: 2px 5px; border-radius: 3px; font-size: 11px; font-weight: bold; }
-        .tag-buy { background-color: #ffe5e5; color: #d32f2f; padding: 2px 5px; border-radius: 3px; font-size: 11px; font-weight: bold; }
-        .details-table-responsive { overflow-x: auto; width: 100%; padding: 0 10px 12px; -webkit-overflow-scrolling: touch; }
-        .details-table { width: 100%; border-collapse: collapse; min-width: 360px; font-size: 12px; }
-        .details-table th { padding: 8px 6px; font-size: 12px; white-space: nowrap; }
-        .details-table td { padding: 8px 6px; font-size: 12px; word-break: break-all; }
+        /* 持股明細與異動紀錄表格 */
+        .div-subtitle { font-size: 14px; font-weight: 900; margin: 14px 12px 8px; color: var(--text-main); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+        .tag-div { background-color: #e8f5e9; color: #2e7d32; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold; display: inline-block; }
+        .tag-buy { background-color: #ffe5e5; color: #d32f2f; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold; display: inline-block; }
+        .tag-transfer { background-color: #f0e6ff; color: #6001d2; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold; display: inline-block; }
+        .details-table-responsive { overflow-x: auto; width: 100%; padding: 0 12px 12px; -webkit-overflow-scrolling: touch; }
+        .details-table { width: 100%; border-collapse: collapse; min-width: 440px; font-size: 12px; border: 1.5px solid var(--border-color); }
+        .details-table th { padding: 8px 6px; font-size: 12px; white-space: nowrap; color: #1d1e1f; background: #f0e6ff; text-align: right; font-weight: 800; border-bottom: 1px solid var(--border-color); }
+        .details-table th:first-child, .details-table td:first-child { text-align: left; padding-left: 10px; }
+        .details-table td { padding: 8px 6px; font-size: 12px; text-align: right; border-bottom: 1px solid var(--border-color); vertical-align: middle; }
+        .details-table.teal-head th { background: var(--father-light-teal); color: #0a5844; }
+        .details-table.warn-head th { background: #fff1f0; color: #b71c1c; }
+        .reconcile-banner { margin: 0 12px 12px; padding: 10px 12px; background: #eef9f2; border: 1px solid #b7e4c7; border-left: 4px solid #0d7a5f; border-radius: 6px; font-size: 12px; color: #14532d; font-weight: bold; line-height: 1.5; }
 
         .tab-content { display: none; }
-        .tab-content.active { display: block; animation: fadeIn 0.3s ease-in-out; }
+        .tab-content.active { display: block; animation: fadeIn 0.25s ease-in-out; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(2px); } to { opacity: 1; transform: translateY(0); } }
 
         /* 平板與電腦大螢幕微調 */
         @media (min-width: 768px) {
             body { padding: 15px; }
-            .header-nav { flex-direction: row; align-items: center; padding: 20px 25px; }
-            .header-tabs { width: auto; flex-wrap: nowrap; font-size: 15px; }
-            .summary-section { flex-direction: row; padding: 25px; }
-            .pl-box { border-top: none; border-left: 2px solid var(--border-color); padding-top: 0; padding-left: 30px; width: auto; }
+            .header-nav { flex-direction: row; align-items: center; padding: 18px 24px; }
+            .header-tabs { width: auto; flex-wrap: nowrap; font-size: 13px; }
+            .overview-wrapper { padding: 18px 24px; }
+            .combined-top { flex-direction: row; align-items: center; }
+            .account-cards-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+            .view-switcher-bar { padding: 10px 24px; }
+            .portfolio-header { padding: 12px 24px; }
+            .chart-wrapper { padding: 16px 24px; }
             .chart-header { flex-direction: row; align-items: center; }
-            .chart-container-box { height: 210px; }
+            .chart-container-box { height: 215px; }
             .insight-grid { grid-template-columns: repeat(2, 1fr); }
+            .report-container { padding: 0 24px 18px; }
             .report-body { padding: 16px; font-size: 14px; }
-            .details-table { min-width: 500px; font-size: 14px; }
-            .details-table th, .details-table td { font-size: 14px; padding: 10px 8px; }
-            .stock-id { font-size: 20px; }
-            .stock-name { font-size: 13px; }
+            .section-title { padding: 14px 24px 8px; }
+            .div-subtitle { margin: 16px 24px 8px; }
+            .details-table-responsive { padding: 0 24px 14px; }
+            .reconcile-banner { margin: 0 24px 14px; }
+            .details-table { min-width: 540px; font-size: 13px; }
+            .details-table th, .details-table td { font-size: 13px; padding: 10px 8px; }
+            .stock-id { font-size: 17px; }
+            .stock-name { font-size: 12px; }
         }
     </style>
 </head>
 <body>
 
     <div class="dashboard-container">
-        
+
         <!-- 頂部導覽列 -->
         <div class="header-nav">
             <div class="header-title-box">
-                <h1>LU's 投資理財</h1>
+                <h1>LU's 投資理財 <span class="version-pill">12/03 分帳更新版</span></h1>
                 <div class="today-date" id="today-date">🗓️ 載入日期中...</div>
             </div>
             <div class="header-tabs">
                 <span class="tab">首頁</span>
-                <span class="tab active">自選股</span>
+                <span class="tab active">家族分帳持股</span>
                 <span class="tab">台股行情</span>
                 <span class="tab">新聞</span>
             </div>
@@ -155,70 +235,218 @@
 
         <!-- 導覽分頁工具列 -->
         <div class="toolbar">
-            <div class="toolbar-tab active" data-target="tab-summary">摘要資料</div>
+            <div class="toolbar-tab active" data-target="tab-summary">📋 摘要與分帳庫存</div>
             <div class="toolbar-tab" data-target="tab-analysis">📊 深度解析與策略</div>
-            <div class="toolbar-tab" data-target="tab-details">持股明細 (股息統計)</div>
+            <div class="toolbar-tab" data-target="tab-details">🧾 12/3 異動與股息明細</div>
         </div>
 
-        <!-- ================= 分頁 1：摘要資料 ================= -->
+        <!-- ================= 分頁 1：摘要與分帳庫存 ================= -->
         <div id="tab-summary" class="tab-content active">
-            
-            <div class="summary-section">
-                <div>
-                    <span class="total-value-title">持有股票市值</span>
-                    <span class="total-value" id="total-value">$3,343,370</span><span class="total-currency">TWD</span>
-                </div>
-                <div class="pl-box">
-                    <div>
-                        <div class="total-value-title">已實現損益</div>
-                        <div class="num-strong">-</div>
+
+            <!-- 家族資產總覽 + 雙帳戶摘要卡 -->
+            <div class="overview-wrapper">
+                <!-- 合併現有總覽 -->
+                <div class="combined-banner">
+                    <div class="combined-top">
+                        <div>
+                            <span class="total-value-title">家族現有持股總市值（大哥 57 張 ＋ 父親 14 張 ＝ 71 張）</span>
+                            <div>
+                                <span class="total-value" id="combined-total-value">$2,809,570</span>
+                                <span class="total-currency">TWD</span>
+                            </div>
+                        </div>
+                        <div class="reorg-badge">
+                            ✅ 12/03 資產重組平衡：原 85 張 ＝ 過戶大哥 57 張 ＋ 賣出變現 14 張 ($405,590) ＋ 父親保留 14 張
+                        </div>
                     </div>
-                    <div>
-                        <div class="total-value-title">未實現損益 (未含應收配息)</div>
-                        <div class="text-down num-strong" id="unrealized-pl" style="font-size:17px;">▼ 47,260.00 (1.39%)</div>
+
+                    <div class="pl-metrics">
+                        <div class="pl-metric-item">
+                            <span class="total-value-title">今日合計市值變動</span>
+                            <div class="num-strong text-up" id="combined-day-pl">▲ $27,810 (+1.00%)</div>
+                        </div>
+                        <div class="pl-metric-item">
+                            <span class="total-value-title">較 12/02 重組基準 ($2,781,760)</span>
+                            <div class="num-strong text-up" id="combined-base-pl">▲ $27,810 (+1.00%)</div>
+                        </div>
+                        <div class="pl-metric-item">
+                            <span class="total-value-title">12/03 賣出變現（注入共同基金）</span>
+                            <div class="num-strong" style="color:var(--combined-slate);">$405,590 <span style="font-size:11px; color:var(--text-muted); font-weight:bold;">(14 張)</span></div>
+                        </div>
+                    </div>
+
+                    <!-- 持股現值比例條 -->
+                    <div class="ratio-bar-wrap">
+                        <div class="ratio-bar">
+                            <div class="ratio-seg-brother" id="ratio-bar-brother" style="width: 75.15%;"></div>
+                            <div class="ratio-seg-father" id="ratio-bar-father" style="width: 24.85%;"></div>
+                        </div>
+                        <div class="ratio-labels">
+                            <span style="color:var(--yahoo-purple);" id="ratio-label-brother">● 大哥現有 (57張)：75.15%</span>
+                            <span style="color:var(--father-teal);" id="ratio-label-father">● 父親現有 (14張)：24.85%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 雙帳戶專屬摘要卡片 -->
+                <div class="account-cards-grid">
+                    <!-- 大哥帳戶卡 -->
+                    <div class="account-card brother">
+                        <div class="account-card-header">
+                            <span class="account-badge brother">🟣 大哥現有（David / 盧相權）</span>
+                            <span class="account-lots-tag">5 檔｜共 57 張</span>
+                        </div>
+                        <div class="account-val-row">
+                            <div>
+                                <span class="account-val brother" id="brother-total-value">$2,111,320</span>
+                                <span class="total-currency">TWD</span>
+                            </div>
+                            <div class="num-strong text-up" id="brother-day-pl" style="font-size:14px;">今日 ▲ $17,490</div>
+                        </div>
+                        <div class="account-sub-row">
+                            <span>12/03 免稅贈與核定：<strong>$2,093,830</strong></span>
+                            <span id="brother-base-pl" class="text-up" style="font-weight:bold;">較核定 ▲ $17,490 (+0.84%)</span>
+                        </div>
+                    </div>
+
+                    <!-- 父親帳戶卡 -->
+                    <div class="account-card father">
+                        <div class="account-card-header">
+                            <span class="account-badge father">🟢 父親現有（盧朝調 集保保留）</span>
+                            <span class="account-lots-tag">3 檔保留｜共 14 張</span>
+                        </div>
+                        <div class="account-val-row">
+                            <div>
+                                <span class="account-val father" id="father-total-value">$698,250</span>
+                                <span class="total-currency">TWD</span>
+                            </div>
+                            <div class="num-strong text-up" id="father-day-pl" style="font-size:14px;">今日 ▲ $10,320</div>
+                        </div>
+                        <div class="account-sub-row">
+                            <span>12/02 保留基準：<strong>$687,930</strong></span>
+                            <span id="father-base-pl" class="text-up" style="font-weight:bold;">較基準 ▲ $10,320 (+1.50%)</span>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <div class="table-responsive">
-                <table id="etfTable">
-                    <thead>
-                        <tr>
-                            <th onclick="sortTable(0)">股名/股號 ⇅</th>
-                            <th onclick="sortTable(1)">持有張數 ⇅</th>
-                            <th onclick="sortTable(2)">收盤價 ⇅</th>
-                            <th onclick="sortTable(3)">今日漲跌 ⇅</th>
-                            <th onclick="sortTable(4)">漲跌幅(%) ⇅</th>
-                            <th onclick="sortTable(5)">市值占比 ⇅</th>
-                            <th onclick="sortTable(6)">今日市值 ⇅</th>
-                            <th onclick="sortTable(7)">成交量(張) ⇅</th>
-                        </tr>
-                    </thead>
-                    <tbody id="etf-tbody">
-                        <tr>
-                            <td colspan="8" style="text-align: center; padding: 20px; font-weight: bold;">正在同步最新走勢與股價數據...</td>
-                        </tr>
-                    </tbody>
-                </table>
+            <!-- 檢視切換列 -->
+            <div class="view-switcher-bar">
+                <span class="view-switcher-label">📌 庫存檢視模式：</span>
+                <div class="view-pills">
+                    <button type="button" class="view-pill active" data-view="split">分開呈現（大哥 ＋ 父親）</button>
+                    <button type="button" class="view-pill" data-view="brother">僅看大哥 (57張)</button>
+                    <button type="button" class="view-pill father-pill" data-view="father">僅看父親 (14張)</button>
+                    <button type="button" class="view-pill combined-pill" data-view="combined">家族合併 (71張)</button>
+                </div>
             </div>
 
-            <!-- 走勢圖與雙模組游標 (支援手機點擊與滑鼠 Hover) -->
+            <!-- ========== 獨立區塊 A：大哥現有持股 (57 張) ========== -->
+            <div class="portfolio-block" id="block-brother">
+                <div class="portfolio-header brother-hdr">
+                    <div class="portfolio-title brother">🟣 大哥現有持股（David / 盧相權）</div>
+                    <div class="portfolio-meta" id="brother-header-meta">共 57 張｜115/12/03 國稅局免稅贈與過戶</div>
+                </div>
+                <div class="table-responsive">
+                    <table class="etf-table brother-table" id="table-brother">
+                        <thead>
+                            <tr>
+                                <th onclick="sortTable('brother', 0)">股名/股號 ⇅</th>
+                                <th onclick="sortTable('brother', 1)">持有張數 ⇅</th>
+                                <th onclick="sortTable('brother', 2)">收盤價 ⇅</th>
+                                <th onclick="sortTable('brother', 3)">今日漲跌 ⇅</th>
+                                <th onclick="sortTable('brother', 4)">漲跌幅(%) ⇅</th>
+                                <th onclick="sortTable('brother', 5)">帳戶占比 ⇅</th>
+                                <th onclick="sortTable('brother', 6)">今日市值 ⇅</th>
+                                <th onclick="sortTable('brother', 7)">成交量(張) ⇅</th>
+                            </tr>
+                        </thead>
+                        <tbody id="etf-tbody-brother">
+                            <tr><td colspan="8" style="text-align:center; padding:18px; font-weight:bold;">正在同步最新股價數據...</td></tr>
+                        </tbody>
+                        <tfoot id="etf-tfoot-brother"></tfoot>
+                    </table>
+                </div>
+                <div class="table-footnote">
+                    💡 備註：以上 57 張係於民國 115 年 12 月 03 日完成國稅局贈與稅免稅過戶（核定價額合計 $2,093,830 元）。
+                </div>
+            </div>
+
+            <!-- ========== 獨立區塊 B：父親現有持股 (14 張) ========== -->
+            <div class="portfolio-block" id="block-father">
+                <div class="portfolio-header father-hdr">
+                    <div class="portfolio-title father">🟢 父親現有持股（盧朝調 集保保留庫存）</div>
+                    <div class="portfolio-meta" id="father-header-meta">共 14 張｜0056 (10張)、00713 (3張)、00919 (1張)</div>
+                </div>
+                <div class="table-responsive">
+                    <table class="etf-table father-table" id="table-father">
+                        <thead>
+                            <tr>
+                                <th onclick="sortTable('father', 0)">股名/股號 ⇅</th>
+                                <th onclick="sortTable('father', 1)">持有張數 ⇅</th>
+                                <th onclick="sortTable('father', 2)">收盤價 ⇅</th>
+                                <th onclick="sortTable('father', 3)">今日漲跌 ⇅</th>
+                                <th onclick="sortTable('father', 4)">漲跌幅(%) ⇅</th>
+                                <th onclick="sortTable('father', 5)">帳戶占比 ⇅</th>
+                                <th onclick="sortTable('father', 6)">今日市值 ⇅</th>
+                                <th onclick="sortTable('father', 7)">成交量(張) ⇅</th>
+                            </tr>
+                        </thead>
+                        <tbody id="etf-tbody-father">
+                            <tr><td colspan="8" style="text-align:center; padding:18px; font-weight:bold;">正在同步最新股價數據...</td></tr>
+                        </tbody>
+                        <tfoot id="etf-tfoot-father"></tfoot>
+                    </table>
+                </div>
+                <div class="table-footnote">
+                    📌 已全數結清標的：<strong>00878</strong>（過戶大哥 14 張 ＋ 12/03 賣出 3 張）、<strong>00918</strong>（過戶大哥 10 張 ＋ 12/03 賣出 2 張），目前父親集保庫存均為 0 張。
+                </div>
+            </div>
+
+            <!-- ========== 選用區塊 C：家族合併檢視 (71 張) ========== -->
+            <div class="portfolio-block hidden" id="block-combined">
+                <div class="portfolio-header combined-hdr">
+                    <div class="portfolio-title combined">🏛️ 家族合併現有持股（大哥 57 張 ＋ 父親 14 張）</div>
+                    <div class="portfolio-meta" id="combined-header-meta">共 71 張｜已扣除 12/03 賣出之 14 張</div>
+                </div>
+                <div class="table-responsive">
+                    <table class="etf-table combined-table" id="table-combined">
+                        <thead>
+                            <tr>
+                                <th onclick="sortTable('combined', 0)">股名/股號 ⇅</th>
+                                <th onclick="sortTable('combined', 1)">合計張數 (兄/父) ⇅</th>
+                                <th onclick="sortTable('combined', 2)">收盤價 ⇅</th>
+                                <th onclick="sortTable('combined', 3)">今日漲跌 ⇅</th>
+                                <th onclick="sortTable('combined', 4)">漲跌幅(%) ⇅</th>
+                                <th onclick="sortTable('combined', 5)">合併占比 ⇅</th>
+                                <th onclick="sortTable('combined', 6)">今日市值 ⇅</th>
+                                <th onclick="sortTable('combined', 7)">成交量(張) ⇅</th>
+                            </tr>
+                        </thead>
+                        <tbody id="etf-tbody-combined">
+                            <tr><td colspan="8" style="text-align:center; padding:18px; font-weight:bold;">正在同步最新股價數據...</td></tr>
+                        </tbody>
+                        <tfoot id="etf-tfoot-combined"></tfoot>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 走勢圖與雙模組游標 -->
             <div class="chart-wrapper" id="chartArea">
                 <div class="chart-header">
-                    <h3 class="chart-title-text">📉 走勢對照圖 (近一週)</h3>
+                    <h3 class="chart-title-text">📉 走勢對照圖 (近一週累計報酬率)</h3>
                     <div class="chart-legend" id="chart-legend">
-                        <span style="color:#6001d2;">── LU's 組合 (-1.39%)</span>
-                        <span style="color:#00a600;">- - 大盤 (-6.13%)</span>
+                        <span style="color:#6001d2;">── 大哥組合 57張</span>
+                        <span style="color:#0d7a5f;">── 父親組合 14張</span>
+                        <span style="color:#00a600;">- - 台灣加權指數</span>
                     </div>
                 </div>
 
                 <div id="chartTooltip"></div>
-                
-                <div class="chart-container-box" id="chart-svg-box">
-                    <!-- SVG 由 JavaScript 自動渲染點位，提供 RWD 支援 -->
-                </div>
-                
-                <div class="chart-performance" id="chart-perf" style="margin-top: 20px;">防禦韌性展現：本週跑贏大盤 +4.74%</div>
+
+                <div class="chart-container-box" id="chart-svg-box"></div>
+
+                <div class="chart-performance" id="chart-perf">正在計算近一週績效對照...</div>
             </div>
 
             <div class="section-title">📰 Yahoo 股市焦點 & 市場動態</div>
@@ -233,62 +461,204 @@
             <div class="section-title" style="border-top:none;">⏳ 正在加載深度解析資料...</div>
         </div>
 
-        <!-- ================= 分頁 3：持股明細 ================= -->
+        <!-- ================= 分頁 3：12/3 異動與股息明細 ================= -->
         <div id="tab-details" class="tab-content">
-            
-            <div class="section-title" style="border-top:none;">💰 民國115年 股息與交易明細統計</div>
-            
-            <div class="div-subtitle">📌 依 ETF 小計 (累計收益)</div>
+
+            <div class="section-title" style="border-top:none;">🔄 民國115年12月03日 資產重組與動態盤點總表</div>
+
+            <div class="reconcile-banner">
+                ✅ 帳實 100% 勾稽平衡驗證：原父親總持股 <strong>85 張</strong> ＝ 已免稅贈與過戶大哥 <strong>57 張</strong>（核定 $2,093,830）＋ 12/03 賣出變現 <strong>14 張</strong>（成交 $405,590）＋ 父親集保保留庫存 <strong>14 張</strong>。
+            </div>
+
             <div class="details-table-responsive">
-                <table class="details-table" style="border: 2px solid var(--border-color);">
-                    <thead style="background-color: #fafafa;">
+                <table class="details-table">
+                    <thead>
                         <tr>
-                            <th style="color:#1d1e1f; background:#f0e6ff; text-align:left; padding-left:10px;">ETF 名稱</th>
-                            <th style="color:#1d1e1f; background:#f0e6ff;">實收股息</th>
-                            <th style="color:#1d1e1f; background:#f0e6ff;">賣出入帳</th>
+                            <th>ETF 標的</th>
+                            <th>原持股(張)</th>
+                            <th>12/3 轉移大哥</th>
+                            <th>12/3 賣出變現</th>
+                            <th>父親現存(張)</th>
+                            <th>狀態說明</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <!-- 數據依據 115 年證券存摺與對帳單實收紀錄填寫 [cite: 18, 19, 23, 24, 25, 26, 30, 32] -->
-                        <tr><td style="font-weight:bold; text-align:left; padding-left:10px;">0056 元大高股息</td><td class="text-down num-strong">$31,040</td><td class="text-up num-strong">$164,801</td></tr>
-                        <tr><td style="font-weight:bold; text-align:left; padding-left:10px;">00919 群益台灣精選高息</td><td class="text-down num-strong">$42,480</td><td class="text-up num-strong">$31,754</td></tr>
-                        <tr><td style="font-weight:bold; text-align:left; padding-left:10px;">00918 大華優利高填息30</td><td class="text-down num-strong">$20,990</td><td class="num-strong" style="color:var(--text-muted);">-</td></tr>
-                        <tr><td style="font-weight:bold; text-align:left; padding-left:10px;">00878 國泰永續高股息</td><td class="text-down num-strong">$18,470</td><td class="num-strong" style="color:var(--text-muted);">-</td></tr>
-                        <tr><td style="font-weight:bold; text-align:left; padding-left:10px;">00713 元大台灣高息低波</td><td class="text-down num-strong">$12,490</td><td class="num-strong" style="color:var(--text-muted);">-</td></tr>
-                        <tr style="background-color: #fafafa;">
-                            <td style="font-size:14px; font-weight:900; text-align:left; padding-left:10px;">年度累計現金流</td>
-                            <td class="text-down num-strong" style="font-size:15px;">$125,470</td>
-                            <td class="text-up num-strong" style="font-size:15px;">$196,555</td>
+                        <tr>
+                            <td style="font-weight:bold;">0056 元大高股息</td>
+                            <td class="num-strong">21</td>
+                            <td class="num-strong" style="color:var(--yahoo-purple);">11</td>
+                            <td class="num-strong" style="color:var(--text-muted);">0</td>
+                            <td class="num-strong" style="color:var(--father-teal);">10</td>
+                            <td style="font-size:11px; color:var(--text-muted);">大哥 11 張／父留 10 張</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight:bold;">00919 群益台灣精選高息</td>
+                            <td class="num-strong">25</td>
+                            <td class="num-strong" style="color:var(--yahoo-purple);">15</td>
+                            <td class="num-strong text-up">9</td>
+                            <td class="num-strong" style="color:var(--father-teal);">1</td>
+                            <td style="font-size:11px; color:var(--text-muted);">大哥 15 張／賣 9 張／父留 1 張</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight:bold;">00713 元大台灣高息低波</td>
+                            <td class="num-strong">10</td>
+                            <td class="num-strong" style="color:var(--yahoo-purple);">7</td>
+                            <td class="num-strong" style="color:var(--text-muted);">0</td>
+                            <td class="num-strong" style="color:var(--father-teal);">3</td>
+                            <td style="font-size:11px; color:var(--text-muted);">大哥 7 張／父留 3 張</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight:bold;">00878 國泰永續高股息</td>
+                            <td class="num-strong">17</td>
+                            <td class="num-strong" style="color:var(--yahoo-purple);">14</td>
+                            <td class="num-strong text-up">3</td>
+                            <td class="num-strong" style="color:#999;">0</td>
+                            <td style="font-size:11px; color:#b71c1c; font-weight:bold;">父親庫存已結清</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight:bold;">00918 大華優利高填息30</td>
+                            <td class="num-strong">12</td>
+                            <td class="num-strong" style="color:var(--yahoo-purple);">10</td>
+                            <td class="num-strong text-up">2</td>
+                            <td class="num-strong" style="color:#999;">0</td>
+                            <td style="font-size:11px; color:#b71c1c; font-weight:bold;">父親庫存已結清</td>
+                        </tr>
+                        <tr style="background:#f8f9fb; font-weight:900;">
+                            <td>合計驗證</td>
+                            <td class="num-strong">85 張</td>
+                            <td class="num-strong" style="color:var(--yahoo-purple);">57 張</td>
+                            <td class="num-strong text-up">14 張</td>
+                            <td class="num-strong" style="color:var(--father-teal);">14 張</td>
+                            <td style="font-size:11px; color:#0d7a5f;">57 + 14 + 14 = 85 ✓</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 國稅局贈與過戶明細 -->
+            <div class="div-subtitle">🟣 115/12/03 免稅贈與過戶明細（父親 → 大哥 David，共 57 張）</div>
+            <div class="details-table-responsive">
+                <table class="details-table">
+                    <thead>
+                        <tr>
+                            <th>ETF 標的</th>
+                            <th>過戶股數</th>
+                            <th>過戶張數</th>
+                            <th>核定單價</th>
+                            <th>國稅局核定價額</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="font-weight:bold;">0056 元大高股息</td><td>11,000 股</td><td class="num-strong">11 張</td><td>$48.02</td><td class="num-strong">$528,220</td></tr>
+                        <tr><td style="font-weight:bold;">00919 群益台灣精選高息</td><td>15,000 股</td><td class="num-strong">15 張</td><td>$28.63</td><td class="num-strong">$429,450</td></tr>
+                        <tr><td style="font-weight:bold;">00713 元大台灣高息低波</td><td>7,000 股</td><td class="num-strong">7 張</td><td>$59.70</td><td class="num-strong">$417,900</td></tr>
+                        <tr><td style="font-weight:bold;">00878 國泰永續高股息</td><td>14,000 股</td><td class="num-strong">14 張</td><td>$29.54</td><td class="num-strong">$413,560</td></tr>
+                        <tr><td style="font-weight:bold;">00918 大華優利高填息30</td><td>10,000 股</td><td class="num-strong">10 張</td><td>$30.47</td><td class="num-strong">$304,700</td></tr>
+                        <tr style="background:#faf6ff; font-weight:900;">
+                            <td>贈與核定合計</td>
+                            <td>57,000 股</td>
+                            <td class="num-strong" style="color:var(--yahoo-purple);">57 張</td>
+                            <td>-</td>
+                            <td class="num-strong" style="color:var(--yahoo-purple);">$2,093,830</td>
                         </tr>
                     </tbody>
                 </table>
                 <div style="margin-top: 6px; font-size: 12px; color: var(--text-muted);">
-                    註：00878 已於 11/17 除息 1.25 元，在 12/11 正式發放入帳前，暫不納入實收股息 [cite: 23, 24]。
+                    註：依據財政部北區國稅局竹東稽徵所「贈與稅免稅證明書」（贈與日期 115/12/02、發給日期 115/12/03），依法免納贈與稅。
                 </div>
             </div>
 
-            <div class="div-subtitle" style="margin-top: 20px;">🗓️ 依日期紀錄 (滾動累計)</div>
+            <!-- 12/3 賣出變現明細 -->
+            <div class="div-subtitle">💵 115/12/03 父親賣出變現明細（共 14 張，成交總額 $405,590）</div>
             <div class="details-table-responsive">
-                <table class="details-table" style="border: 2px solid var(--border-color);">
-                    <thead style="background-color: #fafafa;">
+                <table class="details-table warn-head">
+                    <thead>
                         <tr>
-                            <th style="color:#1d1e1f; background:#f0e6ff; text-align:left; padding-left:8px; width:22%;">日期</th>
-                            <th style="color:#1d1e1f; background:#f0e6ff; text-align:center; width:18%;">類別</th>
-                            <th style="color:#1d1e1f; background:#f0e6ff; text-align:left; width:30%;">標的</th>
-                            <th style="color:#1d1e1f; background:#f0e6ff; width:30%;">金額</th>
+                            <th>ETF 標的</th>
+                            <th>賣出張數</th>
+                            <th>成交單價</th>
+                            <th>成交總額</th>
+                            <th>資金用途備註</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <!-- 依據交易對帳單、存摺明細與收益分配通知書之實收交易時間 [cite: 18, 19, 23, 24, 25, 26, 30, 32] -->
-                        <tr><td style="font-weight:bold; color:#666; text-align:left; padding-left:8px;">115/10/15</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00919</td><td class="text-down num-strong">+$27,490</td></tr>
-                        <tr><td style="font-weight:bold; color:#666; text-align:left; padding-left:8px;">115/10/15</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00918</td><td class="text-down num-strong">+$20,990</td></tr>
-                        <tr><td style="font-weight:bold; color:#666; text-align:left; padding-left:8px;">115/10/13</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00713</td><td class="text-down num-strong">+$12,490</td></tr>
-                        <tr><td style="font-weight:bold; color:#666; text-align:left; padding-left:8px;">115/09/18</td><td style="text-align:center;"><span class="tag-buy">賣出</span></td><td style="font-weight:bold; text-align:left; font-size:11px;">0056 / 00919</td><td class="text-up num-strong">+$86,721</td></tr>
-                        <tr><td style="font-weight:bold; color:#666; text-align:left; padding-left:8px;">115/09/15</td><td style="text-align:center;"><span class="tag-buy">賣出</span></td><td style="font-weight:bold; text-align:left;">0056</td><td class="text-up num-strong">+$109,834</td></tr>
-                        <tr><td style="font-weight:bold; color:#666; text-align:left; padding-left:8px;">115/09/11</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00878</td><td class="text-down num-strong">+$17,160</td></tr>
-                        <tr><td style="font-weight:bold; color:#666; text-align:left; padding-left:8px;">115/08/10</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">0056</td><td class="text-down num-strong">+$31,040</td></tr>
-                        <tr><td style="font-weight:bold; color:#666; text-align:left; padding-left:8px;">115/07/14</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00919</td><td class="text-down num-strong">+$14,990</td></tr>
-                        <tr><td style="font-weight:bold; color:#666; text-align:left; padding-left:8px;">115/06/12</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00878</td><td class="text-down num-strong">+$1,310</td></tr>
+                        <tr><td style="font-weight:bold;">00919 群益台灣精選高息</td><td class="num-strong">9 張</td><td>$28.43</td><td class="text-up num-strong">$255,870</td><td style="font-size:11px; color:var(--text-muted);">變現款撥入共同基金</td></tr>
+                        <tr><td style="font-weight:bold;">00878 國泰永續高股息</td><td class="num-strong">3 張</td><td>$29.60</td><td class="text-up num-strong">$88,800</td><td style="font-size:11px; color:var(--text-muted);">全數結清變現</td></tr>
+                        <tr><td style="font-weight:bold;">00918 大華優利高填息30</td><td class="num-strong">2 張</td><td>$30.46</td><td class="text-up num-strong">$60,920</td><td style="font-size:11px; color:var(--text-muted);">全數結清變現</td></tr>
+                        <tr style="background:#fff8f8; font-weight:900;">
+                            <td>12/03 賣出合計</td>
+                            <td class="num-strong text-up">14 張</td>
+                            <td>-</td>
+                            <td class="text-up num-strong">$405,590</td>
+                            <td style="font-size:11px; color:#b71c1c;">首期注入共同基金 $400,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div style="margin-top: 6px; font-size: 12px; color: var(--text-muted);">
+                    註：上述金額為成交總額（未扣除券商手續費及證交稅），實收交割淨額已撥付 NT$400,000 作為「盧家共同基金」初始專戶本金。
+                </div>
+            </div>
+
+            <!-- 民國115年 股息與交易明細統計 -->
+            <div class="section-title">💰 民國115年 股息與累計賣出統計（含 12/03 變現紀錄）</div>
+
+            <div class="div-subtitle">📌 依 ETF 小計 (年度累計現金流)</div>
+            <div class="details-table-responsive">
+                <table class="details-table teal-head">
+                    <thead>
+                        <tr>
+                            <th>ETF 名稱</th>
+                            <th>實收股息</th>
+                            <th>9月賣出淨額</th>
+                            <th>12/03 賣出成交</th>
+                            <th>年度賣出累計</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="font-weight:bold;">0056 元大高股息</td><td class="text-down num-strong">$31,040</td><td class="num-strong">$164,801</td><td style="color:var(--text-muted);">-</td><td class="text-up num-strong">$164,801</td></tr>
+                        <tr><td style="font-weight:bold;">00919 群益台灣精選高息</td><td class="text-down num-strong">$42,480</td><td class="num-strong">$31,754</td><td class="num-strong">$255,870</td><td class="text-up num-strong">$287,624</td></tr>
+                        <tr><td style="font-weight:bold;">00918 大華優利高填息30</td><td class="text-down num-strong">$20,990</td><td style="color:var(--text-muted);">-</td><td class="num-strong">$60,920</td><td class="text-up num-strong">$60,920</td></tr>
+                        <tr><td style="font-weight:bold;">00878 國泰永續高股息</td><td class="text-down num-strong">$18,470</td><td style="color:var(--text-muted);">-</td><td class="num-strong">$88,800</td><td class="text-up num-strong">$88,800</td></tr>
+                        <tr><td style="font-weight:bold;">00713 元大台灣高息低波</td><td class="text-down num-strong">$12,490</td><td style="color:var(--text-muted);">-</td><td style="color:var(--text-muted);">-</td><td style="color:var(--text-muted);">-</td></tr>
+                        <tr style="background-color: #f8f9fb; font-weight:900;">
+                            <td style="font-size:13px;">年度累計現金流</td>
+                            <td class="text-down num-strong" style="font-size:14px;">$125,470</td>
+                            <td class="num-strong">$196,555</td>
+                            <td class="num-strong">$405,590</td>
+                            <td class="text-up num-strong" style="font-size:14px;">$602,145</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div style="margin-top: 6px; font-size: 12px; color: var(--text-muted);">
+                    註：00878 已於 11/17 除息 1.25 元（基準日為父親原持有 17 張），預計 12/11 發放 <strong>$21,250</strong>（未入帳前暫不納入實收股息）。
+                </div>
+            </div>
+
+            <div class="div-subtitle">🗓️ 依日期紀錄 (滾動累計)</div>
+            <div class="details-table-responsive">
+                <table class="details-table">
+                    <thead>
+                        <tr>
+                            <th style="width:20%;">日期</th>
+                            <th style="text-align:center; width:18%;">類別</th>
+                            <th style="text-align:left; width:36%;">標的與摘要</th>
+                            <th style="width:26%;">金額</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="background:#faf6ff;"><td style="font-weight:bold; color:var(--yahoo-purple);">115/12/03</td><td style="text-align:center;"><span class="tag-transfer">贈與過戶</span></td><td style="font-weight:bold; text-align:left;">父親 → 大哥 5 檔共 57 張（免稅證明）</td><td class="num-strong" style="color:var(--yahoo-purple);">核定 $2,093,830</td></tr>
+                        <tr style="background:#fffafa;"><td style="font-weight:bold; color:#b71c1c;">115/12/03</td><td style="text-align:center;"><span class="tag-buy">賣出</span></td><td style="font-weight:bold; text-align:left;">00919（賣 9 張 @ $28.43）</td><td class="text-up num-strong">+$255,870</td></tr>
+                        <tr style="background:#fffafa;"><td style="font-weight:bold; color:#b71c1c;">115/12/03</td><td style="text-align:center;"><span class="tag-buy">賣出</span></td><td style="font-weight:bold; text-align:left;">00878（賣 3 張 @ $29.60，結清）</td><td class="text-up num-strong">+$88,800</td></tr>
+                        <tr style="background:#fffafa;"><td style="font-weight:bold; color:#b71c1c;">115/12/03</td><td style="text-align:center;"><span class="tag-buy">賣出</span></td><td style="font-weight:bold; text-align:left;">00918（賣 2 張 @ $30.46，結清）</td><td class="text-up num-strong">+$60,920</td></tr>
+                        <tr><td style="font-weight:bold; color:#666;">115/10/15</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00919（25 張配息實付）</td><td class="text-down num-strong">+$27,490</td></tr>
+                        <tr><td style="font-weight:bold; color:#666;">115/10/15</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00918（12 張配息實付）</td><td class="text-down num-strong">+$20,990</td></tr>
+                        <tr><td style="font-weight:bold; color:#666;">115/10/13</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00713（10 張配息實付）</td><td class="text-down num-strong">+$12,490</td></tr>
+                        <tr><td style="font-weight:bold; color:#666;">115/09/18</td><td style="text-align:center;"><span class="tag-buy">賣出</span></td><td style="font-weight:bold; text-align:left;">0056 / 00919（各賣 1 張交割入帳）</td><td class="text-up num-strong">+$86,721</td></tr>
+                        <tr><td style="font-weight:bold; color:#666;">115/09/15</td><td style="text-align:center;"><span class="tag-buy">賣出</span></td><td style="font-weight:bold; text-align:left;">0056（賣 2 張交割入帳）</td><td class="text-up num-strong">+$109,834</td></tr>
+                        <tr><td style="font-weight:bold; color:#666;">115/09/11</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00878（配息實付）</td><td class="text-down num-strong">+$17,160</td></tr>
+                        <tr><td style="font-weight:bold; color:#666;">115/08/10</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">0056（配息實付）</td><td class="text-down num-strong">+$31,040</td></tr>
+                        <tr><td style="font-weight:bold; color:#666;">115/07/14</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00919（配息實付）</td><td class="text-down num-strong">+$14,990</td></tr>
+                        <tr><td style="font-weight:bold; color:#666;">115/06/12</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00878（2 張配息實付）</td><td class="text-down num-strong">+$1,310</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -297,48 +667,244 @@
 
     </div>
 
-    <!-- 腳本與自動化渲染模組 -->
+    <!-- 腳本與自動化分帳計算引擎 -->
     <script>
-        // 【100% 安全備用數據 (Fallback Data)】: 當 data.json 讀取失敗時，自動無縫接軌！
+        // 【12/03 資產重組後權威分帳持股配置】：即時從線上 data.json 報價動態重算，新舊版 data.json 均 100% 相容
+        const ACCOUNT_CONFIG = {
+            brother: {
+                label: '大哥現有（David / 盧相權）',
+                baselineDate: '12/02 贈與核定',
+                baselineValue: 2093830,
+                holdings: [
+                    { id: '0056.TW',  name: '元大高股息',       lots: 11, basePrice: 48.02 },
+                    { id: '00919.TW', name: '群益台灣精選高息', lots: 15, basePrice: 28.63 },
+                    { id: '00713.TW', name: '元大台灣高息低波', lots: 7,  basePrice: 59.70 },
+                    { id: '00878.TW', name: '國泰永續高股息',   lots: 14, basePrice: 29.54 },
+                    { id: '00918.TW', name: '大華優利高填息30', lots: 10, basePrice: 30.47 }
+                ]
+            },
+            father: {
+                label: '父親現有（盧朝調 集保保留）',
+                baselineDate: '12/02 重組基準',
+                baselineValue: 687930,
+                holdings: [
+                    { id: '0056.TW',  name: '元大高股息',       lots: 10, basePrice: 48.02 },
+                    { id: '00713.TW', name: '元大台灣高息低波', lots: 3,  basePrice: 59.70 },
+                    { id: '00919.TW', name: '群益台灣精選高息', lots: 1,  basePrice: 28.63 }
+                ]
+            },
+            sold1203: {
+                totalLots: 14,
+                grossAmount: 405590,
+                fundInjected: 400000
+            }
+        };
+
+        // 【100% 安全備用數據 (2026/12/03 收盤基準)】：當離線打開或 data.json 無法讀取時自動無縫接軌
         const FALLBACK_DATA = {
-            "trade_date": "民國115年11月18日",
-            "updated_at": "13:30:00 (歷史收盤基準)",
-            "total_value": 3343370,
-            "baseline_diff": -47260,
-            "baseline_diff_pct": -1.39,
+            "trade_date": "2026/12/03",
+            "updated_at": "2026年12月05日 01:13 (備用收盤基準)",
+            "taiex": { "close": 42043.09, "change": 791.08, "change_pct": 1.92, "high": 42212.98, "low": 41034.21, "range": 1178.77 },
+            "macro": {
+                "tsmc":   { "close": 2315.0,   "change": 5.0,     "change_pct": 0.22 },
+                "nasdaq": { "close": 24298.16, "change": -474.86, "change_pct": -1.92 },
+                "sox":    { "close": 9496.68,  "change": -505.61, "change_pct": -5.05 },
+                "us10y":  { "close": 5.01,     "change": -0.07,   "change_pct": -1.38 },
+                "dxy":    { "close": 104.81,   "change": -0.23,   "change_pct": -0.22 },
+                "usdtwd": { "close": 33.02,    "change": 0.06,    "change_pct": 0.18 }
+            },
             "etfs": [
-                { "id": "0056.TW", "name": "元大高股息", "lots": 21, "close": 49.92, "change": -0.68, "change_pct": -1.34, "weight": 31.36, "market_val": 1048320, "volume": 69210 },
-                { "id": "00919.TW", "name": "群益台灣精選高息", "lots": 25, "close": 30.39, "change": -0.05, "change_pct": -0.16, "weight": 22.72, "market_val": 759750, "volume": 128440 },
-                { "id": "00713.TW", "name": "元大台灣高息低波", "lots": 10, "close": 62.80, "change": -0.40, "change_pct": -0.63, "weight": 18.78, "market_val": 628000, "volume": 32110 },
-                { "id": "00878.TW", "name": "國泰永續高股息", "lots": 17, "close": 30.86, "change": -0.14, "change_pct": -0.45, "weight": 15.69, "market_val": 524620, "volume": 84320 },
-                { "id": "00918.TW", "name": "大華優利高填息30", "lots": 12, "close": 31.89, "change": -0.11, "change_pct": -0.34, "weight": 11.45, "market_val": 382680, "volume": 41530 }
+                { "id": "0056.TW",  "name": "元大高股息",       "lots": 21, "close": 48.99, "change": 0.97, "change_pct": 2.02, "volume": 20992 },
+                { "id": "00919.TW", "name": "群益台灣精選高息", "lots": 16, "close": 28.65, "change": 0.02, "change_pct": 0.07, "volume": 136903 },
+                { "id": "00713.TW", "name": "元大台灣高息低波", "lots": 10, "close": 59.90, "change": 0.20, "change_pct": 0.34, "volume": 2582 },
+                { "id": "00878.TW", "name": "國泰永續高股息",   "lots": 14, "close": 29.77, "change": 0.23, "change_pct": 0.78, "volume": 29777 },
+                { "id": "00918.TW", "name": "大華優利高填息30", "lots": 10, "close": 30.66, "change": 0.19, "change_pct": 0.62, "volume": 35498 }
             ],
             "chart": [
-                { "date": "11/12", "lu": 0.50, "taiex": 1.10 },
-                { "date": "11/13", "lu": -0.10, "taiex": -0.85 },
-                { "date": "11/14", "lu": -0.45, "taiex": -2.30 },
-                { "date": "11/15", "lu": -1.15, "taiex": -4.20 },
-                { "date": "11/18", "lu": -1.39, "taiex": -6.13 }
+                { "date": "11/26", "lu": 0.00, "brother": 0.00, "father": 0.00, "taiex": 0.00 },
+                { "date": "11/27", "lu": -0.68, "brother": -0.66, "father": -0.74, "taiex": 0.40 },
+                { "date": "11/30", "lu": 0.83, "brother": 0.81, "father": 0.89, "taiex": 5.03 },
+                { "date": "12/01", "lu": 1.44, "brother": 1.38, "father": 1.62, "taiex": 6.10 },
+                { "date": "12/02", "lu": 0.18, "brother": 0.16, "father": 0.24, "taiex": 5.36 },
+                { "date": "12/03", "lu": 1.09, "brother": 1.00, "father": 1.74, "taiex": 7.38 }
             ],
-            "taiex": { "close": 39701, "change": -1873, "change_pct": -4.51, "range": 3700, "high": 40150, "low": 36450 },
-            "macro": {
-                "tsmc": { "close": 880, "change": -15, "change_pct": -1.68 },
-                "nasdaq": { "close": 18139, "change": -120, "change_pct": -0.66 },
-                "sox": { "close": 4820, "change": -45, "change_pct": -0.92 },
-                "us10y": { "close": 4.43 },
-                "dxy": { "close": 106.68 },
-                "usdtwd": { "close": 32.54 }
-            },
             "news": [
-                { "title": "【市場分析】0050吸金近7000億還輸了？高股息ETF跌幅與波動性全面解析", "pubDate": "2026-11-02", "link": "https://wantrich.chinatimes.com/news/20261102900002-420401" },
-                { "title": "外資倒貨免驚？投信砸187億護盤台積電、防禦型金控股", "pubDate": "2026-11-08", "link": "https://wantrich.chinatimes.com/news/20261108900081-420101" },
-                { "title": "台股大震盪失守年線！國家隊砸 221 億銀彈強勢護盤 搶救名單曝光", "pubDate": "2026-11-06", "link": "https://wantrich.chinatimes.com/news/20261106900370-420101" },
-                { "title": "外資大砍 1073 億創史上第 8 大紀錄 網友熱議：『大的要來了？』", "pubDate": "2026-11-03", "link": "https://fnc.ebc.net.tw/fncnews/stock/221829" }
+                { "title": "權值股撐不住台股遇千點殺盤摔下4萬1！台達電衝高後翻黑、資安股亮起一排紅燈｜Yahoo財經掃描股市", "pubDate": "2026-12-04", "link": "https://tw.stock.yahoo.com/" },
+                { "title": "台股反彈遇壓！台積電、聯發科成突破關鍵股市", "pubDate": "2026-12-04", "link": "https://tw.stock.yahoo.com/" },
+                { "title": "台股漲261點！記憶體集體回神 聯發科、台達電噴4%股市", "pubDate": "2026-12-04", "link": "https://tw.stock.yahoo.com/" },
+                { "title": "近600萬股民注意！0050、0056換股 聯發科、京元電遭踢股市", "pubDate": "2026-12-04", "link": "https://tw.stock.yahoo.com/" }
             ]
         };
 
+        // 依最新即時報價計算單一帳戶完整明細
+        function buildPortfolio(holdingsConfig, quoteMap, baselineValue) {
+            let totalValue = 0;
+            let totalDayChange = 0;
+            let totalLots = 0;
+
+            const rows = holdingsConfig.map(item => {
+                const q = quoteMap[item.id] || { close: item.basePrice, change: 0, change_pct: 0, volume: 0 };
+                const close = Number(q.close) || 0;
+                const change = Number(q.change) || 0;
+                const changePct = Number(q.change_pct) || 0;
+                const volume = Number(q.volume) || 0;
+                const marketVal = Math.round(close * item.lots * 1000);
+                const dayChangeVal = Math.round(change * item.lots * 1000);
+
+                totalValue += marketVal;
+                totalDayChange += dayChangeVal;
+                totalLots += item.lots;
+
+                return {
+                    id: item.id,
+                    name: item.name,
+                    lots: item.lots,
+                    close,
+                    change,
+                    change_pct: changePct,
+                    market_val: marketVal,
+                    day_change_val: dayChangeVal,
+                    volume
+                };
+            });
+
+            rows.forEach(r => {
+                r.weight = totalValue > 0 ? Number(((r.market_val / totalValue) * 100).toFixed(2)) : 0;
+            });
+
+            const prevTotal = totalValue - totalDayChange;
+            const dayChangePct = prevTotal > 0 ? (totalDayChange / prevTotal) * 100 : 0;
+            const baseDiff = totalValue - baselineValue;
+            const baseDiffPct = baselineValue > 0 ? (baseDiff / baselineValue) * 100 : 0;
+
+            return {
+                rows,
+                totalLots,
+                totalValue,
+                totalDayChange,
+                dayChangePct,
+                baselineValue,
+                baseDiff,
+                baseDiffPct
+            };
+        }
+
+        // 建立家族合併 (71 張) 明細
+        function buildCombinedPortfolio(brotherPort, fatherPort, quoteMap) {
+            const ids = ['0056.TW', '00919.TW', '00713.TW', '00878.TW', '00918.TW'];
+            const bMap = Object.fromEntries(brotherPort.rows.map(r => [r.id, r]));
+            const fMap = Object.fromEntries(fatherPort.rows.map(r => [r.id, r]));
+
+            const totalValue = brotherPort.totalValue + fatherPort.totalValue;
+            const totalDayChange = brotherPort.totalDayChange + fatherPort.totalDayChange;
+            const totalLots = brotherPort.totalLots + fatherPort.totalLots;
+            const baselineValue = brotherPort.baselineValue + fatherPort.baselineValue;
+
+            const rows = ids.map(id => {
+                const b = bMap[id];
+                const f = fMap[id];
+                const q = quoteMap[id] || b || f || { close: 0, change: 0, change_pct: 0, volume: 0, name: '' };
+                const bLots = b ? b.lots : 0;
+                const fLots = f ? f.lots : 0;
+                const lots = bLots + fLots;
+                const marketVal = (b ? b.market_val : 0) + (f ? f.market_val : 0);
+
+                return {
+                    id,
+                    name: (b && b.name) || (f && f.name) || q.name,
+                    lots,
+                    bLots,
+                    fLots,
+                    close: Number(q.close) || 0,
+                    change: Number(q.change) || 0,
+                    change_pct: Number(q.change_pct) || 0,
+                    weight: totalValue > 0 ? Number(((marketVal / totalValue) * 100).toFixed(2)) : 0,
+                    market_val: marketVal,
+                    volume: Number(q.volume) || 0
+                };
+            });
+
+            const prevTotal = totalValue - totalDayChange;
+            const dayChangePct = prevTotal > 0 ? (totalDayChange / prevTotal) * 100 : 0;
+            const baseDiff = totalValue - baselineValue;
+            const baseDiffPct = baselineValue > 0 ? (baseDiff / baselineValue) * 100 : 0;
+
+            return {
+                rows,
+                totalLots,
+                totalValue,
+                totalDayChange,
+                dayChangePct,
+                baselineValue,
+                baseDiff,
+                baseDiffPct
+            };
+        }
+
+        function formatSignedMoney(val, pct, prefix = '') {
+            const isFlat = val === 0;
+            const isUp = val > 0;
+            const arrow = isFlat ? '—' : (isUp ? '▲' : '▼');
+            const cls = isFlat ? '' : (isUp ? 'text-up' : 'text-down');
+            const sign = isUp ? '+' : (val < 0 ? '-' : '');
+            const pctStr = typeof pct === 'number' ? ` (${sign}${Math.abs(pct).toFixed(2)}%)` : '';
+            return {
+                cls,
+                text: `${prefix}${arrow} $${Math.abs(val).toLocaleString()}${pctStr}`
+            };
+        }
+
+        function renderPortfolioTable(tbodyId, tfootId, port, isCombined = false) {
+            const tbody = document.getElementById(tbodyId);
+            const tfoot = document.getElementById(tfootId);
+            if (!tbody) return;
+
+            tbody.innerHTML = port.rows.map(etf => {
+                const isUp = etf.change > 0;
+                const isFlat = etf.change === 0;
+                const colorCls = isFlat ? '' : (isUp ? 'text-up' : 'text-down');
+                const arrow = isFlat ? '-' : (isUp ? '▲' : '▼');
+                const lotsHtml = isCombined
+                    ? `${etf.lots} 張 <span style="font-size:11px; color:var(--text-muted); font-weight:normal;">(兄${etf.bLots}/父${etf.fLots})</span>`
+                    : `${etf.lots} 張`;
+
+                return `
+                    <tr>
+                        <td>
+                            <div style="display:flex; align-items:baseline; flex-wrap:wrap; gap:4px;">
+                                <a href="https://tw.stock.yahoo.com/quote/${etf.id}" target="_blank" class="stock-id">${etf.id.replace('.TW','')}</a>
+                            </div>
+                            <span class="stock-name">${etf.name}</span>
+                        </td>
+                        <td class="sort-val" data-sort="${etf.lots}" style="color:var(--text-main); font-weight:bold;">${lotsHtml}</td>
+                        <td class="${colorCls} num-strong sort-val" data-sort="${etf.close}">${etf.close.toFixed(2)}</td>
+                        <td class="${colorCls} num-strong sort-val" data-sort="${etf.change}">${arrow} ${Math.abs(etf.change).toFixed(2)}</td>
+                        <td class="${colorCls} num-strong sort-val" data-sort="${etf.change_pct}">${arrow} ${Math.abs(etf.change_pct).toFixed(2)}%</td>
+                        <td class="num-strong sort-val" data-sort="${etf.weight}">${etf.weight.toFixed(2)}%</td>
+                        <td class="num-strong sort-val" data-sort="${etf.market_val}">$${etf.market_val.toLocaleString()}</td>
+                        <td class="num-strong sort-val" data-sort="${etf.volume}">${etf.volume.toLocaleString()}</td>
+                    </tr>
+                `;
+            }).join('');
+
+            if (tfoot) {
+                const dayFmt = formatSignedMoney(port.totalDayChange, port.dayChangePct);
+                tfoot.innerHTML = `
+                    <tr>
+                        <td style="text-align:left; padding-left:10px;">合計小計</td>
+                        <td>${port.totalLots} 張</td>
+                        <td>-</td>
+                        <td colspan="2" class="${dayFmt.cls}" style="font-size:12px;">今日 ${dayFmt.text}</td>
+                        <td>100.00%</td>
+                        <td class="num-strong">$${port.totalValue.toLocaleString()}</td>
+                        <td>-</td>
+                    </tr>
+                `;
+            }
+        }
+
         document.addEventListener('DOMContentLoaded', function() {
-            // ================= 1. 事件優先註冊：切換分頁功能 (絕對不會死機) =================
+            // ================= 1. 頁籤切換 =================
             const tabs = document.querySelectorAll('.toolbar-tab');
             const contents = document.querySelectorAll('.tab-content');
             tabs.forEach(tab => {
@@ -347,107 +913,138 @@
                     tabs.forEach(t => t.classList.remove('active'));
                     contents.forEach(c => c.classList.remove('active'));
                     this.classList.add('active');
-                    const targetId = this.getAttribute('data-target');
-                    const targetEl = document.getElementById(targetId);
+                    const targetEl = document.getElementById(this.getAttribute('data-target'));
                     if (targetEl) targetEl.classList.add('active');
                 });
             });
 
-            // ================= 2. 動態讀取 / 防禦數據載入邏輯 =================
-            async function loadLiveData() {
-                let data = FALLBACK_DATA; // 預設使用防禦數據
+            // ================= 2. 檢視模式切換 (分開呈現 / 僅看大哥 / 僅看父親 / 家族合併) =================
+            const viewPills = document.querySelectorAll('.view-pill');
+            const blockBrother = document.getElementById('block-brother');
+            const blockFather = document.getElementById('block-father');
+            const blockCombined = document.getElementById('block-combined');
 
+            viewPills.forEach(pill => {
+                pill.addEventListener('click', function() {
+                    viewPills.forEach(p => p.classList.remove('active'));
+                    this.classList.add('active');
+                    const mode = this.getAttribute('data-view');
+
+                    blockBrother.classList.toggle('hidden', mode !== 'split' && mode !== 'brother');
+                    blockFather.classList.toggle('hidden', mode !== 'split' && mode !== 'father');
+                    blockCombined.classList.toggle('hidden', mode !== 'combined');
+                });
+            });
+
+            // ================= 3. 讀取線上 data.json 並自動分帳渲染 =================
+            async function loadLiveData() {
+                let data = FALLBACK_DATA;
                 try {
                     const res = await fetch('./data.json?t=' + Date.now());
                     if (res.ok) {
                         data = await res.json();
-                        console.log('成功同步最新線上 data.json 數據');
-                    } else {
-                        console.warn('線上 data.json 不存在或載入失敗，已自動啟用預置防禦數據');
                     }
                 } catch (err) {
-                    console.error('資料讀取異常，已無縫切換為 11/18 歷史備用數據', err);
+                    console.warn('改用內建 12/03 備用收盤數據：', err);
                 }
-
-                // 開始安全渲染 (有 try/catch 保護，不怕變數缺失)
-                try { renderUI(data); } catch(e) { console.error('UI 渲染出錯：', e); }
+                try { renderUI(data); } catch (e) { console.error('UI 渲染失敗：', e); }
             }
 
             function renderUI(data) {
-                // (1) 更新日期、市值與損益 [cite: 22]
+                // 建立報價查詢表 (同時相容舊版 data.json 與新版分帳 data.json)
+                const quoteMap = {};
+                const rawList = data.etfs || [];
+                rawList.forEach(e => { quoteMap[e.id] = e; });
+                if (data.brother && Array.isArray(data.brother.etfs)) {
+                    data.brother.etfs.forEach(e => { if (!quoteMap[e.id]) quoteMap[e.id] = e; });
+                }
+                if (data.father && Array.isArray(data.father.etfs)) {
+                    data.father.etfs.forEach(e => { if (!quoteMap[e.id]) quoteMap[e.id] = e; });
+                }
+
+                // 動態計算大哥 (57張)、父親 (14張) 與家族合計 (71張)
+                const brotherPort = buildPortfolio(ACCOUNT_CONFIG.brother.holdings, quoteMap, ACCOUNT_CONFIG.brother.baselineValue);
+                const fatherPort = buildPortfolio(ACCOUNT_CONFIG.father.holdings, quoteMap, ACCOUNT_CONFIG.father.baselineValue);
+                const combinedPort = buildCombinedPortfolio(brotherPort, fatherPort, quoteMap);
+
+                // (1) 日期與頂部總覽
                 const dateEl = document.getElementById('today-date');
                 if (dateEl) {
-                    dateEl.innerText = `🗓️ 資料日期：${data.trade_date || '讀取中...'} (最晚同步於 ${data.updated_at || ''})`;
+                    dateEl.innerText = `🗓️ 資料日期：${data.trade_date || '讀取中...'}（同步於 ${data.updated_at || ''}）`;
                 }
 
-                const valueEl = document.getElementById('total-value');
-                if (valueEl) {
-                    valueEl.innerText = '$' + (data.total_value || 0).toLocaleString();
-                }
+                document.getElementById('combined-total-value').innerText = '$' + combinedPort.totalValue.toLocaleString();
 
-                const plEl = document.getElementById('unrealized-pl');
-                if (plEl) {
-                    const diff = data.baseline_diff || 0;
-                    const diffPct = data.baseline_diff_pct || 0;
-                    const isUp = diff >= 0;
-                    const arrow = isUp ? '▲' : '▼';
-                    plEl.className = (isUp ? 'text-up' : 'text-down') + ' num-strong';
-                    plEl.innerText = `${arrow} ${Math.abs(diff).toLocaleString()} (${Math.abs(diffPct).toFixed(2)}%)`;
-                }
+                const combDayFmt = formatSignedMoney(combinedPort.totalDayChange, combinedPort.dayChangePct);
+                const combDayEl = document.getElementById('combined-day-pl');
+                combDayEl.className = 'num-strong ' + combDayFmt.cls;
+                combDayEl.innerText = combDayFmt.text;
 
-                // (2) 更新首頁 ETF 行情表格
-                const tbody = document.getElementById('etf-tbody');
-                if (tbody && data.etfs) {
-                    tbody.innerHTML = data.etfs.map(etf => {
-                        const isUp = etf.change > 0;
-                        const isFlat = etf.change === 0;
-                        const colorCls = isFlat ? '' : (isUp ? 'text-up' : 'text-down');
-                        const arrow = isFlat ? '-' : (isUp ? '▲' : '▼');
-                        return `
-                            <tr>
-                                <td>
-                                    <div style="display:flex; align-items:baseline; flex-wrap:wrap; gap:4px;">
-                                        <a href="https://tw.stock.yahoo.com/quote/${etf.id}" target="_blank" class="stock-id">${etf.id}</a>
-                                    </div>
-                                    <span class="stock-name">${etf.name}</span>
-                                </td>
-                                <td class="sort-val" style="color:var(--text-main); font-weight:bold;">${etf.lots} 張</td>
-                                <td class="${colorCls} num-strong sort-val">${(etf.close || 0).toFixed(2)}</td>
-                                <td class="${colorCls} num-strong sort-val">${arrow} ${Math.abs(etf.change || 0).toFixed(2)}</td>
-                                <td class="${colorCls} num-strong sort-val">${arrow} ${Math.abs(etf.change_pct || 0).toFixed(2)}%</td>
-                                <td class="num-strong sort-val">${(etf.weight || 0).toFixed(2)}%</td>
-                                <td class="num-strong sort-val">${(etf.market_val || 0).toLocaleString()}</td>
-                                <td class="num-strong sort-val">${(etf.volume || 0).toLocaleString()}</td>
-                            </tr>
-                        `;
-                    }).join('');
-                }
+                const combBaseFmt = formatSignedMoney(combinedPort.baseDiff, combinedPort.baseDiffPct);
+                const combBaseEl = document.getElementById('combined-base-pl');
+                combBaseEl.className = 'num-strong ' + combBaseFmt.cls;
+                combBaseEl.innerText = combBaseFmt.text;
 
-                // (3) 安全繪製走勢圖 (帶上今天)
+                // 比例條
+                const brotherShare = combinedPort.totalValue > 0 ? (brotherPort.totalValue / combinedPort.totalValue) * 100 : 75;
+                const fatherShare = 100 - brotherShare;
+                document.getElementById('ratio-bar-brother').style.width = brotherShare.toFixed(2) + '%';
+                document.getElementById('ratio-bar-father').style.width = fatherShare.toFixed(2) + '%';
+                document.getElementById('ratio-label-brother').innerText = `● 大哥現有 (57張)：${brotherShare.toFixed(2)}%`;
+                document.getElementById('ratio-label-father').innerText = `● 父親現有 (14張)：${fatherShare.toFixed(2)}%`;
+
+                // 大哥摘要卡
+                document.getElementById('brother-total-value').innerText = '$' + brotherPort.totalValue.toLocaleString();
+                const bDayFmt = formatSignedMoney(brotherPort.totalDayChange, brotherPort.dayChangePct, '今日 ');
+                const bDayEl = document.getElementById('brother-day-pl');
+                bDayEl.className = 'num-strong ' + bDayFmt.cls;
+                bDayEl.innerText = bDayFmt.text;
+
+                const bBaseFmt = formatSignedMoney(brotherPort.baseDiff, brotherPort.baseDiffPct, '較核定 ');
+                const bBaseEl = document.getElementById('brother-base-pl');
+                bBaseEl.className = bBaseFmt.cls;
+                bBaseEl.innerText = bBaseFmt.text;
+
+                // 父親摘要卡
+                document.getElementById('father-total-value').innerText = '$' + fatherPort.totalValue.toLocaleString();
+                const fDayFmt = formatSignedMoney(fatherPort.totalDayChange, fatherPort.dayChangePct, '今日 ');
+                const fDayEl = document.getElementById('father-day-pl');
+                fDayEl.className = 'num-strong ' + fDayFmt.cls;
+                fDayEl.innerText = fDayFmt.text;
+
+                const fBaseFmt = formatSignedMoney(fatherPort.baseDiff, fatherPort.baseDiffPct, '較基準 ');
+                const fBaseEl = document.getElementById('father-base-pl');
+                fBaseEl.className = fBaseFmt.cls;
+                fBaseEl.innerText = fBaseFmt.text;
+
+                // (2) 渲染三個表格（大哥 57 張 / 父親 14 張 / 合併 71 張）
+                renderPortfolioTable('etf-tbody-brother', 'etf-tfoot-brother', brotherPort, false);
+                renderPortfolioTable('etf-tbody-father', 'etf-tfoot-father', fatherPort, false);
+                renderPortfolioTable('etf-tbody-combined', 'etf-tfoot-combined', combinedPort, true);
+
+                // (3) 走勢圖
                 if (data.chart && data.chart.length >= 2) {
                     renderChart(data.chart);
                 }
 
-                // (4) 渲染新聞
+                // (4) 新聞
                 const newsBox = document.getElementById('yahoo-news-container');
                 if (newsBox && data.news && data.news.length > 0) {
-                    newsBox.innerHTML = data.news.slice(0, 4).map(item => {
-                        return `
-                            <a href="${item.link}" target="_blank" style="text-decoration:none; padding:12px 15px; margin-bottom:10px; background:#fff; border:1px solid var(--border-color); border-left:6px solid var(--yahoo-purple); border-radius:8px; display:flex; flex-direction:column; gap:6px; box-shadow:0 2px 5px rgba(0,0,0,0.03);">
-                                <div style="font-size:12px; color:var(--text-muted); font-weight:bold;">🕒 ${item.pubDate || data.trade_date} | 新聞剪報</div>
-                                <div style="font-size:16px; font-weight:900; color:var(--text-main);">${item.title}</div>
-                            </a>
-                        `;
-                    }).join('');
+                    newsBox.innerHTML = data.news.slice(0, 4).map(item => `
+                        <a href="${item.link}" target="_blank" style="text-decoration:none; padding:12px 15px; background:#fff; border:1px solid var(--border-color); border-left:5px solid var(--yahoo-purple); border-radius:8px; display:flex; flex-direction:column; gap:5px; box-shadow:0 1px 4px rgba(0,0,0,0.03);">
+                            <div style="font-size:12px; color:var(--text-muted); font-weight:bold;">🕒 ${item.pubDate || data.trade_date} | Yahoo 股市焦點</div>
+                            <div style="font-size:15px; font-weight:900; color:var(--text-main);">${item.title}</div>
+                        </a>
+                    `).join('');
                 }
 
-                // (5) 渲染深度解析
-                renderAnalysis(data);
+                // (5) 渲染分頁 2 深度解析
+                renderAnalysis(data, brotherPort, fatherPort, combinedPort);
             }
 
-            function renderAnalysis(data) {
+            function renderAnalysis(data, brotherPort, fatherPort, combinedPort) {
                 const tab = document.getElementById('tab-analysis');
-                if (!tab || !data.taiex || !data.etfs) return;
+                if (!tab || !data.taiex) return;
 
                 const t = data.taiex;
                 const m = data.macro || {};
@@ -455,27 +1052,30 @@
                 const tColor = tUp ? 'var(--up-red)' : 'var(--down-green)';
                 const tArrow = tUp ? '▲' : '▼';
 
-                const sorted = [...data.etfs].sort((a, b) => b.change_pct - a.change_pct);
+                const allEtfs = combinedPort.rows;
+                const sorted = [...allEtfs].sort((a, b) => b.change_pct - a.change_pct);
                 const best = sorted[0];
                 const worst = sorted[sorted.length - 1];
-                const beatCount = data.etfs.filter(e => e.change_pct > t.change_pct).length;
+                const beatCount = allEtfs.filter(e => e.change_pct > t.change_pct).length;
 
                 const lastChart = data.chart && data.chart.length ? data.chart[data.chart.length - 1] : { lu: 0, taiex: 0 };
                 const weekSpread = (lastChart.lu - lastChart.taiex).toFixed(2);
-
                 const fmtQ = (q, suffix = '') => q ? `${(q.close || 0).toLocaleString()}${suffix} (${(q.change || 0) >= 0 ? '+' : ''}${(q.change_pct || 0).toFixed(2)}%)` : '暫無資料';
 
                 const marketComment = tUp
-                    ? `今日大盤止跌反彈 ${t.change.toLocaleString()} 點，守住整數關卡，成交量回升，高低震盪達 ${t.range.toLocaleString()} 點。`
-                    : `今日加權指數下跌 ${Math.abs(t.change).toLocaleString()} 點，收 ${t.close.toLocaleString()} 點。盤中高低震盪達 ${t.range.toLocaleString()} 點，面臨波段保衛戰。外資賣超擴大且期貨淨空單居高不下，短線波動風險仍需關注。`;
+                    ? `今日加權指數上漲 ${t.change.toLocaleString()} 點，收 ${t.close.toLocaleString()} 點，盤中高低震盪 ${t.range.toLocaleString()} 點，多頭力道回溫。`
+                    : `今日加權指數下跌 ${Math.abs(t.change).toLocaleString()} 點，收 ${t.close.toLocaleString()} 點，盤中高低震盪達 ${t.range.toLocaleString()} 點，短線波動仍需留意防禦配置。`;
+
+                const bBaseFmt = formatSignedMoney(brotherPort.baseDiff, brotherPort.baseDiffPct);
+                const fBaseFmt = formatSignedMoney(fatherPort.baseDiff, fatherPort.baseDiffPct);
 
                 tab.innerHTML = `
-                    <div class="section-title" style="border-top:none;">📈 ${data.trade_date} 個人 ETF 與市場財經摘要</div>
+                    <div class="section-title" style="border-top:none;">📈 ${data.trade_date} 家族雙帳戶 ETF 與市場財經摘要</div>
                     <div class="report-container">
                         <div class="report-card">
                             <div class="report-header">🌍 一、今日市場總覽</div>
                             <div class="report-body">
-                                <div style="display:flex; gap:24px; flex-wrap:wrap; margin-bottom:12px;">
+                                <div style="display:flex; gap:24px; flex-wrap:wrap; margin-bottom:10px;">
                                     <div>
                                         <span style="font-size:12px; color:#666;">加權指數收盤</span><br>
                                         <span style="font-size:20px; font-weight:900; color:${tColor};">${t.close.toLocaleString()} (${tArrow} ${Math.abs(t.change).toLocaleString()} / ${t.change_pct >= 0 ? '+' : ''}${t.change_pct.toFixed(2)}%)</span>
@@ -487,53 +1087,59 @@
                                 </div>
                                 <ul>
                                     <li>今日最高 <strong>${t.high.toLocaleString()}</strong> 點、最低 <strong>${t.low.toLocaleString()}</strong> 點。</li>
-                                    <li>權值股台積電 (2330.TW) 今日收 <strong>${fmtQ(m.tsmc, ' 元')}</strong>，與大盤主流對齊。</li>
+                                    <li>權值股台積電 (2330.TW) 今日收 <strong>${fmtQ(m.tsmc, ' 元')}</strong>。</li>
                                 </ul>
                                 <div class="highlight-box">💡 盤勢解讀：${marketComment}</div>
                             </div>
                         </div>
 
                         <div class="report-card">
-                            <div class="report-header">🛡️ 二、ETF 表現與投組分析</div>
+                            <div class="report-header">🛡️ 二、大哥 vs 父親 雙帳戶投組對照分析</div>
                             <div class="report-body">
-                                <p>今日五檔追蹤 ETF 中，共有 <strong>${beatCount} 檔</strong>表現優於大盤；目前總持倉市值 <strong>$${data.total_value.toLocaleString()}</strong>，相較 11/16 起算基準變動 <strong>${data.baseline_diff >= 0 ? '+' : ''}${data.baseline_diff.toLocaleString()} 元 (${data.baseline_diff_pct >= 0 ? '+' : ''}${data.baseline_diff_pct.toFixed(2)}%)</strong>。</p>
+                                <p>12/03 完成資產重組後，家族現有 <strong>71 張</strong>高股息 ETF 總市值 <strong>$${combinedPort.totalValue.toLocaleString()}</strong>（另有 14 張變現 $405,590 撥入共同基金）。今日追蹤 5 檔 ETF 中，共有 <strong>${beatCount} 檔</strong>表現優於大盤：</p>
                                 <div class="insight-grid">
+                                    <div class="insight-item purple">
+                                        <h4>🟣 大哥現有組合（57 張｜5 檔均衡）</h4>
+                                        現值 <strong>$${brotherPort.totalValue.toLocaleString()}</strong>（較 12/02 贈與核定基準 <span class="${bBaseFmt.cls}">${bBaseFmt.text}</span>）。涵蓋 0056、00919、00713、00878、00918 完整五檔，季配息月份錯開，具備穩定月月領息現金流結構。
+                                    </div>
+                                    <div class="insight-item teal">
+                                        <h4>🟢 父親保留組合（14 張｜核心防禦）</h4>
+                                        現值 <strong>$${fatherPort.totalValue.toLocaleString()}</strong>（較 12/02 基準 <span class="${fBaseFmt.cls}">${fBaseFmt.text}</span>）。以老牌 0056 (10張) 搭配低波動 00713 (3張) 及 00919 (1張)，結構簡潔穩健；00878 與 00918 已全數結清。
+                                    </div>
                                     <div class="insight-item green">
-                                        <h4>今日最強：${best.id.replace('.TW','')} ${best.name}</h4>
-                                        收盤 ${best.close.toFixed(2)} 元，單日漲跌幅 <strong>${best.change_pct >= 0 ? '+' : ''}${best.change_pct.toFixed(2)}%</strong>，展現良好的防禦能力。
+                                        <h4>📈 今日最強：${best.id.replace('.TW','')} ${best.name}</h4>
+                                        收盤 ${best.close.toFixed(2)} 元，單日漲跌幅 <strong>${best.change_pct >= 0 ? '+' : ''}${best.change_pct.toFixed(2)}%</strong>，展現優異防禦與領漲動能。
                                     </div>
                                     <div class="insight-item orange">
-                                        <h4>今日偏弱：${worst.id.replace('.TW','')} ${worst.name}</h4>
-                                        收盤 ${worst.close.toFixed(2)} 元，單日漲跌幅 <strong>${worst.change_pct >= 0 ? '+' : ''}${worst.change_pct.toFixed(2)}%</strong>，短線波動相對顯著。
+                                        <h4>📉 今日偏弱：${worst.id.replace('.TW','')} ${worst.name}</h4>
+                                        收盤 ${worst.close.toFixed(2)} 元，單日漲跌幅 <strong>${worst.change_pct >= 0 ? '+' : ''}${worst.change_pct.toFixed(2)}%</strong>，短線波動相對明顯。
                                     </div>
                                 </div>
-                                <div class="highlight-box">
-                                    📌 除息權益備忘：00878 已於 11/17 除息 1.25 元，17 張預計 12/11 發放 <strong>21,250 元</strong>配息（尚未入帳前不計入實收股息）[cite: 23, 24]。
+                                <div class="highlight-box teal">
+                                    📌 除息權益備忘：00878 已於 11/17 除息 1.25 元（當時基準為父親原持有 17 張），預計 12/11 發放 <strong>$21,250</strong> 配息（不受 12/03 過戶與賣出影響，尚未入帳前不計入實收股息）。
                                 </div>
                             </div>
                         </div>
 
                         <div class="report-card">
-                            <div class="report-header">🌐 三、國際政經與環境變數 (自動同步最新報價)</div>
+                            <div class="report-header">🌐 三、國際政經與總經指標 (自動同步最新報價)</div>
                             <div class="report-body">
                                 <ul>
                                     <li><strong>美股科技風向：</strong> Nasdaq ${fmtQ(m.nasdaq)}；費城半導體指數 ${fmtQ(m.sox)}。</li>
                                     <li><strong>美債與美元：</strong> 10 年期公債殖利率 <strong>${m.us10y ? m.us10y.close.toFixed(2) + '%' : '暫無資料'}</strong>；美元指數 <strong>${m.dxy ? m.dxy.close.toFixed(2) : '暫無資料'}</strong>。</li>
-                                    <li><strong>匯率動態：</strong> 美元兌新台幣約 <strong>${m.usdtwd ? m.usdtwd.close.toFixed(3) : '暫無資料'}</strong>，持續牽動外資於台股的資金流向。</li>
+                                    <li><strong>匯率動態：</strong> 美元兌新台幣約 <strong>${m.usdtwd ? m.usdtwd.close.toFixed(3) : '暫無資料'}</strong>，持續牽動外資資金流向。</li>
                                 </ul>
                             </div>
                         </div>
 
                         <div class="report-card">
-                            <div class="report-header">🎯 四、波段追蹤結論</div>
+                            <div class="report-header">🎯 四、分帳追蹤結論與操作紀律</div>
                             <div class="report-body">
-                                <ol style="margin-left:16px; line-height:1.7; font-weight:bold; color:var(--yahoo-purple);">
-                                    <li>近一週投組累計 ${lastChart.lu >= 0 ? '+' : ''}${lastChart.lu.toFixed(2)}%，相較大盤 (${lastChart.taiex >= 0 ? '+' : ''}${lastChart.taiex.toFixed(2)}%) ${weekSpread >= 0 ? '跑贏' : '落後'} ${Math.abs(weekSpread)}%。</li>
-                                    <li>持續留意 00878 填息進度與美股 AI、科技股板塊動向。</li>
+                                <ol style="font-weight:bold; color:var(--yahoo-purple);">
+                                    <li>近一週家族組合累計 ${lastChart.lu >= 0 ? '+' : ''}${lastChart.lu.toFixed(2)}%，相較大盤 (${lastChart.taiex >= 0 ? '+' : ''}${lastChart.taiex.toFixed(2)}%) ${weekSpread >= 0 ? '跑贏' : '落後'} ${Math.abs(weekSpread)}%。</li>
+                                    <li>大哥名下 57 張（約 75% 權重）作為長期領息主引擎；父親名下 14 張（約 25% 權重）維持高安全邊際保留庫存。</li>
+                                    <li>12/03 賣出 14 張變現之 $405,590（首期 $400,000 注入共同基金）已提供充裕照護與修繕現金流，降低短期被迫賣股風險。</li>
                                 </ol>
-                                <div class="highlight-box">
-                                    📌 操作紀律：高股息 ETF 組合以分散配置與穩定現金流為核心，無須隨短線震盪恐慌殺低。可善用後續入帳股息逢低分批加碼。
-                                </div>
                             </div>
                         </div>
                     </div>
@@ -544,7 +1150,11 @@
                 const n = points.length;
                 if (n < 2) return;
 
-                const allVals = points.flatMap(p => [p.lu, p.taiex]);
+                const hasSplit = points.every(p => typeof p.brother === 'number' && typeof p.father === 'number');
+                const allVals = hasSplit
+                    ? points.flatMap(p => [p.brother, p.father, p.taiex])
+                    : points.flatMap(p => [p.lu, p.taiex]);
+
                 const minV = Math.min(...allVals);
                 const maxV = Math.max(...allVals);
                 const pad = Math.max(0.5, (maxV - minV) * 0.15);
@@ -554,22 +1164,36 @@
                 const toX = i => Math.round((i / (n - 1)) * 1000);
                 const toY = v => Math.round(20 + ((yMax - v) / (yMax - yMin)) * 160);
 
-                const luPts = points.map((p, i) => `${toX(i)},${toY(p.lu)}`).join(' ');
                 const taiexPts = points.map((p, i) => `${toX(i)},${toY(p.taiex)}`).join(' ');
+                const luPts = points.map((p, i) => `${toX(i)},${toY(p.lu)}`).join(' ');
+                const brotherPts = hasSplit ? points.map((p, i) => `${toX(i)},${toY(p.brother)}`).join(' ') : '';
+                const fatherPts = hasSplit ? points.map((p, i) => `${toX(i)},${toY(p.father)}`).join(' ') : '';
 
                 const last = points[n - 1];
                 const diff = (last.lu - last.taiex).toFixed(2);
 
                 const legendBox = document.getElementById('chart-legend');
                 if (legendBox) {
-                    legendBox.innerHTML = `
-                        <span style="color:#6001d2;">── LU's 組合 (${last.lu >= 0 ? '+' : ''}${last.lu.toFixed(2)}%)</span>
-                        <span style="color:#00a600;">- - 大盤 (${last.taiex >= 0 ? '+' : ''}${last.taiex.toFixed(2)}%)</span>
-                    `;
+                    if (hasSplit) {
+                        legendBox.innerHTML = `
+                            <span style="color:#6001d2;">── 大哥 57張 (${last.brother >= 0 ? '+' : ''}${last.brother.toFixed(2)}%)</span>
+                            <span style="color:#0d7a5f;">── 父親 14張 (${last.father >= 0 ? '+' : ''}${last.father.toFixed(2)}%)</span>
+                            <span style="color:#00a600;">- - 大盤 (${last.taiex >= 0 ? '+' : ''}${last.taiex.toFixed(2)}%)</span>
+                        `;
+                    } else {
+                        legendBox.innerHTML = `
+                            <span style="color:#6001d2;">── LU's 組合 (${last.lu >= 0 ? '+' : ''}${last.lu.toFixed(2)}%)</span>
+                            <span style="color:#00a600;">- - 大盤 (${last.taiex >= 0 ? '+' : ''}${last.taiex.toFixed(2)}%)</span>
+                        `;
+                    }
                 }
+
                 const perfEl = document.getElementById('chart-perf');
                 if (perfEl) {
-                    perfEl.innerText = `防禦韌性展現：本週${diff >= 0 ? '跑贏' : '落後'}大盤 ${diff >= 0 ? '+' : ''}${diff}%`;
+                    const splitTxt = hasSplit
+                        ? `｜大哥 ${last.brother >= 0 ? '+' : ''}${last.brother.toFixed(2)}% vs 父親 ${last.father >= 0 ? '+' : ''}${last.father.toFixed(2)}%`
+                        : '';
+                    perfEl.innerText = `近一週績效對照：家族組合${diff >= 0 ? '跑贏' : '落後'}大盤 ${diff >= 0 ? '+' : ''}${diff}%${splitTxt}`;
                 }
 
                 const zoneW = 1000 / n;
@@ -585,19 +1209,28 @@
                 const chartBox = document.getElementById('chart-svg-box');
                 if (!chartBox) return;
 
+                const linesSvg = hasSplit
+                    ? `
+                        <polyline points="${taiexPts}" fill="none" stroke="#00a600" stroke-width="2.5" stroke-dasharray="8,8" />
+                        <polyline points="${fatherPts}" fill="none" stroke="#0d7a5f" stroke-width="3.5" />
+                        <polyline points="${brotherPts}" fill="none" stroke="#6001d2" stroke-width="4" />
+                    `
+                    : `
+                        <polyline points="${taiexPts}" fill="none" stroke="#00a600" stroke-width="3" stroke-dasharray="8,8" />
+                        <polyline points="${luPts}" fill="none" stroke="#6001d2" stroke-width="4" />
+                    `;
+
                 chartBox.innerHTML = `
                     <svg viewBox="0 0 1000 200" preserveAspectRatio="none" style="width:100%; height:100%; border-bottom:2px solid #e0e4e9; border-left:2px solid #e0e4e9; overflow:visible;">
                         <line x1="0" y1="40" x2="1000" y2="40" stroke="#f0f0f0" stroke-width="1.5" />
                         <line x1="0" y1="100" x2="1000" y2="100" stroke="#f0f0f0" stroke-width="1.5" />
                         <line x1="0" y1="160" x2="1000" y2="160" stroke="#f0f0f0" stroke-width="1.5" />
-                        <polyline points="${taiexPts}" fill="none" stroke="#00a600" stroke-width="3" stroke-dasharray="8,8" />
-                        <polyline points="${luPts}" fill="none" stroke="#6001d2" stroke-width="4" />
+                        ${linesSvg}
                         ${zonesHtml}
                         ${labelsHtml}
                     </svg>
                 `;
 
-                // 游標偵測 (電腦 & 手機點擊)
                 const tooltip = document.getElementById('chartTooltip');
                 chartBox.querySelectorAll('.hover-zone').forEach(zone => {
                     const showTip = function(e) {
@@ -607,20 +1240,27 @@
                         if (!d) return;
 
                         tooltip.style.display = 'block';
-                        tooltip.style.left = e.offsetX + 'px';
-                        tooltip.style.top = e.offsetY + 'px';
-                        tooltip.innerHTML = `
-                            <div style="color:#fff; margin-bottom:4px;">📅 日期：${d.date}</div>
-                            <div style="color:#c894ff;">■ LU's 組合：${d.lu >= 0 ? '+' : ''}${d.lu.toFixed(2)}%</div>
-                            <div style="color:#66ff66;">■ 台灣加權：${d.taiex >= 0 ? '+' : ''}${d.taiex.toFixed(2)}%</div>
-                        `;
+                        tooltip.style.left = Math.min(Math.max(e.offsetX, 90), chartBox.clientWidth - 90) + 'px';
+                        tooltip.style.top = Math.max(e.offsetY, 40) + 'px';
+                        tooltip.innerHTML = hasSplit
+                            ? `
+                                <div style="color:#fff; margin-bottom:4px;">📅 日期：${d.date}</div>
+                                <div style="color:#d2a8ff;">■ 大哥 57張：${d.brother >= 0 ? '+' : ''}${d.brother.toFixed(2)}%</div>
+                                <div style="color:#6ee7b7;">■ 父親 14張：${d.father >= 0 ? '+' : ''}${d.father.toFixed(2)}%</div>
+                                <div style="color:#86efac;">■ 台灣加權：${d.taiex >= 0 ? '+' : ''}${d.taiex.toFixed(2)}%</div>
+                            `
+                            : `
+                                <div style="color:#fff; margin-bottom:4px;">📅 日期：${d.date}</div>
+                                <div style="color:#c894ff;">■ LU's 組合：${d.lu >= 0 ? '+' : ''}${d.lu.toFixed(2)}%</div>
+                                <div style="color:#66ff66;">■ 台灣加權：${d.taiex >= 0 ? '+' : ''}${d.taiex.toFixed(2)}%</div>
+                            `;
                     };
 
                     zone.addEventListener('mousemove', showTip);
                     zone.addEventListener('mouseleave', () => { if (tooltip) tooltip.style.display = 'none'; });
-                    zone.addEventListener('click', function(e) { 
-                        showTip.call(this, e); 
-                        e.stopPropagation(); 
+                    zone.addEventListener('click', function(e) {
+                        showTip.call(this, e);
+                        e.stopPropagation();
                     });
                 });
             }
@@ -630,33 +1270,38 @@
                 if (tooltip) tooltip.style.display = 'none';
             });
 
-            // 啟動 live 數據與自動 fallback 機制
             loadLiveData();
         });
 
-        // 3. 表格點擊排序功能
-        let sortDirection = {};
-        function sortTable(columnIndex) {
-            const tbody = document.getElementById("etf-tbody");
+        // 獨立分表排序功能
+        const sortDirection = {};
+        function sortTable(tableKey, columnIndex) {
+            const tbody = document.getElementById(`etf-tbody-${tableKey}`);
             if (!tbody) return;
-            const rows = Array.from(tbody.querySelectorAll("tr"));
+            const rows = Array.from(tbody.querySelectorAll('tr'));
             if (!rows.length) return;
 
-            sortDirection[columnIndex] = !sortDirection[columnIndex];
-            const isAsc = sortDirection[columnIndex];
+            const dirKey = `${tableKey}_${columnIndex}`;
+            sortDirection[dirKey] = !sortDirection[dirKey];
+            const isAsc = sortDirection[dirKey];
+
             rows.sort((a, b) => {
-                const tdA = a.querySelectorAll("td")[columnIndex];
-                const tdB = b.querySelectorAll("td")[columnIndex];
+                const tdA = a.querySelectorAll('td')[columnIndex];
+                const tdB = b.querySelectorAll('td')[columnIndex];
                 if (!tdA || !tdB) return 0;
 
-                let valA = columnIndex === 0 ? (tdA.querySelector('.stock-id')?.innerText || tdA.innerText) : tdA.innerText;
-                let valB = columnIndex === 0 ? (tdB.querySelector('.stock-id')?.innerText || tdB.innerText) : tdB.innerText;
-                valA = valA.replace(/張|▼|▲|%|,/g, '').trim();
-                valB = valB.replace(/張|▼|▲|%|,/g, '').trim();
-                const numA = parseFloat(valA), numB = parseFloat(valB);
+                if (columnIndex === 0) {
+                    const txtA = tdA.querySelector('.stock-id')?.innerText || tdA.innerText;
+                    const txtB = tdB.querySelector('.stock-id')?.innerText || tdB.innerText;
+                    return isAsc ? txtA.localeCompare(txtB) : txtB.localeCompare(txtA);
+                }
+
+                const numA = parseFloat(tdA.getAttribute('data-sort') ?? tdA.innerText.replace(/[$張▼▲%,]/g, '').trim());
+                const numB = parseFloat(tdB.getAttribute('data-sort') ?? tdB.innerText.replace(/[$張▼▲%,]/g, '').trim());
                 if (!isNaN(numA) && !isNaN(numB)) return isAsc ? numA - numB : numB - numA;
-                return isAsc ? valA.localeCompare(valB) : valB.localeCompare(valA);
+                return isAsc ? tdA.innerText.localeCompare(tdB.innerText) : tdB.innerText.localeCompare(tdA.innerText);
             });
+
             rows.forEach(r => tbody.appendChild(r));
         }
     </script>

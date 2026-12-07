@@ -5,14 +5,33 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 import yfinance as yf
 
-HOLDINGS = [
-    {"id": "0056.TW", "name": "元大高股息", "lots": 21},
-    {"id": "00919.TW", "name": "群益台灣精選高息", "lots": 25},
-    {"id": "00713.TW", "name": "元大台灣高息低波", "lots": 10},
-    {"id": "00878.TW", "name": "國泰永續高股息", "lots": 17},
-    {"id": "00918.TW", "name": "大華優利高填息30", "lots": 12},
+# 115/12/03 資產重組後分帳庫存（57張過戶大哥 + 14張賣出變現 + 14張父親保留 = 原85張）
+ALL_ETFS = [
+    {"id": "0056.TW", "name": "元大高股息"},
+    {"id": "00919.TW", "name": "群益台灣精選高息"},
+    {"id": "00713.TW", "name": "元大台灣高息低波"},
+    {"id": "00878.TW", "name": "國泰永續高股息"},
+    {"id": "00918.TW", "name": "大華優利高填息30"},
 ]
-BASELINE_VALUE = 3390630  # 追蹤起算基準市值 (11/16)
+
+BROTHER_HOLDINGS = [
+    {"id": "0056.TW", "name": "元大高股息", "lots": 11},
+    {"id": "00919.TW", "name": "群益台灣精選高息", "lots": 15},
+    {"id": "00713.TW", "name": "元大台灣高息低波", "lots": 7},
+    {"id": "00878.TW", "name": "國泰永續高股息", "lots": 14},
+    {"id": "00918.TW", "name": "大華優利高填息30", "lots": 10},
+]
+
+FATHER_HOLDINGS = [
+    {"id": "0056.TW", "name": "元大高股息", "lots": 10},
+    {"id": "00713.TW", "name": "元大台灣高息低波", "lots": 3},
+    {"id": "00919.TW", "name": "群益台灣精選高息", "lots": 1},
+]
+
+BROTHER_BASELINE_VALUE = 2093830  # 115/12/02 國稅局贈與核定總價額 (57張)
+FATHER_BASELINE_VALUE = 687930    # 115/12/02 父親保留庫存基準市值 (14張)
+BASELINE_VALUE = BROTHER_BASELINE_VALUE + FATHER_BASELINE_VALUE  # 2,781,760 (合計71張)
+
 
 def get_quote(symbol):
     try:
@@ -39,12 +58,47 @@ def get_quote(symbol):
         print(f"抓取 {symbol} 失敗: {e}")
         return None
 
+
+def build_account_summary(holdings, quotes, baseline_val):
+    etfs = []
+    total_val = 0
+    total_lots = 0
+    for item in holdings:
+        q = quotes[item["id"]]
+        market_val = int(round(q["close"] * item["lots"] * 1000))
+        total_val += market_val
+        total_lots += item["lots"]
+        etfs.append({
+            "id": item["id"],
+            "name": item["name"],
+            "lots": item["lots"],
+            "close": q["close"],
+            "change": q["change"],
+            "change_pct": q["change_pct"],
+            "market_val": market_val,
+            "volume": q["volume"],
+        })
+
+    for etf in etfs:
+        etf["weight"] = round((etf["market_val"] / total_val) * 100, 2) if total_val else 0.0
+
+    diff = total_val - baseline_val
+    diff_pct = round((diff / baseline_val) * 100, 2) if baseline_val else 0.0
+    return {
+        "total_lots": total_lots,
+        "total_value": total_val,
+        "baseline_value": baseline_val,
+        "baseline_diff": diff,
+        "baseline_diff_pct": diff_pct,
+        "etfs": etfs,
+    }
+
+
 def fetch_stock_data():
     histories = {}
-    etf_results = []
-    total_value = 0
+    quotes = {}
 
-    for item in HOLDINGS:
+    for item in ALL_ETFS:
         ticker = yf.Ticker(item["id"])
         hist = ticker.history(period="15d").dropna(subset=["Close"])
         histories[item["id"]] = hist
@@ -57,49 +111,78 @@ def fetch_stock_data():
         change = round(close_price - prev_close, 2)
         change_pct = round((change / prev_close) * 100, 2) if prev_close else 0.0
         vol_lots = int(round(float(latest["Volume"]) / 1000))
-        market_val = int(round(close_price * item["lots"] * 1000))
-        total_value += market_val
 
-        etf_results.append({
-            "id": item["id"],
-            "name": item["name"],
-            "lots": item["lots"],
+        quotes[item["id"]] = {
             "close": close_price,
             "change": change,
             "change_pct": change_pct,
-            "market_val": market_val,
             "volume": vol_lots,
+        }
+
+    brother_data = build_account_summary(BROTHER_HOLDINGS, quotes, BROTHER_BASELINE_VALUE)
+    father_data = build_account_summary(FATHER_HOLDINGS, quotes, FATHER_BASELINE_VALUE)
+
+    brother_map = {h["id"]: h["lots"] for h in BROTHER_HOLDINGS}
+    father_map = {h["id"]: h["lots"] for h in FATHER_HOLDINGS}
+
+    total_value = brother_data["total_value"] + father_data["total_value"]
+    combined_etfs = []
+    for item in ALL_ETFS:
+        b_lots = brother_map.get(item["id"], 0)
+        f_lots = father_map.get(item["id"], 0)
+        lots = b_lots + f_lots
+        q = quotes[item["id"]]
+        market_val = int(round(q["close"] * lots * 1000))
+        combined_etfs.append({
+            "id": item["id"],
+            "name": item["name"],
+            "lots": lots,
+            "lots_brother": b_lots,
+            "lots_father": f_lots,
+            "close": q["close"],
+            "change": q["change"],
+            "change_pct": q["change_pct"],
+            "market_val": market_val,
+            "volume": q["volume"],
+            "weight": round((market_val / total_value) * 100, 2) if total_value else 0.0,
         })
 
-    for etf in etf_results:
-        etf["weight"] = round((etf["market_val"] / total_value) * 100, 2) if total_value else 0.0
-
-    # 台灣加權指數 (^TWII)
+    # 台灣加權指數 (^TWII) 與雙帳戶近一週累計報酬曲線
     taiex_hist = yf.Ticker("^TWII").history(period="15d").dropna(subset=["Close"])
     recent_dates = taiex_hist.index[-6:]
 
     chart_points = []
     base_taiex = float(taiex_hist.loc[recent_dates[0], "Close"])
-    base_port = 0.0
+    base_brother = 0.0
+    base_father = 0.0
+    base_combined = 0.0
 
-    for idx, dt in enumerate(recent_dates):
-        t_close = float(taiex_hist.loc[dt, "Close"])
-        p_val = 0.0
-        for item in HOLDINGS:
+    def calc_val_at(holdings, dt):
+        val = 0.0
+        for item in holdings:
             h = histories[item["id"]]
             sub = h.loc[:dt]
             c = float(sub.iloc[-1]["Close"]) if len(sub) > 0 else float(h.iloc[0]["Close"])
-            p_val += c * item["lots"] * 1000
+            val += c * item["lots"] * 1000
+        return val
+
+    for idx, dt in enumerate(recent_dates):
+        t_close = float(taiex_hist.loc[dt, "Close"])
+        b_val = calc_val_at(BROTHER_HOLDINGS, dt)
+        f_val = calc_val_at(FATHER_HOLDINGS, dt)
+        c_val = b_val + f_val
 
         if idx == 0:
-            base_port = p_val
+            base_brother = b_val
+            base_father = f_val
+            base_combined = c_val
 
-        taiex_pct = round(((t_close - base_taiex) / base_taiex) * 100, 2)
-        port_pct = round(((p_val - base_port) / base_port) * 100, 2)
         chart_points.append({
             "date": dt.strftime("%m/%d"),
-            "lu": port_pct,
-            "taiex": taiex_pct,
+            "lu": round(((c_val - base_combined) / base_combined) * 100, 2) if base_combined else 0.0,
+            "brother": round(((b_val - base_brother) / base_brother) * 100, 2) if base_brother else 0.0,
+            "father": round(((f_val - base_father) / base_father) * 100, 2) if base_father else 0.0,
+            "taiex": round(((t_close - base_taiex) / base_taiex) * 100, 2) if base_taiex else 0.0,
         })
 
     latest_date_str = recent_dates[-1].strftime("%Y/%m/%d")
@@ -112,7 +195,6 @@ def fetch_stock_data():
     taiex_high = round(float(taiex_latest_row["High"]), 2)
     taiex_low = round(float(taiex_latest_row["Low"]), 2)
 
-    # 抓取台積電與國際總經指標 (供第 2 分頁深度解析使用)
     macro = {
         "tsmc": get_quote("2330.TW"),
         "us10y": get_quote("^TNX"),
@@ -124,9 +206,13 @@ def fetch_stock_data():
 
     return {
         "trade_date": latest_date_str,
+        "total_lots": 71,
         "total_value": total_value,
+        "baseline_value": BASELINE_VALUE,
         "baseline_diff": total_value - BASELINE_VALUE,
         "baseline_diff_pct": round(((total_value - BASELINE_VALUE) / BASELINE_VALUE) * 100, 2),
+        "brother": brother_data,
+        "father": father_data,
         "taiex": {
             "close": taiex_close,
             "change": taiex_diff,
@@ -136,9 +222,10 @@ def fetch_stock_data():
             "range": round(taiex_high - taiex_low, 2),
         },
         "macro": macro,
-        "etfs": etf_results,
+        "etfs": combined_etfs,
         "chart": chart_points,
     }
+
 
 def fetch_yahoo_news():
     news_list = []
@@ -158,6 +245,7 @@ def fetch_yahoo_news():
         print(f"抓取新聞失敗: {e}")
     return news_list
 
+
 if __name__ == "__main__":
     tz_tw = timezone(timedelta(hours=8))
     now_tw = datetime.now(tz_tw).strftime("%Y年%m月%d日 %H:%M")
@@ -168,4 +256,8 @@ if __name__ == "__main__":
 
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print(f"更新完成！資料日期: {output['trade_date']}，大盤: {output['taiex']['close']}")
+    print(
+        f"更新完成！資料日期: {output['trade_date']}，"
+        f"大哥(57張): ${output['brother']['total_value']:,}，"
+        f"父親(14張): ${output['father']['total_value']:,}"
+    )
