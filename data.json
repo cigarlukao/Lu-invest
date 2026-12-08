@@ -129,41 +129,41 @@
       "range": 95.0
     },
     "us10y": {
-      "close": 4.98,
-      "change": -0.02,
-      "change_pct": -0.4,
+      "close": 5.0,
+      "change": -0.0,
+      "change_pct": -0.0,
       "high": 5.01,
       "low": 4.97,
       "range": 0.04
     },
     "dxy": {
-      "close": 104.75,
-      "change": 0.11,
-      "change_pct": 0.11,
+      "close": 104.71,
+      "change": 0.07,
+      "change_pct": 0.07,
       "high": 104.94,
       "low": 104.61,
       "range": 0.33
     },
     "usdtwd": {
-      "close": 32.95,
-      "change": -0.09,
-      "change_pct": -0.27,
+      "close": 32.94,
+      "change": -0.1,
+      "change_pct": -0.3,
       "high": 33.0,
       "low": 32.92,
       "range": 0.08
     },
     "nasdaq": {
-      "close": 23988.69,
-      "change": 162.65,
-      "change_pct": 0.68,
+      "close": 24035.88,
+      "change": 209.84,
+      "change_pct": 0.88,
       "high": 24086.85,
       "low": 23804.6,
       "range": 282.25
     },
     "sox": {
-      "close": 8949.59,
-      "change": -42.26,
-      "change_pct": -0.47,
+      "close": 8956.26,
+      "change": -35.59,
+      "change_pct": -0.4,
       "high": 9121.32,
       "low": 8851.35,
       "range": 269.97
@@ -280,7 +280,7 @@
       "taiex": -5.43
     }
   ],
-  "updated_at": "2026年12月09日 02:54",
+  "updated_at": "2026年12月09日 04:41",
   "news": [
     {
       "title": "3萬9站上又滑落⋯台股千點震盪收漲90點！低軌衛星逆風升空、工業電腦連環亮燈｜Yahoo財經掃描股市",
@@ -293,6 +293,11 @@
       "pubDate": "Tue, 08 Dec 2026 11:55:55 GMT"
     },
     {
+      "title": "台股跌怕了想分散風險！他考慮轉戰美股大盤ETF 網提醒：別過度集中科技股股市",
+      "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQZlk0YkR4TlRXS2pnTktscXh4YzNRU0FhMEVHVE5FVXdERExQdmFpTVpiM2NCYlVab1U4M1JmSlFua21EM0lVMENxb2lCcmx6ekFqNFVxRFJRQnBrTjhDVlczM1BlRmZ1QjFMWHpvMW9ZMXpzZzA2YWRhTmpNc0JyeG92RFgwMVhpTnM3VVhZN3JjbnktSUtzUGdvN3B1ME04ZFFhRDRPWERPcVVZOXRzUmtQWEk1bG1YanRMUmtzVmJ3NU9uVjIyRDhIcllUQXpUZW5zakRacDBPMGlzS1R5NWxYay1CRVlXS2NKb05MOEo3SFZBQXd3WE1SOGRwdVBraGJJcGR5RHhHZTh1NncwMmpFby1LSmk0VFcybFFlYlVCNVNRNUpZbXhyT0JpWlRWT2RsSEkzZjNma2gtUW1QSmluQTZhZ18yVURPQmtUNXBhUzdBMURfNTRieDY3TnNRSG53ZUdhODFiNnVUc1gzYlVUTmoyaEZ0TC1EcXR2TmVaZ19MUG4xdGxTcUVHVE5VV0lqUU93Z2tUMEdXYmM3TDlYdFlxbmlGWDFITUZJMERlVzI3WndfbS1JdUhHZlBnbnUtVzA0RmZIRmM?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 08:20:00 GMT"
+    },
+    {
       "title": "〈台股盤後〉台股震盪劇烈逾千點 終場小漲90點量縮至6千億元股市",
       "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQR0QyeUNUWkU2Rk9obnJGbmZvajNSbFZQV0ExeEhUTHZVblBmNXlmSTRsQ2Q3amFSYmc5d0Raa0xIRVZkdG82b3Y5QlFhcWNTQldtcF9DdFQ3VS04OTlfOTJHMWhucFg5OVBJamQ4Vk1Ddm5ZOWptcFVUc2dKTC1uZmdLSW1qRWRnOWphdVp6QTl0UXo5b2tTT2lGaHY1ZGRxX1VVdjJXVDBDRDV4UUFsa01fQjN0Z3k2bmNWdXBTTUd4S2xEaEJvcEdYM1pzeW5LRWh5TXU2ZHZxTEhHSWdJYWJQMENMdDFNb1dBdF9UeThHYlU3OFhsMGZnbzhBTTNMVVN2anNMd2EydUhzdXEwbzRrb2FIeXdUdUZvT01WcC0xYjRRR0liYW5vZlJCdVI0RldlRWdFTW9hbmE0MmJSMk1FcXB4cXNIUE04Wmo4bDNhTGhCNXo2YXQ4R3V0Mk9sVFQ2czBjb2Zyc2Z4aUc4dVQyY1NpOUJtd3hsd0xhMXF2QQ?oc=5",
       "pubDate": "Tue, 08 Dec 2026 11:11:10 GMT"
@@ -301,11 +306,6 @@
       "title": "台股量縮震盪何時落底？專家揭3大觀察重點 點名AI潛力族群股市",
       "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPQ2phUFNFbGJqemNTUC1pcllWUWxzalJtVEVTdksxVDJIZldKelVXQUVDZTN3Ri1jR3FlVGtSUUxaSXdQNWhwMUxMWDRfQlJRRWJrRE5SS2lGNmtEQ2xkRUo3RDYxZ3lXZDFjMnpva0M3dkJuT1FPSUQ0cmEzVEJ1d2c2Wkw1ZUNUTXJZdmtYZnZKcWRFU19CeU96WWdWU1pRaTJDbm02U2M3NE1BMlRYS0tNTXVIZ3JYOVZLVnp6Z19VeGl3b0JnZTR4V1hvaTdua2JPbV8tN1BnSmhDNTNnZjhFZm9lazc0ajZSOEI2UE9kNjlEcldVUy15MVl3dHpYaC1IOGxCVkoydXlnS3dBNE1zMUtNN0xZNHdTeUpqSnl6Nk1EdV9BWFNrZ0kyTmlDZTU0MkM2czRPcTluOG1qbTlWd1p3eC1ORTEySzNzSDJRVXItOHdQQ3hDa3hzV0x1eDNlQ2pqc2xfX3NmdjdYdHpxdXVUaDBXV3NZYjU4ODlFZw?oc=5",
       "pubDate": "Tue, 08 Dec 2026 15:38:33 GMT"
-    },
-    {
-      "title": "台股兩萬九見？郭哲榮轟「誰12月做空」 點名1金融產品要小心股市",
-      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPMGxDUVRzb2VQQ0c4MjRSXzhzVXEzVmlwYnVrbGJ0MC1nTjNybXNOdnptY0lsaEVveU41akNBZ3NfVDVlMVp3TXN6U3pCT1lXbHkzNFZCQUFMSlhwQzJyXzM5RXVkdW1jRE5yOXM1dEZqV1VjNlhEWTF1R2d2cTJPa0hKUHJSMG5YQ1UwNVQ5aVNuTlZIcTlGNUZTcVBYS3dXbk9mblEwVlBYRWV2dHdLZEdKdVFPbjhtMEVpTDlGaURrSkRqbU9fVDFkQmhUTkYxWi1DaXMtUVd3RlpNQTdPbkJUd0luRE8wZ2FjcGJ6a19GSXF5bG5tQWJjUWRoaDZOTEV4VEtmRDk5SWRBRENFNjExUDJrVklQZXdYaV9nLVpGc0ZXdFBHVlg5X2dBeHowbGVEeVlaWHBfRnJwbU9GVGs2QXJqU01hTV9fQ1hpUWlvSjR0N2c0OUU0Nkp5S3FabVV3NElOOVVteEtPRWhnaDBEajBCeTQ?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 14:31:53 GMT"
     }
   ]
 }
