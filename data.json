@@ -121,12 +121,12 @@
   },
   "macro": {
     "tsmc": {
-      "close": 2130.0,
-      "change": -10.0,
+      "close": 2113.0,
+      "change": -9.97,
       "change_pct": -0.47,
-      "high": 2150.0,
-      "low": 2105.0,
-      "range": 45.0
+      "high": 2127.95,
+      "low": 2093.07,
+      "range": 34.88
     },
     "us10y": {
       "close": 4.94,
@@ -137,20 +137,20 @@
       "range": 0.07
     },
     "dxy": {
-      "close": 104.59,
-      "change": -0.15,
-      "change_pct": -0.14,
+      "close": 104.58,
+      "change": -0.16,
+      "change_pct": -0.15,
       "high": 105.25,
-      "low": 104.56,
-      "range": 0.69
+      "low": 104.55,
+      "range": 0.7
     },
     "usdtwd": {
-      "close": 33.0,
-      "change": 0.04,
-      "change_pct": 0.12,
-      "high": 33.09,
-      "low": 32.94,
-      "range": 0.15
+      "close": 33.02,
+      "change": 0.06,
+      "change_pct": 0.18,
+      "high": 33.02,
+      "low": 32.98,
+      "range": 0.04
     },
     "nasdaq": {
       "close": 24063.38,
@@ -280,32 +280,6 @@
       "taiex": -6.17
     }
   ],
-  "updated_at": "2026年12月10日 05:30",
-  "news": [
-    {
-      "title": "台股將要大變天？「超級星期四」7大重點一次看 凌晨聯準會打頭陣股市",
-      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQLURjZDlWVWt2bDdob3ItSExpbm5vQWtKeV9RMXpLMDJkaDJYODJwSmhnRGZxTjdvdlFsbDB3NTM4VklzcHdLYWt4dGV0Nk00aW1JNUlobURKZm9KalpxS0N5c3JCQUJESkNReWtkVFdsYUVqTWZSTktkVlVOQ2F2SDkxTHd0c3RGX1VNRVE3ZFNyNndrdkQ0WWdMVld3WEtlV3VwbUJvVV8zQjNHc3hCZUROMTh2TFZVMl9fWFRPRV8tT3RsbUs2bHh1LTJFMFMwOU9JUjctVEhLS2Q0c3UycTVhc2d1dWthZzVCRnZjRVY0bC10TE1OczZTWXhqOTFsdXZjZmhnMDhJUWpvcjdmNVdmMnJrM0lFQlozOUdvUTVsUHV5UlY5TGFkbERxMm5ybXh1TmszTmstS2NnUmZzeWVGNlctcHIwQkxSX2V1cC0tN3phZkNEckNVYWZNRzczNEpJMkVuZnJCS285aVM5UlpXQ19MeFJoRXNmZ2xWSFVmNERQT3M5RU1lLUhEUQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 14:23:21 GMT"
-    },
-    {
-      "title": "科技股回檔引爆估值隱憂 美股先鋒科技ETF面臨重挫風險股市",
-      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQck5uN0lJc1duQURSYllWcVhuNzN1QWNVWXBfYmNJRXdkYnJkelhMaWFVX0VjMVNfZ01QaFlfb1djdUlWcjAtcldNWTFLbWVzYk5uQm9qMkJvUGdjYnRUNmxPREdsaloxamFpVmFmSUV4Mjk4NnBlbzVRajRMNk93aFNKQi12djZlOFpzMGZDby1oMkdLZ2dZNUg0aGdrcXRmRFkwV0ZVWktKVEFheGd5SkprTzRMSUVCcmxfWmNtYWg1aWdNM3Y4N1M2RXh0NEpMTmZwNk5CUTFYX3Y2TXRVZTBiZVVpMzVKby1na0FaYnp2M0VDSk96WEI1LVhNQ284QnBBZG5GeDlnV3VQNlFjZTc4MjYybWpLYWN3a2gtTm1qY1RtdmNqTXZvdzQzdFphb1dmVHdTTUxFLTdzd1p3ZERvWGJFTUg5TnVkOTAyVU5mN0ZZS0hvdUFoSFNvOFYwOUpEVUs2LTV5RmEtczBSbzloeU4?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 19:27:59 GMT"
-    },
-    {
-      "title": "台股失守39000點！郭哲榮直喊「太委屈」點名這11檔股市",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOTDJFclo0ZnVqUHk3azg4bjRQMnNuX18tT3dheWhZeWZlWURZbTZoVFphZ2xuWl9tMm45RUc2aG5sM2JicVZNaWdjTlc0b21fMDk5anhwNElORnZNZ3htUXA3RFJRMmZMUFJlNWlKTVhYVGNjT2pXaGVWalcxd1ZJeThuNFFPdUpaUTE0anVwV2FTZW43cUhCS0QzTnVNQmZ0NGtZWlZITEJxbzBLVEE2LS1JZE9reVI4clZxU0RJUXEycHRCQUszY2VVQ2ItRkpBRGRNeXBzbzdkRjFTYXdjcHZXOVlzM0xpMWRDbWtoZ2wtVmw2M1V6ZE1DeGhkbUxic2ZPWGx1TDU0cmFsTHBUNTlwNW54ZHdRNHc3cXpVTXdic3cxYTQzSVlqd1E1U1JSbzN0cg?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 13:51:50 GMT"
-    },
-    {
-      "title": "台股年末黑暗期？網喊對哲哲「漲就狂愛、跌就想喊財富對折」 本人親回：願意被你又愛又恨股市",
-      "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxPU2otN0hsUkF5NjBONi1FZEl1RGltV045WmJhd0FYSWdKNkZkZE1OOUw1WWNKd0tEckN5MG5VLXVtLTBtRW5JMlBVQWJKalFMY3dWUnIxOEpGc1JCSUZYdTdqNVlieUxrNmZLVzV2UHhTMTl2Qkx6YllCVVNEd2ZxLV9YampKelJQVW5NWWxCeWdyZy1BMjNWWk5ualVCTGdOWjZIZlN1cC1idTRYUHk0QXhWdElXZzdJQ0hNWGo5LWJXcnJmMEpsSTdXekRWenZqckFUdGl4VExpcldlMjBqaVExOVJwTEdFay1PX0I5ODZJWW5jdUVuMjc5OGVZSTN0ZW5iMEtWT05rMFZldXA4UWdsSERFYWJDZmw5RmhyOV80Mld5WU11TmNjclQxRm10SWdHQkVMVFJXbjZTQ3VJRkIxQzZIZWt4SkNDREFhX3JZNzBjOHN2VUx0aGxyelJOMENUN2wxMERtU0FxXzVocTh5Ul9Ed3J6M09hdFdXN2xzb2FtMzNmc0RpY0tVSmFIZ1QxWkFBQTlPQ19FSFFCZTh4Ny1hTFp4YXlXdXI3QkQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 12:10:00 GMT"
-    },
-    {
-      "title": "台股量縮下跌343點誰還在發光？智邦黑翻紅衝漲停、聯亞及華星光雙雙亮燈｜Yahoo財經掃描股市",
-      "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxQSlRmMVR1ZkZFcTIwbnhqWGlMMEhsZ25OaGJNRzhQdFJ3djJJT29CYzFWaTdaVTJJSXFqNmQzd1lTZm9LamZscDhvdkk4Q1NGMUluWnBhYnBxeEVLV2NHWnBzbi16NUN3NnlrSmNTNnB6UXVBTDlqNWhCS1MxbzRZUjhqd294b21fcjNpdjhkSnZqaXVIc2VETGhQYVdSc0lqTHhKSXVTdG9KR0pQb1FiUHJVRE9zaGtfOWhla1dtM3doZDZFa3AwLWpzbFJad3IxNmFSNGxXaXhyWENFV3FlM0R6SER5ZEkxbEl4amVqTnctS2g2dUt1S3JsYTY0cWlsaGRxanVEa2FSRVRQa2tWLW9jZHFYcjk2SXRPNzhOcTZ1YlZBUmlHbXJuWUxhVV9BUjB1SlNVVmpqQnY1cGhvVk5MLXJYLTRxM0RXaXFiOUlua1p1OFdBbjQ0bWFvYVY3Vm1QSUNTSGlvWEFQaGRxU01FMU5wUzU4NUpIY196ZEVwbHJJcW5hN2hwemhBUVZfNGJLSF9rMnVHZVdLd1c1aUh3d2J2c2c5RWVLRFVhdFFtSVJISXRGMEtFdWxQa09qYjhOWlZ6T3F4cENJRW90WlRaUk5tLW9iVXJtZUY4OGU5QUVxNGJJQzRLSEJYUC02bUNiR0FmMjk5UDVVM1hGekp4NDE3OUxDME51Y3E0bW1LU2w3LV9YUHdZTzFtUVNneUE?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 09:05:47 GMT"
-    }
-  ]
+  "updated_at": "2026年12月10日 07:36",
+  "news": []
 }
