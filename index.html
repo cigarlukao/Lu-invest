@@ -222,7 +222,7 @@
         <!-- 頂部導覽列 -->
         <div class="header-nav">
             <div class="header-title-box">
-                <h1>LU's 投資理財 <span class="version-pill">12/03 分帳更新版</span></h1>
+                <h1>LU's 投資理財 <span class="version-pill">12/03 分帳校正版</span></h1>
                 <div class="today-date" id="today-date">🗓️ 載入日期中...</div>
             </div>
             <div class="header-tabs">
@@ -249,25 +249,25 @@
                 <div class="combined-banner">
                     <div class="combined-top">
                         <div>
-                            <span class="total-value-title">家族現有持股總市值（大哥 57 張 ＋ 父親 14 張 ＝ 71 張）</span>
+                            <span class="total-value-title">家族現有持股總市值（大哥 57 張 ＋ 父親 12 張 ＝ 69 張）</span>
                             <div>
-                                <span class="total-value" id="combined-total-value">$2,809,570</span>
+                                <span class="total-value" id="combined-total-value">$2,731,930</span>
                                 <span class="total-currency">TWD</span>
                             </div>
                         </div>
                         <div class="reorg-badge">
-                            ✅ 12/03 資產重組平衡：原 85 張 ＝ 過戶大哥 57 張 ＋ 賣出變現 14 張 ($405,590) ＋ 父親保留 14 張
+                            ✅ 12/03 資產重組平衡：原 83 張 ＝ 過戶大哥 57 張 ＋ 賣出變現 14 張 ($405,590) ＋ 父親保留 12 張
                         </div>
                     </div>
 
                     <div class="pl-metrics">
                         <div class="pl-metric-item">
                             <span class="total-value-title">今日合計市值變動</span>
-                            <div class="num-strong text-up" id="combined-day-pl">▲ $27,810 (+1.00%)</div>
+                            <div class="num-strong text-up" id="combined-day-pl">▲ $26,820 (+0.99%)</div>
                         </div>
                         <div class="pl-metric-item">
-                            <span class="total-value-title">較 12/02 重組基準 ($2,781,760)</span>
-                            <div class="num-strong text-up" id="combined-base-pl">▲ $27,810 (+1.00%)</div>
+                            <span class="total-value-title">較 12/02 重組基準 ($2,705,110)</span>
+                            <div class="num-strong text-up" id="combined-base-pl">▲ $26,820 (+0.99%)</div>
                         </div>
                         <div class="pl-metric-item">
                             <span class="total-value-title">12/03 賣出變現（注入共同基金）</span>
@@ -278,12 +278,12 @@
                     <!-- 持股現值比例條 -->
                     <div class="ratio-bar-wrap">
                         <div class="ratio-bar">
-                            <div class="ratio-seg-brother" id="ratio-bar-brother" style="width: 75.15%;"></div>
-                            <div class="ratio-seg-father" id="ratio-bar-father" style="width: 24.85%;"></div>
+                            <div class="ratio-seg-brother" id="ratio-bar-brother" style="width: 77.28%;"></div>
+                            <div class="ratio-seg-father" id="ratio-bar-father" style="width: 22.72%;"></div>
                         </div>
                         <div class="ratio-labels">
-                            <span style="color:var(--yahoo-purple);" id="ratio-label-brother">● 大哥現有 (57張)：75.15%</span>
-                            <span style="color:var(--father-teal);" id="ratio-label-father">● 父親現有 (14張)：24.85%</span>
+                            <span style="color:var(--yahoo-purple);" id="ratio-label-brother">● 大哥現有 (57張)：77.28%</span>
+                            <span style="color:var(--father-teal);" id="ratio-label-father">● 父親現有 (12張)：22.72%</span>
                         </div>
                     </div>
                 </div>
@@ -313,18 +313,18 @@
                     <div class="account-card father">
                         <div class="account-card-header">
                             <span class="account-badge father">🟢 父親現有（盧朝調 集保保留）</span>
-                            <span class="account-lots-tag">3 檔保留｜共 14 張</span>
+                            <span class="account-lots-tag">2 檔保留｜共 12 張</span>
                         </div>
                         <div class="account-val-row">
                             <div>
-                                <span class="account-val father" id="father-total-value">$698,250</span>
+                                <span class="account-val father" id="father-total-value">$620,610</span>
                                 <span class="total-currency">TWD</span>
                             </div>
-                            <div class="num-strong text-up" id="father-day-pl" style="font-size:14px;">今日 ▲ $10,320</div>
+                            <div class="num-strong text-up" id="father-day-pl" style="font-size:14px;">今日 ▲ $9,330</div>
                         </div>
                         <div class="account-sub-row">
-                            <span>12/02 保留基準：<strong>$687,930</strong></span>
-                            <span id="father-base-pl" class="text-up" style="font-weight:bold;">較基準 ▲ $10,320 (+1.50%)</span>
+                            <span>12/02 保留基準：<strong>$611,280</strong></span>
+                            <span id="father-base-pl" class="text-up" style="font-weight:bold;">較基準 ▲ $9,330 (+1.53%)</span>
                         </div>
                     </div>
                 </div>
@@ -336,8 +336,8 @@
                 <div class="view-pills">
                     <button type="button" class="view-pill active" data-view="split">分開呈現（大哥 ＋ 父親）</button>
                     <button type="button" class="view-pill" data-view="brother">僅看大哥 (57張)</button>
-                    <button type="button" class="view-pill father-pill" data-view="father">僅看父親 (14張)</button>
-                    <button type="button" class="view-pill combined-pill" data-view="combined">家族合併 (71張)</button>
+                    <button type="button" class="view-pill father-pill" data-view="father">僅看父親 (12張)</button>
+                    <button type="button" class="view-pill combined-pill" data-view="combined">家族合併 (69張)</button>
                 </div>
             </div>
 
@@ -372,11 +372,11 @@
                 </div>
             </div>
 
-            <!-- ========== 獨立區塊 B：父親現有持股 (14 張) ========== -->
+            <!-- ========== 獨立區塊 B：父親現有持股 (12 張) ========== -->
             <div class="portfolio-block" id="block-father">
                 <div class="portfolio-header father-hdr">
                     <div class="portfolio-title father">🟢 父親現有持股（盧朝調 集保保留庫存）</div>
-                    <div class="portfolio-meta" id="father-header-meta">共 14 張｜0056 (10張)、00713 (3張)、00919 (1張)</div>
+                    <div class="portfolio-meta" id="father-header-meta">共 12 張｜0056 (9張)、00713 (3張)</div>
                 </div>
                 <div class="table-responsive">
                     <table class="etf-table father-table" id="table-father">
@@ -399,15 +399,15 @@
                     </table>
                 </div>
                 <div class="table-footnote">
-                    📌 已全數結清標的：<strong>00878</strong>（過戶大哥 14 張 ＋ 12/03 賣出 3 張）、<strong>00918</strong>（過戶大哥 10 張 ＋ 12/03 賣出 2 張），目前父親集保庫存均為 0 張。
+                    📌 已全數結清標的：<strong>00919</strong>（過戶大哥 15 張 ＋ 12/03 賣出 9 張）、<strong>00878</strong>（過戶大哥 14 張 ＋ 12/03 賣出 3 張）、<strong>00918</strong>（過戶大哥 10 張 ＋ 12/03 賣出 2 張），目前父親集保庫存均為 0 張。
                 </div>
             </div>
 
-            <!-- ========== 選用區塊 C：家族合併檢視 (71 張) ========== -->
+            <!-- ========== 選用區塊 C：家族合併檢視 (69 張) ========== -->
             <div class="portfolio-block hidden" id="block-combined">
                 <div class="portfolio-header combined-hdr">
-                    <div class="portfolio-title combined">🏛️ 家族合併現有持股（大哥 57 張 ＋ 父親 14 張）</div>
-                    <div class="portfolio-meta" id="combined-header-meta">共 71 張｜已扣除 12/03 賣出之 14 張</div>
+                    <div class="portfolio-title combined">🏛️ 家族合併現有持股（大哥 57 張 ＋ 父親 12 張）</div>
+                    <div class="portfolio-meta" id="combined-header-meta">共 69 張｜已扣除 12/03 賣出之 14 張</div>
                 </div>
                 <div class="table-responsive">
                     <table class="etf-table combined-table" id="table-combined">
@@ -437,7 +437,7 @@
                     <h3 class="chart-title-text">📉 走勢對照圖 (近一週累計報酬率)</h3>
                     <div class="chart-legend" id="chart-legend">
                         <span style="color:#6001d2;">── 大哥組合 57張</span>
-                        <span style="color:#0d7a5f;">── 父親組合 14張</span>
+                        <span style="color:#0d7a5f;">── 父親組合 12張</span>
                         <span style="color:#00a600;">- - 台灣加權指數</span>
                     </div>
                 </div>
@@ -467,7 +467,7 @@
             <div class="section-title" style="border-top:none;">🔄 民國115年12月03日 資產重組與動態盤點總表</div>
 
             <div class="reconcile-banner">
-                ✅ 帳實 100% 勾稽平衡驗證：原父親總持股 <strong>85 張</strong> ＝ 已免稅贈與過戶大哥 <strong>57 張</strong>（核定 $2,093,830）＋ 12/03 賣出變現 <strong>14 張</strong>（成交 $405,590）＋ 父親集保保留庫存 <strong>14 張</strong>。
+                ✅ 帳實 100% 勾稽平衡驗證：原父親總持股 <strong>83 張</strong>（已扣除 115/09/16 未登摺賣出 0056 與 00919 各 1 張）＝ 已免稅贈與過戶大哥 <strong>57 張</strong>（核定 $2,093,830）＋ 12/03 賣出變現 <strong>14 張</strong>（成交 $405,590）＋ 父親集保保留庫存 <strong>12 張</strong>。
             </div>
 
             <div class="details-table-responsive">
@@ -485,19 +485,19 @@
                     <tbody>
                         <tr>
                             <td style="font-weight:bold;">0056 元大高股息</td>
-                            <td class="num-strong">21</td>
+                            <td class="num-strong">20</td>
                             <td class="num-strong" style="color:var(--yahoo-purple);">11</td>
                             <td class="num-strong" style="color:var(--text-muted);">0</td>
-                            <td class="num-strong" style="color:var(--father-teal);">10</td>
-                            <td style="font-size:11px; color:var(--text-muted);">大哥 11 張／父留 10 張</td>
+                            <td class="num-strong" style="color:var(--father-teal);">9</td>
+                            <td style="font-size:11px; color:var(--text-muted);">大哥 11 張／父留 9 張</td>
                         </tr>
                         <tr>
                             <td style="font-weight:bold;">00919 群益台灣精選高息</td>
-                            <td class="num-strong">25</td>
+                            <td class="num-strong">24</td>
                             <td class="num-strong" style="color:var(--yahoo-purple);">15</td>
                             <td class="num-strong text-up">9</td>
-                            <td class="num-strong" style="color:var(--father-teal);">1</td>
-                            <td style="font-size:11px; color:var(--text-muted);">大哥 15 張／賣 9 張／父留 1 張</td>
+                            <td class="num-strong" style="color:#999;">0</td>
+                            <td style="font-size:11px; color:#b71c1c; font-weight:bold;">父親庫存已結清</td>
                         </tr>
                         <tr>
                             <td style="font-weight:bold;">00713 元大台灣高息低波</td>
@@ -525,11 +525,11 @@
                         </tr>
                         <tr style="background:#f8f9fb; font-weight:900;">
                             <td>合計驗證</td>
-                            <td class="num-strong">85 張</td>
+                            <td class="num-strong">83 張</td>
                             <td class="num-strong" style="color:var(--yahoo-purple);">57 張</td>
                             <td class="num-strong text-up">14 張</td>
-                            <td class="num-strong" style="color:var(--father-teal);">14 張</td>
-                            <td style="font-size:11px; color:#0d7a5f;">57 + 14 + 14 = 85 ✓</td>
+                            <td class="num-strong" style="color:var(--father-teal);">12 張</td>
+                            <td style="font-size:11px; color:#0d7a5f;">57 + 14 + 12 = 83 ✓</td>
                         </tr>
                     </tbody>
                 </table>
@@ -582,7 +582,7 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr><td style="font-weight:bold;">00919 群益台灣精選高息</td><td class="num-strong">9 張</td><td>$28.43</td><td class="text-up num-strong">$255,870</td><td style="font-size:11px; color:var(--text-muted);">變現款撥入共同基金</td></tr>
+                        <tr><td style="font-weight:bold;">00919 群益台灣精選高息</td><td class="num-strong">9 張</td><td>$28.43</td><td class="text-up num-strong">$255,870</td><td style="font-size:11px; color:var(--text-muted);">全數結清變現（撥入共同基金）</td></tr>
                         <tr><td style="font-weight:bold;">00878 國泰永續高股息</td><td class="num-strong">3 張</td><td>$29.60</td><td class="text-up num-strong">$88,800</td><td style="font-size:11px; color:var(--text-muted);">全數結清變現</td></tr>
                         <tr><td style="font-weight:bold;">00918 大華優利高填息30</td><td class="num-strong">2 張</td><td>$30.46</td><td class="text-up num-strong">$60,920</td><td style="font-size:11px; color:var(--text-muted);">全數結清變現</td></tr>
                         <tr style="background:#fff8f8; font-weight:900;">
@@ -602,7 +602,7 @@
             <!-- 民國115年 股息與交易明細統計 -->
             <div class="section-title">💰 民國115年 股息與累計賣出統計（含 12/03 變現紀錄）</div>
 
-            <div class="div-subtitle">📌 依 ETF 小計 (年度累計現金流)</div>
+            <div class="div-subtitle">📌 依 ETF 統計 (年度累計現金流)</div>
             <div class="details-table-responsive">
                 <table class="details-table teal-head">
                     <thead>
@@ -647,7 +647,7 @@
                     </thead>
                     <tbody>
                         <tr style="background:#faf6ff;"><td style="font-weight:bold; color:var(--yahoo-purple);">115/12/03</td><td style="text-align:center;"><span class="tag-transfer">贈與過戶</span></td><td style="font-weight:bold; text-align:left;">父親 → 大哥 5 檔共 57 張（免稅證明）</td><td class="num-strong" style="color:var(--yahoo-purple);">核定 $2,093,830</td></tr>
-                        <tr style="background:#fffafa;"><td style="font-weight:bold; color:#b71c1c;">115/12/03</td><td style="text-align:center;"><span class="tag-buy">賣出</span></td><td style="font-weight:bold; text-align:left;">00919（賣 9 張 @ $28.43）</td><td class="text-up num-strong">+$255,870</td></tr>
+                        <tr style="background:#fffafa;"><td style="font-weight:bold; color:#b71c1c;">115/12/03</td><td style="text-align:center;"><span class="tag-buy">賣出</span></td><td style="font-weight:bold; text-align:left;">00919（賣 9 張 @ $28.43，結清）</td><td class="text-up num-strong">+$255,870</td></tr>
                         <tr style="background:#fffafa;"><td style="font-weight:bold; color:#b71c1c;">115/12/03</td><td style="text-align:center;"><span class="tag-buy">賣出</span></td><td style="font-weight:bold; text-align:left;">00878（賣 3 張 @ $29.60，結清）</td><td class="text-up num-strong">+$88,800</td></tr>
                         <tr style="background:#fffafa;"><td style="font-weight:bold; color:#b71c1c;">115/12/03</td><td style="text-align:center;"><span class="tag-buy">賣出</span></td><td style="font-weight:bold; text-align:left;">00918（賣 2 張 @ $30.46，結清）</td><td class="text-up num-strong">+$60,920</td></tr>
                         <tr><td style="font-weight:bold; color:#666;">115/10/15</td><td style="text-align:center;"><span class="tag-div">股息</span></td><td style="font-weight:bold; text-align:left;">00919（25 張配息實付）</td><td class="text-down num-strong">+$27,490</td></tr>
@@ -686,11 +686,10 @@
             father: {
                 label: '父親現有（盧朝調 集保保留）',
                 baselineDate: '12/02 重組基準',
-                baselineValue: 687930,
+                baselineValue: 611280,
                 holdings: [
-                    { id: '0056.TW',  name: '元大高股息',       lots: 10, basePrice: 48.02 },
-                    { id: '00713.TW', name: '元大台灣高息低波', lots: 3,  basePrice: 59.70 },
-                    { id: '00919.TW', name: '群益台灣精選高息', lots: 1,  basePrice: 28.63 }
+                    { id: '0056.TW',  name: '元大高股息',       lots: 9, basePrice: 48.02 },
+                    { id: '00713.TW', name: '元大台灣高息低波', lots: 3, basePrice: 59.70 }
                 ]
             },
             sold1203: {
@@ -703,7 +702,7 @@
         // 【100% 安全備用數據 (2026/12/03 收盤基準)】：當離線打開或 data.json 無法讀取時自動無縫接軌
         const FALLBACK_DATA = {
             "trade_date": "2026/12/03",
-            "updated_at": "2026年12月05日 01:13 (備用收盤基準)",
+            "updated_at": "2026年12月10日 (校正備用收盤基準)",
             "taiex": { "close": 42043.09, "change": 791.08, "change_pct": 1.92, "high": 42212.98, "low": 41034.21, "range": 1178.77 },
             "macro": {
                 "tsmc":   { "close": 2315.0,   "change": 5.0,     "change_pct": 0.22 },
@@ -714,8 +713,8 @@
                 "usdtwd": { "close": 33.02,    "change": 0.06,    "change_pct": 0.18 }
             },
             "etfs": [
-                { "id": "0056.TW",  "name": "元大高股息",       "lots": 21, "close": 48.99, "change": 0.97, "change_pct": 2.02, "volume": 20992 },
-                { "id": "00919.TW", "name": "群益台灣精選高息", "lots": 16, "close": 28.65, "change": 0.02, "change_pct": 0.07, "volume": 136903 },
+                { "id": "0056.TW",  "name": "元大高股息",       "lots": 20, "close": 48.99, "change": 0.97, "change_pct": 2.02, "volume": 20992 },
+                { "id": "00919.TW", "name": "群益台灣精選高息", "lots": 15, "close": 28.65, "change": 0.02, "change_pct": 0.07, "volume": 136903 },
                 { "id": "00713.TW", "name": "元大台灣高息低波", "lots": 10, "close": 59.90, "change": 0.20, "change_pct": 0.34, "volume": 2582 },
                 { "id": "00878.TW", "name": "國泰永續高股息",   "lots": 14, "close": 29.77, "change": 0.23, "change_pct": 0.78, "volume": 29777 },
                 { "id": "00918.TW", "name": "大華優利高填息30", "lots": 10, "close": 30.66, "change": 0.19, "change_pct": 0.62, "volume": 35498 }
@@ -789,7 +788,7 @@
             };
         }
 
-        // 建立家族合併 (71 張) 明細
+        // 建立家族合併 (69 張) 明細
         function buildCombinedPortfolio(brotherPort, fatherPort, quoteMap) {
             const ids = ['0056.TW', '00919.TW', '00713.TW', '00878.TW', '00918.TW'];
             const bMap = Object.fromEntries(brotherPort.rows.map(r => [r.id, r]));
@@ -962,7 +961,7 @@
                     data.father.etfs.forEach(e => { if (!quoteMap[e.id]) quoteMap[e.id] = e; });
                 }
 
-                // 動態計算大哥 (57張)、父親 (14張) 與家族合計 (71張)
+                // 動態計算大哥 (57張)、父親 (12張) 與家族合計 (69張)
                 const brotherPort = buildPortfolio(ACCOUNT_CONFIG.brother.holdings, quoteMap, ACCOUNT_CONFIG.brother.baselineValue);
                 const fatherPort = buildPortfolio(ACCOUNT_CONFIG.father.holdings, quoteMap, ACCOUNT_CONFIG.father.baselineValue);
                 const combinedPort = buildCombinedPortfolio(brotherPort, fatherPort, quoteMap);
@@ -986,12 +985,12 @@
                 combBaseEl.innerText = combBaseFmt.text;
 
                 // 比例條
-                const brotherShare = combinedPort.totalValue > 0 ? (brotherPort.totalValue / combinedPort.totalValue) * 100 : 75;
+                const brotherShare = combinedPort.totalValue > 0 ? (brotherPort.totalValue / combinedPort.totalValue) * 100 : 77.28;
                 const fatherShare = 100 - brotherShare;
                 document.getElementById('ratio-bar-brother').style.width = brotherShare.toFixed(2) + '%';
                 document.getElementById('ratio-bar-father').style.width = fatherShare.toFixed(2) + '%';
                 document.getElementById('ratio-label-brother').innerText = `● 大哥現有 (57張)：${brotherShare.toFixed(2)}%`;
-                document.getElementById('ratio-label-father').innerText = `● 父親現有 (14張)：${fatherShare.toFixed(2)}%`;
+                document.getElementById('ratio-label-father').innerText = `● 父親現有 (12張)：${fatherShare.toFixed(2)}%`;
 
                 // 大哥摘要卡
                 document.getElementById('brother-total-value').innerText = '$' + brotherPort.totalValue.toLocaleString();
@@ -1017,7 +1016,7 @@
                 fBaseEl.className = fBaseFmt.cls;
                 fBaseEl.innerText = fBaseFmt.text;
 
-                // (2) 渲染三個表格（大哥 57 張 / 父親 14 張 / 合併 71 張）
+                // (2) 渲染三個表格（大哥 57 張 / 父親 12 張 / 合併 69 張）
                 renderPortfolioTable('etf-tbody-brother', 'etf-tfoot-brother', brotherPort, false);
                 renderPortfolioTable('etf-tbody-father', 'etf-tfoot-father', fatherPort, false);
                 renderPortfolioTable('etf-tbody-combined', 'etf-tfoot-combined', combinedPort, true);
@@ -1096,15 +1095,15 @@
                         <div class="report-card">
                             <div class="report-header">🛡️ 二、大哥 vs 父親 雙帳戶投組對照分析</div>
                             <div class="report-body">
-                                <p>12/03 完成資產重組後，家族現有 <strong>71 張</strong>高股息 ETF 總市值 <strong>$${combinedPort.totalValue.toLocaleString()}</strong>（另有 14 張變現 $405,590 撥入共同基金）。今日追蹤 5 檔 ETF 中，共有 <strong>${beatCount} 檔</strong>表現優於大盤：</p>
+                                <p>12/03 完成資產重組後，家族現有 <strong>69 張</strong>高股息 ETF 總市值 <strong>$${combinedPort.totalValue.toLocaleString()}</strong>（另有 14 張變現 $405,590 撥入共同基金）。今日追蹤 5 檔 ETF 中，共有 <strong>${beatCount} 檔</strong>表現優於大盤：</p>
                                 <div class="insight-grid">
                                     <div class="insight-item purple">
                                         <h4>🟣 大哥現有組合（57 張｜5 檔均衡）</h4>
                                         現值 <strong>$${brotherPort.totalValue.toLocaleString()}</strong>（較 12/02 贈與核定基準 <span class="${bBaseFmt.cls}">${bBaseFmt.text}</span>）。涵蓋 0056、00919、00713、00878、00918 完整五檔，季配息月份錯開，具備穩定月月領息現金流結構。
                                     </div>
                                     <div class="insight-item teal">
-                                        <h4>🟢 父親保留組合（14 張｜核心防禦）</h4>
-                                        現值 <strong>$${fatherPort.totalValue.toLocaleString()}</strong>（較 12/02 基準 <span class="${fBaseFmt.cls}">${fBaseFmt.text}</span>）。以老牌 0056 (10張) 搭配低波動 00713 (3張) 及 00919 (1張)，結構簡潔穩健；00878 與 00918 已全數結清。
+                                        <h4>🟢 父親保留組合（12 張｜核心防禦）</h4>
+                                        現值 <strong>$${fatherPort.totalValue.toLocaleString()}</strong>（較 12/02 基準 <span class="${fBaseFmt.cls}">${fBaseFmt.text}</span>）。以老牌 0056 (9張) 搭配低波動 00713 (3張)，結構簡潔穩健；00919、00878 與 00918 已全數結清。
                                     </div>
                                     <div class="insight-item green">
                                         <h4>📈 今日最強：${best.id.replace('.TW','')} ${best.name}</h4>
@@ -1137,7 +1136,7 @@
                             <div class="report-body">
                                 <ol style="font-weight:bold; color:var(--yahoo-purple);">
                                     <li>近一週家族組合累計 ${lastChart.lu >= 0 ? '+' : ''}${lastChart.lu.toFixed(2)}%，相較大盤 (${lastChart.taiex >= 0 ? '+' : ''}${lastChart.taiex.toFixed(2)}%) ${weekSpread >= 0 ? '跑贏' : '落後'} ${Math.abs(weekSpread)}%。</li>
-                                    <li>大哥名下 57 張（約 75% 權重）作為長期領息主引擎；父親名下 14 張（約 25% 權重）維持高安全邊際保留庫存。</li>
+                                    <li>大哥名下 57 張（約 77% 權重）作為長期領息主引擎；父親名下 12 張（約 23% 權重）維持高安全邊際保留庫存。</li>
                                     <li>12/03 賣出 14 張變現之 $405,590（首期 $400,000 注入共同基金）已提供充裕照護與修繕現金流，降低短期被迫賣股風險。</li>
                                 </ol>
                             </div>
@@ -1177,7 +1176,7 @@
                     if (hasSplit) {
                         legendBox.innerHTML = `
                             <span style="color:#6001d2;">── 大哥 57張 (${last.brother >= 0 ? '+' : ''}${last.brother.toFixed(2)}%)</span>
-                            <span style="color:#0d7a5f;">── 父親 14張 (${last.father >= 0 ? '+' : ''}${last.father.toFixed(2)}%)</span>
+                            <span style="color:#0d7a5f;">── 父親 12張 (${last.father >= 0 ? '+' : ''}${last.father.toFixed(2)}%)</span>
                             <span style="color:#00a600;">- - 大盤 (${last.taiex >= 0 ? '+' : ''}${last.taiex.toFixed(2)}%)</span>
                         `;
                     } else {
@@ -1246,7 +1245,7 @@
                             ? `
                                 <div style="color:#fff; margin-bottom:4px;">📅 日期：${d.date}</div>
                                 <div style="color:#d2a8ff;">■ 大哥 57張：${d.brother >= 0 ? '+' : ''}${d.brother.toFixed(2)}%</div>
-                                <div style="color:#6ee7b7;">■ 父親 14張：${d.father >= 0 ? '+' : ''}${d.father.toFixed(2)}%</div>
+                                <div style="color:#6ee7b7;">■ 父親 12張：${d.father >= 0 ? '+' : ''}${d.father.toFixed(2)}%</div>
                                 <div style="color:#86efac;">■ 台灣加權：${d.taiex >= 0 ? '+' : ''}${d.taiex.toFixed(2)}%</div>
                             `
                             : `

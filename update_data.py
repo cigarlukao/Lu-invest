@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 import yfinance as yf
 
-# 115/12/03 資產重組後分帳庫存（57張過戶大哥 + 14張賣出變現 + 14張父親保留 = 原85張）
+# 115/12/03 資產重組後分帳庫存（57張過戶大哥 + 14張賣出變現 + 12張父親保留 = 原83張）
 ALL_ETFS = [
     {"id": "0056.TW", "name": "元大高股息"},
     {"id": "00919.TW", "name": "群益台灣精選高息"},
@@ -23,14 +23,13 @@ BROTHER_HOLDINGS = [
 ]
 
 FATHER_HOLDINGS = [
-    {"id": "0056.TW", "name": "元大高股息", "lots": 10},
+    {"id": "0056.TW", "name": "元大高股息", "lots": 9},
     {"id": "00713.TW", "name": "元大台灣高息低波", "lots": 3},
-    {"id": "00919.TW", "name": "群益台灣精選高息", "lots": 1},
 ]
 
 BROTHER_BASELINE_VALUE = 2093830  # 115/12/02 國稅局贈與核定總價額 (57張)
-FATHER_BASELINE_VALUE = 687930    # 115/12/02 父親保留庫存基準市值 (14張)
-BASELINE_VALUE = BROTHER_BASELINE_VALUE + FATHER_BASELINE_VALUE  # 2,781,760 (合計71張)
+FATHER_BASELINE_VALUE = 611280    # 115/12/02 父親保留庫存基準市值 (12張)
+BASELINE_VALUE = BROTHER_BASELINE_VALUE + FATHER_BASELINE_VALUE  # 2,705,110 (合計69張)
 
 
 def get_quote(symbol):
@@ -126,6 +125,7 @@ def fetch_stock_data():
     father_map = {h["id"]: h["lots"] for h in FATHER_HOLDINGS}
 
     total_value = brother_data["total_value"] + father_data["total_value"]
+    total_lots = brother_data["total_lots"] + father_data["total_lots"]
     combined_etfs = []
     for item in ALL_ETFS:
         b_lots = brother_map.get(item["id"], 0)
@@ -206,7 +206,7 @@ def fetch_stock_data():
 
     return {
         "trade_date": latest_date_str,
-        "total_lots": 71,
+        "total_lots": total_lots,
         "total_value": total_value,
         "baseline_value": BASELINE_VALUE,
         "baseline_diff": total_value - BASELINE_VALUE,
@@ -259,5 +259,5 @@ if __name__ == "__main__":
     print(
         f"更新完成！資料日期: {output['trade_date']}，"
         f"大哥(57張): ${output['brother']['total_value']:,}，"
-        f"父親(14張): ${output['father']['total_value']:,}"
+        f"父親(12張): ${output['father']['total_value']:,}"
     )
