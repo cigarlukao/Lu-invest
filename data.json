@@ -137,9 +137,9 @@
       "close": 33.04,
       "change": 0.04,
       "change_pct": 0.12,
-      "high": 33.12,
-      "low": 32.99,
-      "range": 0.13
+      "high": 33.11,
+      "low": 33.03,
+      "range": 0.08
     },
     "nasdaq": {
       "close": 23587.96,
@@ -269,8 +269,13 @@
       "taiex": -7.52
     }
   ],
-  "updated_at": "2026年12月12日 07:49",
+  "updated_at": "2026年12月12日 09:44",
   "news": [
+    {
+      "title": "台股重摔2065點「史上收盤第6大」！ 金管會說話了股市",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOdHYzSDNRbFpNamdBeFFDZk1rSnBCZEJIdXZXR0oyVUhTcHpOQXRFOHhHdzZnSktkaW9Hc0xvYWtTUTJvNERuWk0wWlVzWUhiNWh0WjliVlNBTjJGWlJJQ3NWbElKQmpOR1hkOGJ6TF9FLWxFR0xyc2tBUmxYTVFCWHV1UWRpS2plbU13OEtQM3VDaV9TV2V5SF9ub21XalpjeWY4VlVDcUhhc3I4SWMxbzNUeDhWNDkxWkZqaEZIWV93VUUzcFozTFAzenJnTGNBZHhZNHpPcW1mcUZHMjdVUkpJVWswa0FOcC1MM0RCNkJibmpkQS05RGtQMlNsd1JpVmVpaWtzX1NMU0pvd1ZmdlNocl9zZHhlN2p6MXl0ZTNNNVctR2V0WW9yZVNacE9J?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 23:40:00 GMT"
+    },
     {
       "title": "台股重挫！專家嘆「蒸發幾台法拉利」喊話少年股神回去上班股市",
       "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOdU1iQWRJRkZwMkZQR3N2cUxpdjJuWmRsVVQycFdoT1NrRGVZWjdOd2Y4QjNubjl2TEhEMk5XX2FsSGZrSV9sRDdKRUVERW1yZkVwUVJDMzJ3aVBRRXJUbi1LRWtFbVR6aDRsZVczanJWYXVLQTJlaWxqUFpPSHM1WXF1empPd0pSOUREcDdSRGhWeGNCejFPazlHU3VkWlBVcnZmWHNtMzM4NnZzOXVpNEcyRXd4dnhiNEdOOVFFSVo5SlNmRXBBQWhscEJqallSOS1IZDljZFB2alFJaU1Sc08xdzF4TDRSV1luYmJhNm04dFFFemJFXzZJb2x6VVN5eTZqSkUyZGtWZEtNUUxNOGQzMzFudDVuUG1RcU02c0ZMTEJQRE1ucmdxQmxUM2RBOWR3djhXcDdha1VLd1pkQ1hIYV9laUo0NlBUanZHOU1oNkY3UHJjazhiVkk5bTFta2pLbE1FenAtc0lIUF9Bc3ZjNTNQSjhmR0lPdlREaw?oc=5",
@@ -280,11 +285,6 @@
       "title": "台股狂瀉！郭哲榮嘆「要湊錢發雞排」不死心喊5萬點不變股市",
       "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNbE5FdjZGWC1LTXhBbGk3YjlyXy12Uko4cmV5emhxZ2xJSWNwQUFlTmJ5Rm1hZzBDSDUyU1VqMnYwdUU3QVlxWGh1NEdhaEFrT2EwYnBjQjM2Z3BISWZwZHJpckhTQzNwZVVkQmRybHVhNFNZZmhlZF9JWnRReFh5c1o1YnBnUHQyUzVYYmpnV0gxcFd2UnRPbjN0Y2RHWm45WFc3RTZ5SWFYLVc0UzdTbzR1Q0p3b0tGVXc3eGdpeXJSeEVFVktRQnozM3cwbmE1d0VPTm5IbWNZaFZnckhpa0hZVXJYVG1FSjUxVnVIa0x6M3h0eW9UVExSUWFQdk81bWxMX25pU1E1MS03VFR6NjJXTVNJTUFsdkxvaGx1ZWhzWTZlZXkwaXR1a1FTcEpHNktOVHV2NFg3al92cENfSVQ1V2dlbnM1TzE0MDIzaFBSTWt5M29RTjNNTXVtbFdhWW9RSlYyVkU?oc=5",
       "pubDate": "Fri, 11 Dec 2026 11:50:03 GMT"
-    },
-    {
-      "title": "台股會跌回32000點？ 他曝3大理由：安心待車上股市",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPZVdNTGx3Sk9OT0llaTNjQ2cxRkVYT1RWMmwyb2MyODBRbDM1cU5KSFNWRFVrY1VZam9ySkh4ME12WEdlZDJFa2ZlX1lZZ0hNZXpIel9hZGtDMU92clpOVGxSakRvSktNT0pMMmlDa0h5TVduUWZ1dU9WcVNVVUYwUTI4VzhlcElZNUlYaERyWHJ0T21HZjVodXNLR3Q3b0diVXdjNGlMUG9OSDE1OU9qSjJDVWR2ZDJnd3kwcGcwWVlzMEstUi1pLU5aVGtVQ1BOLWo3bzZ0dlZHTE9kcXRBSDFRalBQU1JxV0NibGdDcmJOMzBET1BGZUFsOXZjalJYUWs2NWVxa1RUSHhZYTR5dU1ybE5FVDl5dXM1cVlHTVljZmE0anc?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 10:45:00 GMT"
     },
     {
       "title": "0050爆4707萬股「一天翻11倍」！台股暴跌、小資族狂掃8檔ETF股市",
