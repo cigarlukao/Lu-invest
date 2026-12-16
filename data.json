@@ -121,41 +121,41 @@
       "close": 4.89,
       "change": 0.05,
       "change_pct": 1.03,
-      "high": 4.89,
+      "high": 4.91,
       "low": 4.85,
-      "range": 0.04
+      "range": 0.06
     },
     "dxy": {
-      "close": 106.57,
-      "change": 0.85,
-      "change_pct": 0.8,
-      "high": 106.58,
+      "close": 106.61,
+      "change": 0.89,
+      "change_pct": 0.84,
+      "high": 106.65,
       "low": 105.8,
-      "range": 0.78
+      "range": 0.85
     },
     "usdtwd": {
-      "close": 33.1,
-      "change": 0.05,
-      "change_pct": 0.15,
+      "close": 33.11,
+      "change": 0.06,
+      "change_pct": 0.18,
       "high": 33.19,
       "low": 33.04,
       "range": 0.15
     },
     "nasdaq": {
-      "close": 23238.2,
-      "change": 131.77,
-      "change_pct": 0.57,
-      "high": 23365.8,
+      "close": 23458.37,
+      "change": 351.94,
+      "change_pct": 1.52,
+      "high": 23527.02,
       "low": 23045.12,
-      "range": 320.68
+      "range": 481.9
     },
     "sox": {
-      "close": 9174.08,
-      "change": 333.89,
-      "change_pct": 3.78,
-      "high": 9333.27,
+      "close": 9322.11,
+      "change": 481.92,
+      "change_pct": 5.45,
+      "high": 9374.28,
       "low": 9061.21,
-      "range": 272.06
+      "range": 313.07
     }
   },
   "etfs": [
@@ -269,32 +269,6 @@
       "taiex": -7.38
     }
   ],
-  "updated_at": "2026年12月17日 01:27",
-  "news": [
-    {
-      "title": "台股大怒神震盪近2100點 分析師揭國家隊「用力護盤」3大考量股市",
-      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNcThFNnJDVEtGbUROQ0ItUHhYbTB1MlVyWkwxcjdwb3gtYmpMOXg4NmFWa1NnTjhBaG5lQjU2RHNhMjB1T3F3aWp3V1JJNEVDSzB3TjdtQ3RGLTJ0QVFOYmpmcVotYy1ZNk93aWxGOXNZaHhfejBxTlIwSUFsZjFidHpKSmM1bnFmNDJWU1FOY3IzREJVSFgxTXk5NFNDOGV6QkV4M2NlTWhIU2Fsb0QxV2M1SGJMWmpnbGtRbVNjQjBTdmxMaVpLTF91SmFBa3Fab2o4NVVUZ01oR2pQcGlyTUFfSjA5T1d1U2FsdlE2T2ZVQ2lGMFY5NGdXMWtwUFpyMlVGT1FnZWlxNFhsblMyS3gyc1ktQ3R0ZV9XYzJlUldhdG9KcTlCcDE3bnlWbllGTWFwaXUxNnlPZVlnbGRzS0pGTmdkSjZ6cmhJT0FFaTkwb1RCaHd5MDUyYnhpT1I2eUNnaU5KUVlEb0hfWU8yc2ZiYl9OVjVySW1RLWZFTWlOcndaYXNXSG1iQU02RHM?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 10:51:16 GMT"
-    },
-    {
-      "title": "台股現在是「牛市」還是「熊市」？ 財長莊翠雲這樣看股市",
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPWHNCS0pwamRYOEJGOE15WFk0QmtsbjJrTUZmd0I3ZHFhVTV2SFA1RlRndDhIdEJyRjNpSG5vdGtWTFVzWDdwQXpDTm9lTnhkc3dtZkEyUTN3eWhHLTQwM1RkMDhzV2FlVEpLNmp1ZWFra2VTM0lsSVo2UURfUnp0SHM5RldzWjF6SjVucnlyeF9zeXlKak1KWTJrV0swQ1pvTlh2X2I0YWhqbnpUaUtPVGs5d0lnMzF1c0RkS25PMy15NkRFVkRnNC04a29ZQlprQmM5bjBiUnVpX2lZblltZU5FR0NlREkxcjRhTXBFTkI0V3dCZndQQjBKZzhiTHBlOHc0Q0s3UzhrVUdZX1VJR2VBaHZfUXB5ZVlxYzdvdDhoZVd1dVljY20zY2Itc3VaZktvaUF5WGljVjE4SHFEcmp2WFZQM1BqY0RVWmRyaFFGb241WnpDRjZBSXRhUG5FRE15UkdJOFZlTzUxanZ2bHpxdGJBZ3d2Ri1SVg?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 06:15:21 GMT"
-    },
-    {
-      "title": "今年才開始玩台股！他買0050、台達電「5檔全套牢」賠逾21萬 最慘部位狂虧30％股市",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSHM2M3ZiWkd6LUxPOTdvelZweVNuOF9ZNGdOT3RCSU9fU1gtUnJsYWhWNllvVXFrX0hIMHlCM3NmSW5rYVo3YjZPMDRwamIya19YcUJ6aGtxellVem9iMXRuaXMyblZKUmtyVjQ5VE5NdVI4TDdYR3BKR2xQXzBGLUh6U3dFYnlKZmVHa2MwT2pVR0lvMG1jZlBlazFLZklVV1VMa3A2SEZtQkZkRVM4bnhLU2NWbkVUQnlsMl81bUZaZWFPWGNvT0N1am1ITXNSNjNkeHJvdHpGWWQ2dzFiTlpQZnNNRXYzTDJiWkxqNkdaUWpCTEtkalNMMlFUWERXaVhKOTFaZnZoQlc4MnpRSDk0Vkl3VDN6MlBRNTJFVnpfb0ZleTVqdDJySUdQSnV1alFTM2V5UGdMel9XbGRrM0Q3XzRMVFV3Z21PWUs3UG1vZ0lXeGlqTTBB?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 07:15:55 GMT"
-    },
-    {
-      "title": "台股暴噴2000點還不是終點！郭哲榮喊「賺滿1億才退場」10檔潛力股名單曝光股市",
-      "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQN1RIN0dRdW81Z0RmYUNJZFhGc25LQ3ZJZ2JpalZERFdTMFJyb21BLVFpVUNBSWtWLUIzUTF2YkdSMnh3cVFVUHFWMHpvbVZ2ekVMSW5Ebi1XalVBcWV6WC10dHVkT09qTXY1S2ctQlRRRlo0dmx2eHZQVnViOFJZUjJOcXpaZHNpOUJacGd3TkhGX3ZqUlQtNGIwTVhGQVNmRXIwVzVYMU1PdnlSNFNlZ2FndC1vdVlBdlQ0S1UwQ0p1YlRrMF9iRlJzMFdsWS00Sm5jYTVxVzBXQjI5UkJGRFItSmtOMEhteDdoclJ6ZVNQcE0wZ3EwNGJVeFZuR0hOci1IbVN3YWJ1cVBWaXpkWTdra0RJRUd0VlBwaVY5QlQ0cm1YUVlueHFCQllETTFkQjVmenZqbmVld1YteGhRak9YYklfZFN0aE1KQXI2VU1zWGxyWFdBUVNvcDFHNjZOZVA4S0g1RksxemZmMjQzM1ptYTh1Z3BFdVEtbGROOV83VTJLME1Sd0JQNDZZdmJ6OWVkODczOHFKeEZxdmtucDhfT2pZTFFKNnh5U3VvUWdmQndvZEZ5YQ?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 04:54:24 GMT"
-    },
-    {
-      "title": "台股短短二個月市值蒸發近50兆元 股民財富平均縮水330萬元股市",
-      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOLWJ1c2FlN0Vtc2ZLbFZHeTJoeEdDS1RSUXFJNUYxZ1p4UllrdUItdHdfalRnRDYtaHBYdG42OFhCRXQzdmh6Rzl6NEhaVDFBV1JJdmtaZXpHR2dyMlVxaFd5a3VqUmlydWh0R2ZpNUZGRUNtZ1JhZ3hLTUI4cy04cWpwVHFsdjlobGZxOXdZNVR2NFRXaFo1TGtWYzF0bHBjc1R6ZWNrZFdCaTR5ckVuZVloaVhwT1hGeG1HNGVhQXRmWmJ2YkV0STJrclUxblBqLXZLQzc3RHJXSWhjVEd1TEV0cXBSaW52clNKVlBzR1NjWXhYaEpYUE11N3BOYmY3NzlLcWFVbnBzNEU3cUVWUmNvUkZ5c01TX19TR0k0Z3AzYXFBSnVxMVFPOEZNRjZJOHVxUFlGYVlnSTc3bkV5U0R2S3pyYWVVSVo0dU1vR3h3M2JGcXhGZXNHVWgzdF9aQUQ4aG1qMURRZ3pZVE9YNFE3YktNeWJKbXFBQkZkX3h0Mlk?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 03:10:43 GMT"
-    }
-  ]
+  "updated_at": "2026年12月17日 03:03",
+  "news": []
 }
