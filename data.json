@@ -1,121 +1,121 @@
 {
   "trade_date": "2026/12/16",
   "total_lots": 69,
-  "total_value": 2427850,
+  "total_value": 2473320,
   "baseline_value": 2705110,
-  "baseline_diff": -277260,
-  "baseline_diff_pct": -10.25,
+  "baseline_diff": -231790,
+  "baseline_diff_pct": -8.57,
   "brother": {
     "total_lots": 57,
-    "total_value": 1874050,
+    "total_value": 1908900,
     "baseline_value": 2093830,
-    "baseline_diff": -219780,
-    "baseline_diff_pct": -10.5,
+    "baseline_diff": -184930,
+    "baseline_diff_pct": -8.83,
     "etfs": [
       {
         "id": "0056.TW",
         "name": "元大高股息",
         "lots": 11,
-        "close": 42.2,
-        "change": -2.32,
-        "change_pct": -5.21,
-        "market_val": 464200,
-        "volume": 46697,
-        "weight": 24.77
+        "close": 43.33,
+        "change": -1.19,
+        "change_pct": -2.67,
+        "market_val": 476630,
+        "volume": 61568,
+        "weight": 24.97
       },
       {
         "id": "00919.TW",
         "name": "群益台灣精選高息",
         "lots": 15,
-        "close": 24.03,
-        "change": -2.47,
-        "change_pct": -9.32,
-        "market_val": 360450,
-        "volume": 137547,
-        "weight": 19.23
+        "close": 24.56,
+        "change": -1.94,
+        "change_pct": -7.32,
+        "market_val": 368400,
+        "volume": 184506,
+        "weight": 19.3
       },
       {
         "id": "00713.TW",
         "name": "元大台灣高息低波",
         "lots": 7,
-        "close": 58.0,
-        "change": -1.25,
-        "change_pct": -2.11,
-        "market_val": 406000,
-        "volume": 2275,
-        "weight": 21.66
+        "close": 58.15,
+        "change": -1.1,
+        "change_pct": -1.86,
+        "market_val": 407050,
+        "volume": 3689,
+        "weight": 21.32
       },
       {
         "id": "00878.TW",
         "name": "國泰永續高股息",
         "lots": 14,
-        "close": 26.35,
-        "change": -1.12,
-        "change_pct": -4.08,
-        "market_val": 368900,
-        "volume": 39664,
-        "weight": 19.68
+        "close": 26.93,
+        "change": -0.54,
+        "change_pct": -1.97,
+        "market_val": 377020,
+        "volume": 55814,
+        "weight": 19.75
       },
       {
         "id": "00918.TW",
         "name": "大華優利高填息30",
         "lots": 10,
-        "close": 27.45,
-        "change": -1.12,
-        "change_pct": -3.92,
-        "market_val": 274500,
-        "volume": 34576,
-        "weight": 14.65
+        "close": 27.98,
+        "change": -0.59,
+        "change_pct": -2.07,
+        "market_val": 279800,
+        "volume": 51474,
+        "weight": 14.66
       }
     ]
   },
   "father": {
     "total_lots": 12,
-    "total_value": 553800,
+    "total_value": 564420,
     "baseline_value": 611280,
-    "baseline_diff": -57480,
-    "baseline_diff_pct": -9.4,
+    "baseline_diff": -46860,
+    "baseline_diff_pct": -7.67,
     "etfs": [
       {
         "id": "0056.TW",
         "name": "元大高股息",
         "lots": 9,
-        "close": 42.2,
-        "change": -2.32,
-        "change_pct": -5.21,
-        "market_val": 379800,
-        "volume": 46697,
-        "weight": 68.58
+        "close": 43.33,
+        "change": -1.19,
+        "change_pct": -2.67,
+        "market_val": 389970,
+        "volume": 61568,
+        "weight": 69.09
       },
       {
         "id": "00713.TW",
         "name": "元大台灣高息低波",
         "lots": 3,
-        "close": 58.0,
-        "change": -1.25,
-        "change_pct": -2.11,
-        "market_val": 174000,
-        "volume": 2275,
-        "weight": 31.42
+        "close": 58.15,
+        "change": -1.1,
+        "change_pct": -1.86,
+        "market_val": 174450,
+        "volume": 3689,
+        "weight": 30.91
       }
     ]
   },
   "taiex": {
-    "close": 35426.73,
-    "change": -1601.44,
-    "change_pct": -4.32,
-    "high": 35875.92,
+    "close": 36522.33,
+    "change": -505.84,
+    "change_pct": -1.37,
+    "high": 36711.92,
     "low": 34847.88,
-    "range": 1028.04
+    "range": 1864.04
   },
   "macro": {
     "tsmc": {
-      "close": 1985.0,
-      "change": -15.0,
-      "change_pct": -0.75,
-      "high": 1985.0,
+      "close": 2015.0,
+      "change": 15.0,
+      "change_pct": 0.75,
+      "high": 2025.0,
       "low": 1960.0,
-      "range": 25.0
+      "range": 65.0
     },
     "us10y": {
       "close": 4.84,
@@ -126,20 +126,20 @@
       "range": 0.06
     },
     "dxy": {
-      "close": 105.93,
-      "change": 0.01,
-      "change_pct": 0.01,
-      "high": 105.94,
+      "close": 106.01,
+      "change": 0.09,
+      "change_pct": 0.08,
+      "high": 106.01,
       "low": 105.8,
-      "range": 0.14
+      "range": 0.21
     },
     "usdtwd": {
-      "close": 33.14,
-      "change": 0.09,
-      "change_pct": 0.27,
-      "high": 33.18,
+      "close": 33.11,
+      "change": 0.06,
+      "change_pct": 0.18,
+      "high": 33.19,
       "low": 33.09,
-      "range": 0.09
+      "range": 0.1
     },
     "nasdaq": {
       "close": 23106.43,
@@ -165,12 +165,12 @@
       "lots": 20,
       "lots_brother": 11,
       "lots_father": 9,
-      "close": 42.2,
-      "change": -2.32,
-      "change_pct": -5.21,
-      "market_val": 844000,
-      "volume": 46697,
-      "weight": 34.76
+      "close": 43.33,
+      "change": -1.19,
+      "change_pct": -2.67,
+      "market_val": 866600,
+      "volume": 61568,
+      "weight": 35.04
     },
     {
       "id": "00919.TW",
@@ -178,12 +178,12 @@
       "lots": 15,
       "lots_brother": 15,
       "lots_father": 0,
-      "close": 24.03,
-      "change": -2.47,
-      "change_pct": -9.32,
-      "market_val": 360450,
-      "volume": 137547,
-      "weight": 14.85
+      "close": 24.56,
+      "change": -1.94,
+      "change_pct": -7.32,
+      "market_val": 368400,
+      "volume": 184506,
+      "weight": 14.89
     },
     {
       "id": "00713.TW",
@@ -191,12 +191,12 @@
       "lots": 10,
       "lots_brother": 7,
       "lots_father": 3,
-      "close": 58.0,
-      "change": -1.25,
-      "change_pct": -2.11,
-      "market_val": 580000,
-      "volume": 2275,
-      "weight": 23.89
+      "close": 58.15,
+      "change": -1.1,
+      "change_pct": -1.86,
+      "market_val": 581500,
+      "volume": 3689,
+      "weight": 23.51
     },
     {
       "id": "00878.TW",
@@ -204,12 +204,12 @@
       "lots": 14,
       "lots_brother": 14,
       "lots_father": 0,
-      "close": 26.35,
-      "change": -1.12,
-      "change_pct": -4.08,
-      "market_val": 368900,
-      "volume": 39664,
-      "weight": 15.19
+      "close": 26.93,
+      "change": -0.54,
+      "change_pct": -1.97,
+      "market_val": 377020,
+      "volume": 55814,
+      "weight": 15.24
     },
     {
       "id": "00918.TW",
@@ -217,11 +217,11 @@
       "lots": 10,
       "lots_brother": 10,
       "lots_father": 0,
-      "close": 27.45,
-      "change": -1.12,
-      "change_pct": -3.92,
-      "market_val": 274500,
-      "volume": 34576,
+      "close": 27.98,
+      "change": -0.59,
+      "change_pct": -2.07,
+      "market_val": 279800,
+      "volume": 51474,
       "weight": 11.31
     }
   ],
@@ -263,13 +263,13 @@
     },
     {
       "date": "12/16",
-      "lu": -7.65,
-      "brother": -7.79,
-      "father": -7.19,
-      "taiex": -9.11
+      "lu": -5.93,
+      "brother": -6.08,
+      "father": -5.41,
+      "taiex": -6.3
     }
   ],
-  "updated_at": "2026年12月16日 10:30",
+  "updated_at": "2026年12月16日 11:50",
   "news": [
     {
       "title": "台股跌逾1200點！市值蒸發4兆元 相當於一家鴻海+中信金股市",
