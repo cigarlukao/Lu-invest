@@ -118,44 +118,44 @@
       "range": 45.0
     },
     "us10y": {
-      "close": 4.95,
-      "change": 0.06,
-      "change_pct": 1.23,
-      "high": 4.95,
-      "low": 4.95,
-      "range": 0.0
+      "close": 4.98,
+      "change": 0.09,
+      "change_pct": 1.84,
+      "high": 4.98,
+      "low": 4.94,
+      "range": 0.04
     },
     "dxy": {
-      "close": 106.15,
-      "change": -0.47,
-      "change_pct": -0.44,
+      "close": 106.35,
+      "change": -0.27,
+      "change_pct": -0.25,
       "high": 106.57,
       "low": 106.09,
       "range": 0.48
     },
     "usdtwd": {
-      "close": 33.1,
-      "change": -0.0,
-      "change_pct": -0.0,
+      "close": 33.12,
+      "change": 0.02,
+      "change_pct": 0.06,
       "high": 33.17,
       "low": 33.04,
       "range": 0.13
     },
     "nasdaq": {
-      "close": 23448.5,
-      "change": 342.07,
-      "change_pct": 1.48,
-      "high": 23543.52,
-      "low": 23045.12,
-      "range": 498.4
+      "close": 24155.86,
+      "change": 707.36,
+      "change_pct": 3.02,
+      "high": 24176.06,
+      "low": 23860.51,
+      "range": 315.55
     },
     "sox": {
-      "close": 9369.93,
-      "change": 529.74,
-      "change_pct": 5.99,
-      "high": 9461.03,
-      "low": 9061.21,
-      "range": 399.82
+      "close": 9956.5,
+      "change": 586.57,
+      "change_pct": 6.26,
+      "high": 9969.03,
+      "low": 9747.93,
+      "range": 221.1
     }
   },
   "etfs": [
@@ -269,17 +269,12 @@
       "taiex": -1.58
     }
   ],
-  "updated_at": "2026年12月17日 21:36",
+  "updated_at": "2026年12月17日 23:16",
   "news": [
     {
       "title": "原本也看好台股5萬點！他75萬丟0050慘賠嘆「越攤越大洞」 過來人狂勸做1事股市",
       "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQZTdfQ0x6LU9BQk1nZURyR284SDcxcG9uMEpLT0hWN282c2ktbzFPRGh5amJfQTZ2ZDFobHI5aXdDZVdVSHdJVFZGeUl0Z1JhS2xTa0pjVFFNUHF6UlhOeVgtN1gyUGQ2NkRBVWNGN3duc3R5YUF2NDFvZEpFQ0E5M3hydWtZVHFNVkNBSTVmNEwyaTVIRkRDZFVTSGJpYlpqdERWSjAzYXpLZFJUUHFmRlh2clVUdFh6UTNqQjFWQW41ZnB3VDRtNUNkOG5JZGRiRHNoLWJUQ2RycnJkcXBFc3N2akNNT05PWC1ITC1yRHZadzFFWENVQ1FiNndybjlYOVNSWVpUQlZ6aE9BeFlUa19iRWk2QWxYaERrcWpmQ2lwamRqa1h5Q1lrT2JQd2tfM3pZRl9udkc3dWhlcHF6SDJhakttYW93NDkwcDNrd2dVUVhCTnc1b2NHVDZqbHRCMmxITE9fS3F4cURVcWdZbnpPNHctOFczYTBLcHU2VzZseWFkREwwNF9wSnJKdEtYcXVWM2dEZ2R6ZUFOakZ5cmNtMy12ZmFvOXB3UzRn?oc=5",
       "pubDate": "Thu, 17 Dec 2026 11:15:00 GMT"
-    },
-    {
-      "title": "政府救台股再出招！處置股大減6成 台積電「關禁閉」機率降9成股市",
-      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNWmN1b1RPeTVVWVhjbXJ6TEE4LWRkR29NcTIySGdrTklrSkZqOURXU2pGeVdzUFVtTXZDNEVuZXhlcFVreGxjSDJuYXhqZ0JTbVdwRlpWTGRyeWNXOS1OYmg1ZHljVTRkSjR4SkUxR1JOM0dpRnlGUFlpMWN4OEV6T2ZwYU9YZmFMNXN6MENQNk5hLUtNYlVZR0RmNUpseWM3enItanVNR3E2c1BHZXpjZzB5NGxDMmR2cHV3SlNHSmhzNnp1WjdEYno2ZnFubm9ReWQ1NGN1alJsamdNUmJkTFRVeUhoYi1IcjFNaVZFSTdkSzFRUVBldUxvVGFwZUVGZ3BoM3lfMjF4aHdpb3ltVWVGaDdQdDNSV0E2UUdjT1VfMEdkRjc4MGw0YWVJNzliTXJFMFZRd1JOS1UxdWQxanZab0xxQ3NkOWxUUExsdkNyZ19fNkVYaW1jalVnTEpLYzNqZXk0VnZPTFVFWnhvTi11ZV80QnFNVjRjVFJxSVl1WlUtY2xLSVR3QTVLd1lNUTNjb3BXSUhLUlExdG0xOTUzMA?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 09:43:29 GMT"
     },
     {
       "title": "快訊／一度狂飆1500點、台股終場守住3萬8！台積電大漲70元、台達電噴6.59％股市",
@@ -295,6 +290,11 @@
       "title": "台股上演V轉仍一片慘綠！他只買「這2檔ETF」卻慘賠43萬 網看重點喊：是個狠人股市",
       "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOa181MmdGT01lSGlUcEl3MVEzM3REXzlxZGtJZ3N6YnJJSWR6MDRWbVZ6cVBlc1pzSE14SWE0cEdSR3JnZUQ0d3VkX0pPOG9qbXZPaDJpZGRWVUpiSEVrbTZLQUdxUWxRVEd6clNUSmVyNWpPOW5IRjBfSW95TWNGNUx5b2lwR3RmaktYSEhDWVk4LVhTazZSZHVwVlYwVVN5c3FabjA5SERYLUtLTzdFMUVqY2JnSmQ1ZnBSQkczT21hcGdpNUdaR2VYN0NPbVVtVy1BR2J1N3M5c0F5cTdaNm9mS2drUFFRUnQ1NlY4WXRUYWQwa3hlbElfb29KUi0zYmJKWTlVQmdrUTVndjFlN1lIc2I3d1lRMGZRS0FlTU9uQ3JBSmU2YUtlVDdJVVhXMjNhVE5MTmNhdTY4UkN0Z2VR?oc=5",
       "pubDate": "Wed, 16 Dec 2026 22:35:00 GMT"
+    },
+    {
+      "title": "台股殺逾1200點又翻紅！外資逆勢「搶買12檔」抗跌股 聯發科喊5500元、2檔營收暴增逾174％股市",
+      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNcWZTT0JVZlhXSVlsVnJjT1RtNWZBSmRMamZHVk5jQ21HOEdBR1ZpVEszbGRJLTVDdEFSZ1JPZlk4aFd6QXN0WFBENDFHeXhibVhnOVg5amhRS1RMSU1hcjJ1VEtQQm5HUEpKYUt2M2RTMnhTalZDMUxGeElkaFVpUWtTQTFuYzRBQ0lqRVhFVTNYdWU0Y2Q2LWpmNkRsQkRmRGFhNG53VHB1T1RVaXYwbElIdXVPTlF5Q2dEcWVnYTlmcjBYSDFyV3VtMmJxY0JvZ1BHbW1xOHlfMEc1a1V1NzFmUS0wOEYzUU5Pb2V3OEh3U2paeWlCMjhBYmN2ZE1qVzJULXBqQmpZcDlhZ01sWXQwWjVFWTBWQTVUQTltUzRLM1ZQY3ZOWnhocHgwV2ZEQURST2xBNjJ3QmswSkd1UGxUOGMzRU1xRWdxVGJHaFh0Slh3T3ZUZVNJYmNxQ0dIV05nNWtueE5OVE10VzR3am9Ia0tZd25ic24zQzdGNlhLZw?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 22:50:00 GMT"
     }
   ]
 }
