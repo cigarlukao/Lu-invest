@@ -118,44 +118,44 @@
       "range": 60.0
     },
     "us10y": {
-      "close": 4.97,
-      "change": 0.08,
-      "change_pct": 1.63,
-      "high": 4.98,
-      "low": 4.94,
-      "range": 0.04
+      "close": 4.98,
+      "change": 0.01,
+      "change_pct": 0.2,
+      "high": 4.99,
+      "low": 4.97,
+      "range": 0.02
     },
     "dxy": {
-      "close": 106.17,
-      "change": 0.12,
-      "change_pct": 0.11,
-      "high": 106.18,
+      "close": 106.37,
+      "change": 0.32,
+      "change_pct": 0.3,
+      "high": 106.41,
       "low": 105.81,
-      "range": 0.37
+      "range": 0.6
     },
     "usdtwd": {
-      "close": 33.1,
-      "change": 0.03,
-      "change_pct": 0.09,
+      "close": 33.08,
+      "change": 0.01,
+      "change_pct": 0.03,
       "high": 33.17,
       "low": 33.04,
       "range": 0.13
     },
     "nasdaq": {
-      "close": 24420.18,
-      "change": 971.68,
-      "change_pct": 4.14,
-      "high": 24424.71,
-      "low": 23860.51,
-      "range": 564.2
+      "close": 24448.08,
+      "change": 27.9,
+      "change_pct": 0.11,
+      "high": 24526.91,
+      "low": 24312.74,
+      "range": 214.17
     },
     "sox": {
-      "close": 10180.03,
-      "change": 810.1,
-      "change_pct": 8.65,
-      "high": 10197.12,
-      "low": 9747.93,
-      "range": 449.19
+      "close": 9865.38,
+      "change": -314.65,
+      "change_pct": -3.09,
+      "high": 10083.61,
+      "low": 9852.55,
+      "range": 231.06
     }
   },
   "etfs": [
@@ -269,7 +269,7 @@
       "taiex": 4.41
     }
   ],
-  "updated_at": "2026年12月18日 21:09",
+  "updated_at": "2026年12月18日 23:11",
   "news": [
     {
       "title": "21檔主動ETF大體檢！20檔反彈績效打敗大盤 00400A等最強3檔出列股市",
@@ -282,19 +282,19 @@
       "pubDate": "Fri, 18 Dec 2026 06:07:57 GMT"
     },
     {
-      "title": "台股早盤衝破3萬9卻守不住！高盛調升目標價助攻收台積電領軍收漲5大權值股僅「這檔」收黑慘跌1.5％股市",
-      "link": "https://news.google.com/rss/articles/CBMiugRBVV95cUxQb2xibFR2TE00b19VZThDNW0wS2JSOVlIeUFfWk4yblBoajg3UU95dTY4TUI5NFJGY3FCcmpnM19adXRLZEcwbWRmOVRwLXJVdHVKbHktRk1yV3N1enluQTVoV0daR0lXYUZ1c1o4Q1poLUpvWVM0aGZLSnh5QmxqaWpYVm1CMVBGeTFaSjBoXzNlRld3UmlzVnhKOHFiVWFuOGlmMW1lLVk0TUpteVctSDhIdTgwZF9lYllxLTIzVGZQYWxaSHY1elJzTmRRelc2bWM3RWdBU0ZFR0k3aTRRbkZMT29lUU5GaDh2R1lXaWUwNEc3eEJpOXhMWkJLXzBiclROVnlZcFpEQTVMU0h1NGluVlVWUENzU1h1RTFqb2g5dkJLT0pIcDk5TFNsY0dZNFpUTngxYjNBWlEzai16VnNvM0hjRVVVMmxkSjVoMWdWZFRYT2h1eVRrTG5lWXN0YXd4ZGxEeVVNd2FLN0pSUklrNEw2WTRkT056Qk5OX2xUZXp1a3dWZTF0ZnQ2WUF3UlZuVTgxdC1xQ2g3bTl5WERFSlhORFRYR3hNTllQN18xQlROY1ZuOGtIT1ZacHpyNzhXNHJ4TElpMUVwOGxrY2ctZURWVnMzRC12QU14OG1ZNW5xbWY3VG5VZTk4Sml4QXh0X1Q2ck9xQS1TOUs4UTFIRnh0Y3VwU3dLRkFnNEZpeVhCZ285b3VnUFFUeEM0dkF5Q3NIbkJQQ1lDR2FkTkE4Wjh5QTg1ckE?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 05:46:25 GMT"
-    },
-    {
       "title": "台股開高走低退回3萬8！美光利空澆熄多頭行情 「記憶體指標股」華邦電、南亞科、旺宏綠油油股市",
       "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPMkFwMnVRWDZlTW91QUFCSXlMR3l4U2hrcjk5YUNrUGlRbXpKZ3VLTzR4dWtDYkdOSVBQMzVWY21HUDhOeHpGem1fZGhncS1MU3ZpWWxieTBqcXo1LU1mYnJPZzhtLWNwYktuOXN0S2wyU05lSEdld0RrcFFyWFFWT010SVdhNUlGTm9SSzRVTHI5QWJqVmd0bllhcVBvcVY5ZEZsT1JxYjZuc2JwQzV0aEx0WkMyZVUwSUlTNnlSUm9tQmY3Z0NLQ1BNdkdsajVfb29naG9tTHNmOTBBSlpnNlJKVTI3U0JaaTJVWFdTSHdnZU4ySjB6RTZ6am1PZGw5LWdOSkRDRllCbzV6QU9Rem5fQmNNMkptWnUzaVZyeDRZa3dOcGVPZDBMMVZTTGlVX3VVcXFKdUphVUNtN2FLRExwVHd3MEpxeWJxcXlzRXh2REdmOWNUYWdnTVJ1OU52TUZPZnktRV9YZGpObGI0Ukc3NHo3UWhlTm9SdGV4Y2tGS1NFQk1GSjE0TmVyb2lJekg0WXdaVmlwZEdGMVBDVWNCRTNXcFE5ejByWXBDRlpKQ3NMYjZycU9pSExBZTN2cTBha0F3NDdfMW43eUpZZDlhZVFBTnM?oc=5",
       "pubDate": "Fri, 18 Dec 2026 02:06:26 GMT"
     },
     {
-      "title": "【Yahoo早盤】台股一度漲逾1100點重返3萬9 分析師陳石輝：想買股下半場再進場股市",
-      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxOODVFTGZ2cXhTRUhvbXlDWThubU1PY2dhOWo5U09fMVVTQXZKWVpnd05Fc0wxSWVGOVprdWx0bEFoZ1gyMURWT0h3WFB3YkVIMmdjQU1wTS0tYmdYaWk5NmpiUUJtYXNUMHZxQ1pYZDVyM3JtNVRKSHFpaTlHTXFyRUxqZ1JWdjZJRWZhcm9oWFRrSk1HaWUxVHdPMm9KQk1aQ2ZGSGJ4YlhMcy1mYlM3NldsR2c1YWlXMVNidHdjY3VCVjZURDJZUGVoUEpRWWt2ZFNIelhlQ3lmaEhkWmhybWNNZUxXd1lkWjFhZjVSTHlNNHQ1bFlYbzJTZFJPb2dPS2JpdkhrSzVjMU1HNjBUelRVdEZFckU4MktGLWpQSmJIOXhZc0xzOXJZaTVTZ21QY3B3Z0R5RkVEMGVvaEstQnJBamw2VndUa3RjcmtvaUpONlM0YkNMdi1URHFxcjlqNEt5VXBrVVpJWTRLN1VIaUhUajFKS25OaThrOFhWQWlVVHFnLWNRYW5sREVjaUJEX0Q0YVR5bEt4ai1tYklCZWtxaExmY2ZxSXlJLTZxQUxHbm9faHE5UHZ4VnlUZjVMbGhXclVJcWQ4bU5tNGVTYXFHTQ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 01:30:54 GMT"
+      "title": "台股早盤衝破3萬9卻守不住！高盛調升目標價助攻收台積電領軍收漲5大權值股僅「這檔」收黑慘跌1.5％股市",
+      "link": "https://news.google.com/rss/articles/CBMiugRBVV95cUxQb2xibFR2TE00b19VZThDNW0wS2JSOVlIeUFfWk4yblBoajg3UU95dTY4TUI5NFJGY3FCcmpnM19adXRLZEcwbWRmOVRwLXJVdHVKbHktRk1yV3N1enluQTVoV0daR0lXYUZ1c1o4Q1poLUpvWVM0aGZLSnh5QmxqaWpYVm1CMVBGeTFaSjBoXzNlRld3UmlzVnhKOHFiVWFuOGlmMW1lLVk0TUpteVctSDhIdTgwZF9lYllxLTIzVGZQYWxaSHY1elJzTmRRelc2bWM3RWdBU0ZFR0k3aTRRbkZMT29lUU5GaDh2R1lXaWUwNEc3eEJpOXhMWkJLXzBiclROVnlZcFpEQTVMU0h1NGluVlVWUENzU1h1RTFqb2g5dkJLT0pIcDk5TFNsY0dZNFpUTngxYjNBWlEzai16VnNvM0hjRVVVMmxkSjVoMWdWZFRYT2h1eVRrTG5lWXN0YXd4ZGxEeVVNd2FLN0pSUklrNEw2WTRkT056Qk5OX2xUZXp1a3dWZTF0ZnQ2WUF3UlZuVTgxdC1xQ2g3bTl5WERFSlhORFRYR3hNTllQN18xQlROY1ZuOGtIT1ZacHpyNzhXNHJ4TElpMUVwOGxrY2ctZURWVnMzRC12QU14OG1ZNW5xbWY3VG5VZTk4Sml4QXh0X1Q2ck9xQS1TOUs4UTFIRnh0Y3VwU3dLRkFnNEZpeVhCZ285b3VnUFFUeEM0dkF5Q3NIbkJQQ1lDR2FkTkE4Wjh5QTg1ckE?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 05:46:25 GMT"
+    },
+    {
+      "title": "台股跌到哪裡能進場？ 網憂還有低點：個股先不要股市",
+      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOUFI0ZHlmSXdkRVNKUUtST1N3VjVVRS1wdHlWcTNsdWFxQ205RUQxZmpsRkNoZV8zajJPdHAzN3Voc0lLdEJtdmlDQmJlaUtuckQwd3NkcmM0Vm5PZkpKTVMtQ2hPSDhoS3FqNDJQMG8yczh5dFhGZzBnYmtRUlo1WWNjY2h1NnEwV0ZsbGpmbTdydHVBTzVCQ281TV9GVlkwVlFncEpEUldNdmxhZmxKRHhidmIyUTBQVWZKT3YzdlhoV3g0M01aOS1LaUI5NW1QbEx5VXRTalVvQWhudzRHTExFMGotWE9telVmRTlweU4ybHl0V0t1M0lkTGFzaFNrUW16TzNXY1pjeHc4ZDJCWlVjdlBKb0JrdUdncmxtU214YURFSE9xeEpwYXlZNXBLSUR2OVR6WjNqNl9odlZFVm1fMWg0Y0tkZGxDeDRn?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 10:54:00 GMT"
     }
   ]
 }
