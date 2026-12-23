@@ -121,41 +121,41 @@
       "close": 5.02,
       "change": 0.01,
       "change_pct": 0.2,
-      "high": 5.03,
-      "low": 5.02,
-      "range": 0.01
+      "high": 5.04,
+      "low": 5.01,
+      "range": 0.03
     },
     "dxy": {
-      "close": 106.42,
-      "change": 0.26,
-      "change_pct": 0.24,
-      "high": 106.43,
+      "close": 106.44,
+      "change": 0.28,
+      "change_pct": 0.26,
+      "high": 106.47,
       "low": 105.97,
-      "range": 0.46
+      "range": 0.5
     },
     "usdtwd": {
-      "close": 33.06,
-      "change": 0.04,
-      "change_pct": 0.12,
+      "close": 33.07,
+      "change": 0.05,
+      "change_pct": 0.15,
       "high": 33.16,
       "low": 33.03,
       "range": 0.13
     },
     "nasdaq": {
-      "close": 25017.28,
-      "change": 129.1,
-      "change_pct": 0.52,
-      "high": 25174.38,
-      "low": 24881.69,
-      "range": 292.69
+      "close": 24803.67,
+      "change": -213.61,
+      "change_pct": -0.85,
+      "high": 24899.41,
+      "low": 24659.3,
+      "range": 240.11
     },
     "sox": {
-      "close": 10125.62,
-      "change": -68.79,
-      "change_pct": -0.67,
-      "high": 10202.37,
-      "low": 9919.51,
-      "range": 282.86
+      "close": 9612.2,
+      "change": -513.42,
+      "change_pct": -5.07,
+      "high": 9697.75,
+      "low": 9499.32,
+      "range": 198.43
     }
   },
   "etfs": [
@@ -269,13 +269,8 @@
       "taiex": 3.24
     }
   ],
-  "updated_at": "2026年12月23日 22:10",
+  "updated_at": "2026年12月23日 23:54",
   "news": [
-    {
-      "title": "台股狂瀉千點失守3萬8大關！「多頭總司令」張錫喊話基本面無虞 點名「這檔」ETF成進場首選股市",
-      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNdktiSm5TRUdvZi1pMkRablFEN2MyR0RuVUEtN3hUdENUaHhMVlRUMXJTYlBYWndJOWpBc0lHaWtaU0FzM0NmblU1T1ZPUzMwNUNwTUVvVTJEYVRwS0xObG5Yd3JJQ2J2QTRSbkZTS1dFNzhmaUlRRzlxYWlRWmIxYjZjV201bFRLQXFzV1JvMEdZRmEydXp6dVptM3VKLW9rLUpQaW8tUjJWWHZZTVQ2MjBFanJmN1RNZ0NQQzB4VW82LVJzRnBXVDE3V19CbXlHQXY1RHpyaURyVzdKRzFOXzh3ME1oOVlzNDc1MmV6bzlyYUVZMHJuVGhzNVoyN2xURFNqTk1lWDlnTWVHbmdZLVZhY0N5TC1mdW1MQ1M1ZXNmaVpTNndjQ1dCQ05NamZOaGN3SXpnbGtNSU16cGdIaG5RV1lJTGtOTVM3bldQdmNhQkkyRUk3d3BEcDdtZ3FKSkt5Sm1vZnZXRnJqdGo0N0ZKbGNKblYtdmJhcUhVdDlPWDc0NjFNMEJhVjVMa0YxN1NBMDlEaGZzcnFrd01McHRpS3h3cTVRYVRFeHhGNEdWd2JLTjlnZkpWMTc3eU0?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 11:45:00 GMT"
-    },
     {
       "title": "台股重挫1396點失守38K！台達電退出千金俱樂部 台積電大跌80元、聯發科、日月光挫半根股市",
       "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQcTFlLV80c3lER19aRTBoTDBqeEI2S0NHb1puU1dBVEhhOGJaendMSklwaVB5WUFaMmQ4TUVhRHhVNmRENVBaNFg0OUR3cVI0VjNZNWhNWmZlNXdGa2pDeDJzdmVselRVTXhaWGlhRkRJN3VEc2lrbnZudlF6bzhpb3EzUjBERGxCbnhaT1JxX3BBYVY5emlkMExaWllCMnFiWFBNOFpEanlEeE5FSTlGVnhDUVQtTm9tLWVlVDJGMF9IODdiOVdCallMVmVENTlCWDVJSEp2cjdmeWNyX3FMbE02d19oZVdNdWdlMUg2dkVvMTJkN05MUVhVZThSMml5SzJTQ2pkeVVLMklvVjFXZExya0xUWmo3aE1acGpGYUNmbktCd25UZzlRWkJzQnBXZXRQVDdzcHpWRUhLenpPY1NNNFlVbHFvQ0VldDY0THh5WXBScF94N29tNHczakV4bW5zbnpQREFMOXJoRzNXTXlKT2o1X0lvVmR1OXE2dWw5MGt1WDJoZUQ2d2x4Sl9XUlNTNDVsRnFYOUtaT0ZPRTZpLXllbk1OV1BocHFqOFRPX3d3Wk55WGEzVHhKejI3MDRpZjRjdm9OZEtkcTF3NVhwNGl4a252eVBiVUJwWmhwR0FPRVJoRDZrd0o?oc=5",
@@ -287,14 +282,19 @@
       "pubDate": "Tue, 22 Dec 2026 12:15:00 GMT"
     },
     {
-      "title": "台股續跌逾千點憂晶片法案 多家內資投顧給正面分析信心喊話股市",
-      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxPVGYxTWk0QkFxXzB3cTFycVhoOGtFaVlkWVJ6WENSOHdtY2tnYmlIVWtOalVxbE1LOEhYUm5UeWpqamhUM3pmOHBmYlJUblZQUXVkZlBUQ2tsaVFTV2MzTTZCYlZBNnR2ZVJGU2NsZHdLZ2hTQ1R5djZraGQ1NHhmb0hGRFd6SHNNdUFLbk1KcjBlMDUwLTNKdjVLQklUbFZaV2sxTmxjdUdOVWVtQXRpUWl3dHlaZ3pKcE5ZY2hCdWJkYzEzRlBIbDlBUHp6aFV0ZnM0bEhjOFJZZFBCRkwwZ25aN3E0akhyTVEwWXZudTZKUm56NTdtUEtOTllCeUx2akV3dWdCWGVRekZmZlVEM2YzeXJQZ3pkTWFCbUJVamd4aFZxeGp2WHBORGxmdEkxUVFvdVY4akNGZ19LN0ZBbDNBUlk2TDVXT2dPSTdrWEI4clZFRzl2ekpKRXJxU3lnZTlrbDNVSDRIcVNDR084NG9WSjQ2cDZjMHNIU0w0bm5GRXdPaDNCRS1wV1BYUEJUVlZ3UkF4STJxMGVuNm1UMQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 04:54:46 GMT"
+      "title": "【Follow法人】外資逆勢買超103億元！狂掃華南金近14萬張 續砍鴻海、廣達股市",
+      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQeUJLTHJJdVJXRzdLZVBBZG5xMHQ4Q2tWWnd1OTJRVXVJM29CQ0QyWWJFZ291TE9wbk1pRlloYkc3V2lqRHd6SGlaS1ZaSG9TS3BxR1JGQkNTU0dNcTdxeDZ0YXZRaFdoSzAzX3N3djNmaXdKdVg0NW02cTYwbVk3MU1tOENJTmRsdDFhallRV05yNmZRWlJUY1V1YWtzQVNVOHRjZWxFcU1sVzFzSGxEekhQVnlnWHJXNEZsaU9TLUVnNlFEZ2lqblZobG5ZQlRWaXVTN3JFbl82ODNwbk1lbktQb2NXWENLUlo4ZHVpQ0l4VGZ6bGNpR2p3QjhXM1lVeFNCbUNVVWtPN05jLURLd0ZUaDRCZmZISkgzSFdWQ3Fmcl8xQUFhRW1QVnpOVF9SVERTZGE1dXRtOGVmcllRTS1FRkVWZkRCY0hLTzA2SGZ1cjNVV1V5eFIzMUpiRmdSUFN3MUFNM3l2c3ZkVWpDSHFiZ1pHY21YcFlPNFk5MWNvOUx6XzhXTTlFRkNSZmF6WDVLU2dVcndHNWVPWlhJb1dZYm9KUjg4UENpTFRkM3B2aHdxNnF1MzZWMA?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 08:32:44 GMT"
     },
     {
       "title": "陳嘉偉今天超大聲！空襲18檔嘆「開盤1小時最後逃命」機會已過 預言血腥聖誕節台股結局股市",
       "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxQYWJNU1FHa3h0S0tGQzZYYUNXQVE3UGVBODA4ZzY4YmNudFVxSmlNUmZ5M1RicmhLMjU2QldtNGVPWV9KWHRGV2p5T0l3UGtELVdpZnVvUVl5anNQcWRtTnRFMEpMNm40aVk5dU91N2V2eGtHRFYyMlNEb3F5ZDQ1SlhFNlZ4V2ZINHNmd25VNkdjNGhOOUdackpBSU5zWGdZZVlreHFMckhnSzRrMXl6MHFia3RnTWNFa2pBTy1jbWdld3VKVE1POTB4WjNlNFY1dkhtbEg5bndma2dEUEhJQ0RWLWpaYTBvcC1adDZyNFZrNkM4YS1HV2Rtbi1JRTFnbjRhTVhlVm9YUXNQaGdBYi02ZkxXTS1lZjkzeExjYzZsb1VDcVpqZU9XYlJsVmkxYThMNHozOFFSRk91XzhmVEJIb084UXZ3WE04QUZGdkVuQ29Wd0hXa2dkZEthZGEwbnIwY0tJTVl1Zkc0YWdWUU9IZ2ZyUzhQaXo4OUg0S2Y4M3pBWHlYX3h4WGV4Qnk2VGVwRWJhdXlrc1d6cEQzdE00M3JaV0ZkUFNLYWIySUU4TXlwTGhQY3ctNjlFYTNVNlVmajNvMUdjcUlHNlhwZTNsZndCY2RmMDRGbDBjZzFIeHVYQl9pVnVUZ0dVYnNieU1ZZzAwN3hTWnhMdTdLT2RrX3ZZYzlx?oc=5",
       "pubDate": "Tue, 22 Dec 2026 14:22:00 GMT"
+    },
+    {
+      "title": "台股續跌逾千點憂晶片法案 多家內資投顧給正面分析信心喊話股市",
+      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxPVGYxTWk0QkFxXzB3cTFycVhoOGtFaVlkWVJ6WENSOHdtY2tnYmlIVWtOalVxbE1LOEhYUm5UeWpqamhUM3pmOHBmYlJUblZQUXVkZlBUQ2tsaVFTV2MzTTZCYlZBNnR2ZVJGU2NsZHdLZ2hTQ1R5djZraGQ1NHhmb0hGRFd6SHNNdUFLbk1KcjBlMDUwLTNKdjVLQklUbFZaV2sxTmxjdUdOVWVtQXRpUWl3dHlaZ3pKcE5ZY2hCdWJkYzEzRlBIbDlBUHp6aFV0ZnM0bEhjOFJZZFBCRkwwZ25aN3E0akhyTVEwWXZudTZKUm56NTdtUEtOTllCeUx2akV3dWdCWGVRekZmZlVEM2YzeXJQZ3pkTWFCbUJVamd4aFZxeGp2WHBORGxmdEkxUVFvdVY4akNGZ19LN0ZBbDNBUlk2TDVXT2dPSTdrWEI4clZFRzl2ekpKRXJxU3lnZTlrbDNVSDRIcVNDR084NG9WSjQ2cDZjMHNIU0w0bm5GRXdPaDNCRS1wV1BYUEJUVlZ3UkF4STJxMGVuNm1UMQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 04:54:46 GMT"
     }
   ]
 }
