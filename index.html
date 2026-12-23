@@ -294,7 +294,7 @@
                     <!-- 大哥帳戶卡 -->
                     <div class="account-card brother">
                         <div class="account-card-header">
-                            <span class="account-badge brother">🟣 大哥現有（David / 盧相權）</span>
+                            <span class="account-badge brother">🟣 大哥現有</span>
                             <span class="account-lots-tag">5 檔｜共 57 張</span>
                         </div>
                         <div class="account-val-row">
@@ -313,7 +313,7 @@
                     <!-- 父親帳戶卡 -->
                     <div class="account-card father">
                         <div class="account-card-header">
-                            <span class="account-badge father">🟢 父親現有（盧朝調 集保保留）</span>
+                            <span class="account-badge father">🟢 父親現有（保留庫存）</span>
                             <span class="account-lots-tag">2 檔保留｜共 12 張</span>
                         </div>
                         <div class="account-val-row">
@@ -345,7 +345,7 @@
             <!-- ========== 獨立區塊 A：大哥現有持股 (57 張) ========== -->
             <div class="portfolio-block" id="block-brother">
                 <div class="portfolio-header brother-hdr">
-                    <div class="portfolio-title brother">🟣 大哥現有持股（David / 盧相權）</div>
+                    <div class="portfolio-title brother">🟣 大哥現有持股</div>
                     <div class="portfolio-meta" id="brother-header-meta">共 57 張｜115/12/03 國稅局免稅贈與過戶</div>
                 </div>
                 <div class="table-responsive">
@@ -376,7 +376,7 @@
             <!-- ========== 獨立區塊 B：父親現有持股 (12 張) ========== -->
             <div class="portfolio-block" id="block-father">
                 <div class="portfolio-header father-hdr">
-                    <div class="portfolio-title father">🟢 父親現有持股（盧朝調 集保保留庫存）</div>
+                    <div class="portfolio-title father">🟢 父親現有持股（保留庫存）</div>
                     <div class="portfolio-meta" id="father-header-meta">共 12 張｜0056 (9張)、00713 (3張)</div>
                 </div>
                 <div class="table-responsive">
@@ -537,7 +537,7 @@
             </div>
 
             <!-- 國稅局贈與過戶明細 -->
-            <div class="div-subtitle">🟣 115/12/03 免稅贈與過戶明細（父親 → 大哥 David，共 57 張）</div>
+            <div class="div-subtitle">🟣 115/12/03 免稅贈與過戶明細（父親 → 大哥，共 57 張）</div>
             <div class="details-table-responsive">
                 <table class="details-table">
                     <thead>
@@ -565,7 +565,7 @@
                     </tbody>
                 </table>
                 <div style="margin-top: 6px; font-size: 12px; color: var(--text-muted);">
-                    註：依據財政部北區國稅局竹東稽徵所「贈與稅免稅證明書」（贈與日期 115/12/02、發給日期 115/12/03），依法免納贈與稅。
+                    註：依據「贈與稅免稅證明書」（贈與日期 115/12/02、發給日期 115/12/03），依法免納贈與稅。
                 </div>
             </div>
 
@@ -596,7 +596,7 @@
                     </tbody>
                 </table>
                 <div style="margin-top: 6px; font-size: 12px; color: var(--text-muted);">
-                    註：上述金額為成交總額（未扣除券商手續費及證交稅），實收交割淨額已撥付 NT$400,000 作為「盧家共同基金」初始專戶本金。
+                    註：上述金額為成交總額（未扣除券商手續費及證交稅），實收交割淨額已撥付 NT$400,000 作為「家族共同基金」初始專戶本金。
                 </div>
             </div>
 
@@ -673,7 +673,7 @@
         // 【12/03 資產重組後權威分帳持股配置】：即時從線上 data.json 報價動態重算，新舊版 data.json 均 100% 相容
         const ACCOUNT_CONFIG = {
             brother: {
-                label: '大哥現有（David / 盧相權）',
+                label: '大哥現有',
                 baselineDate: '12/02 贈與核定',
                 baselineValue: 2093830,
                 holdings: [
@@ -685,7 +685,7 @@
                 ]
             },
             father: {
-                label: '父親現有（盧朝調 集保保留）',
+                label: '父親現有（保留庫存）',
                 baselineDate: '12/02 重組基準',
                 baselineValue: 611280,
                 holdings: [
@@ -1059,7 +1059,8 @@
                 const beatCount = allEtfs.filter(e => e.change_pct > t.change_pct).length;
 
                 const lastChart = data.chart && data.chart.length ? data.chart[data.chart.length - 1] : { lu: 0, taiex: 0 };
-                const weekSpread = (lastChart.lu - lastChart.taiex).toFixed(2);
+                const weekSpreadNum = Number((lastChart.lu - lastChart.taiex).toFixed(2));
+                const weekSpread = weekSpreadNum.toFixed(2);
                 const fmtQ = (q, suffix = '') => q ? `${(q.close || 0).toLocaleString()}${suffix} (${(q.change || 0) >= 0 ? '+' : ''}${(q.change_pct || 0).toFixed(2)}%)` : '暫無資料';
 
                 const marketComment = tUp
@@ -1136,7 +1137,7 @@
                             <div class="report-header">🎯 四、分帳追蹤結論與操作紀律</div>
                             <div class="report-body">
                                 <ol style="font-weight:bold; color:var(--yahoo-purple);">
-                                    <li>近一週家族組合累計 ${lastChart.lu >= 0 ? '+' : ''}${lastChart.lu.toFixed(2)}%，相較大盤 (${lastChart.taiex >= 0 ? '+' : ''}${lastChart.taiex.toFixed(2)}%) ${weekSpread >= 0 ? '跑贏' : '落後'} ${Math.abs(weekSpread)}%。</li>
+                                    <li>近一週家族組合累計 ${lastChart.lu >= 0 ? '+' : ''}${lastChart.lu.toFixed(2)}%，相較大盤 (${lastChart.taiex >= 0 ? '+' : ''}${lastChart.taiex.toFixed(2)}%) ${weekSpreadNum >= 0 ? '跑贏' : '落後'} ${Math.abs(weekSpreadNum).toFixed(2)}%。</li>
                                     <li>大哥名下 57 張（約 77% 權重）作為長期領息主引擎；父親名下 12 張（約 23% 權重）維持高安全邊際保留庫存。</li>
                                     <li>12/03 賣出 14 張變現之 $405,590（首期 $400,000 注入共同基金）已提供充裕照護與修繕現金流，降低短期被迫賣股風險。</li>
                                 </ol>
@@ -1170,7 +1171,8 @@
                 const fatherPts = hasSplit ? points.map((p, i) => `${toX(i)},${toY(p.father)}`).join(' ') : '';
 
                 const last = points[n - 1];
-                const diff = (last.lu - last.taiex).toFixed(2);
+                const diffNum = Number((last.lu - last.taiex).toFixed(2));
+                const diff = diffNum.toFixed(2);
 
                 const legendBox = document.getElementById('chart-legend');
                 if (legendBox) {
@@ -1193,7 +1195,7 @@
                     const splitTxt = hasSplit
                         ? `｜大哥 ${last.brother >= 0 ? '+' : ''}${last.brother.toFixed(2)}% vs 父親 ${last.father >= 0 ? '+' : ''}${last.father.toFixed(2)}%`
                         : '';
-                    perfEl.innerText = `近一週績效對照：家族組合${diff >= 0 ? '跑贏' : '落後'}大盤 ${diff >= 0 ? '+' : ''}${diff}%${splitTxt}`;
+                    perfEl.innerText = `近一週績效對照：家族組合${diffNum >= 0 ? '跑贏' : '落後'}大盤 ${diffNum >= 0 ? '+' : ''}${diff}%${splitTxt}`;
                 }
 
                 const zoneW = 1000 / n;

@@ -3,7 +3,6 @@ import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
-import yfinance as yf
 
 # 115/12/03 資產重組後分帳庫存（57張過戶大哥 + 14張賣出變現 + 12張父親保留 = 原83張）
 ALL_ETFS = [
@@ -31,20 +30,72 @@ BROTHER_BASELINE_VALUE = 2093830  # 115/12/02 國稅局贈與核定總價額 (57
 FATHER_BASELINE_VALUE = 611280    # 115/12/02 父親保留庫存基準市值 (12張)
 BASELINE_VALUE = BROTHER_BASELINE_VALUE + FATHER_BASELINE_VALUE  # 2,705,110 (合計69張)
 
+HTTP_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+}
+
+
+def fetch_yahoo_chart(symbol, range_str="1mo"):
+    """使用 Yahoo Finance Chart API（零外部套件依賴，本機與 GitHub Actions 皆可直接執行）"""
+    enc = urllib.parse.quote(symbol, safe="")
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{enc}?range={range_str}&interval=1d"
+    req = urllib.request.Request(url, headers=HTTP_HEADERS)
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        raw = json.loads(resp.read().decode("utf-8"))
+
+    result = raw["chart"]["result"][0]
+    meta = result.get("meta", {})
+    timestamps = result.get("timestamp") or []
+    quote = result["indicators"]["quote"][0]
+    closes = quote.get("close") or []
+    highs = quote.get("high") or []
+    lows = quote.get("low") or []
+    vols = quote.get("volume") or []
+
+    tz_tw = timezone(timedelta(hours=8))
+    rows = []
+    seen_dates = {}
+    for ts, c, h, l, v in zip(timestamps, closes, highs, lows, vols):
+        if c is None:
+            continue
+        dt_str = datetime.fromtimestamp(ts, tz=tz_tw).strftime("%Y-%m-%d")
+        row = {
+            "date": dt_str,
+            "close": float(c),
+            "high": float(h) if h is not None else float(c),
+            "low": float(l) if l is not None else float(c),
+            "volume": float(v) if v is not None else 0.0,
+        }
+        if dt_str in seen_dates:
+            rows[seen_dates[dt_str]] = row
+        else:
+            seen_dates[dt_str] = len(rows)
+            rows.append(row)
+    return rows, meta
+
+
+def fetch_exact_prev_close(symbol):
+    """透過 range=1d 取得精準的前一交易日收盤價，避免多日歷史 K 棒偶爾漏日前一天造成漲跌誤算"""
+    try:
+        _, meta = fetch_yahoo_chart(symbol, "1d")
+        val = meta.get("chartPreviousClose") or meta.get("previousClose")
+        return float(val) if val is not None else None
+    except Exception:
+        return None
+
 
 def get_quote(symbol):
     try:
-        hist = yf.Ticker(symbol).history(period="5d").dropna(subset=["Close"])
-        if len(hist) == 0:
+        rows, _ = fetch_yahoo_chart(symbol, "10d")
+        if not rows:
             return None
-        latest = hist.iloc[-1]
-        prev = hist.iloc[-2] if len(hist) >= 2 else latest
-        close = round(float(latest["Close"]), 2)
-        prev_close = float(prev["Close"])
+        latest = rows[-1]
+        prev_close = rows[-2]["close"] if len(rows) >= 2 else latest["close"]
+        close = round(latest["close"], 2)
         change = round(close - prev_close, 2)
         change_pct = round((change / prev_close) * 100, 2) if prev_close else 0.0
-        high = round(float(latest["High"]), 2)
-        low = round(float(latest["Low"]), 2)
+        high = round(latest["high"], 2)
+        low = round(latest["low"], 2)
         return {
             "close": close,
             "change": change,
@@ -94,22 +145,39 @@ def build_account_summary(holdings, quotes, baseline_val):
 
 
 def fetch_stock_data():
+    taiex_rows, _ = fetch_yahoo_chart("^TWII", "1mo")
+    recent_taiex = taiex_rows[-6:]
+    prev_trade_date = taiex_rows[-2]["date"] if len(taiex_rows) >= 2 else None
+
     histories = {}
     quotes = {}
 
     for item in ALL_ETFS:
-        ticker = yf.Ticker(item["id"])
-        hist = ticker.history(period="15d").dropna(subset=["Close"])
-        histories[item["id"]] = hist
+        rows, _ = fetch_yahoo_chart(item["id"], "1mo")
+        latest = rows[-1]
+        has_prev_row = prev_trade_date and any(r["date"] == prev_trade_date for r in rows)
+        if has_prev_row:
+            prev_close = rows[-2]["close"] if len(rows) >= 2 else latest["close"]
+        else:
+            exact_prev = fetch_exact_prev_close(item["id"])
+            prev_close = exact_prev if exact_prev is not None else (rows[-2]["close"] if len(rows) >= 2 else latest["close"])
+            # 若 Yahoo 歷史日線剛好漏掉前一交易日，用 exact_prev 補上該日點位讓走勢圖更準確
+            if prev_trade_date and exact_prev is not None:
+                rows.append({
+                    "date": prev_trade_date,
+                    "close": exact_prev,
+                    "high": exact_prev,
+                    "low": exact_prev,
+                    "volume": 0.0,
+                })
+                rows.sort(key=lambda r: r["date"])
 
-        latest = hist.iloc[-1]
-        prev = hist.iloc[-2] if len(hist) >= 2 else latest
+        histories[item["id"]] = rows
 
-        close_price = round(float(latest["Close"]), 2)
-        prev_close = float(prev["Close"])
+        close_price = round(latest["close"], 2)
         change = round(close_price - prev_close, 2)
         change_pct = round((change / prev_close) * 100, 2) if prev_close else 0.0
-        vol_lots = int(round(float(latest["Volume"]) / 1000))
+        vol_lots = int(round(latest["volume"] / 1000))
 
         quotes[item["id"]] = {
             "close": close_price,
@@ -148,26 +216,24 @@ def fetch_stock_data():
         })
 
     # 台灣加權指數 (^TWII) 與雙帳戶近一週累計報酬曲線
-    taiex_hist = yf.Ticker("^TWII").history(period="15d").dropna(subset=["Close"])
-    recent_dates = taiex_hist.index[-6:]
-
     chart_points = []
-    base_taiex = float(taiex_hist.loc[recent_dates[0], "Close"])
+    base_taiex = recent_taiex[0]["close"]
     base_brother = 0.0
     base_father = 0.0
     base_combined = 0.0
 
-    def calc_val_at(holdings, dt):
+    def calc_val_at(holdings, target_date):
         val = 0.0
         for item in holdings:
-            h = histories[item["id"]]
-            sub = h.loc[:dt]
-            c = float(sub.iloc[-1]["Close"]) if len(sub) > 0 else float(h.iloc[0]["Close"])
+            rows = histories[item["id"]]
+            matched = [r["close"] for r in rows if r["date"] <= target_date]
+            c = matched[-1] if matched else rows[0]["close"]
             val += c * item["lots"] * 1000
         return val
 
-    for idx, dt in enumerate(recent_dates):
-        t_close = float(taiex_hist.loc[dt, "Close"])
+    for idx, t_row in enumerate(recent_taiex):
+        dt = t_row["date"]
+        t_close = t_row["close"]
         b_val = calc_val_at(BROTHER_HOLDINGS, dt)
         f_val = calc_val_at(FATHER_HOLDINGS, dt)
         c_val = b_val + f_val
@@ -178,22 +244,21 @@ def fetch_stock_data():
             base_combined = c_val
 
         chart_points.append({
-            "date": dt.strftime("%m/%d"),
+            "date": dt[5:].replace("-", "/"),
             "lu": round(((c_val - base_combined) / base_combined) * 100, 2) if base_combined else 0.0,
             "brother": round(((b_val - base_brother) / base_brother) * 100, 2) if base_brother else 0.0,
             "father": round(((f_val - base_father) / base_father) * 100, 2) if base_father else 0.0,
             "taiex": round(((t_close - base_taiex) / base_taiex) * 100, 2) if base_taiex else 0.0,
         })
 
-    latest_date_str = recent_dates[-1].strftime("%Y/%m/%d")
-    taiex_latest_row = taiex_hist.iloc[-1]
-    taiex_prev_row = taiex_hist.iloc[-2]
-    taiex_close = round(float(taiex_latest_row["Close"]), 2)
-    taiex_prev = float(taiex_prev_row["Close"])
+    latest_date_str = recent_taiex[-1]["date"].replace("-", "/")
+    taiex_latest = taiex_rows[-1]
+    taiex_prev = taiex_rows[-2]["close"]
+    taiex_close = round(taiex_latest["close"], 2)
     taiex_diff = round(taiex_close - taiex_prev, 2)
-    taiex_diff_pct = round((taiex_diff / taiex_prev) * 100, 2)
-    taiex_high = round(float(taiex_latest_row["High"]), 2)
-    taiex_low = round(float(taiex_latest_row["Low"]), 2)
+    taiex_diff_pct = round((taiex_diff / taiex_prev) * 100, 2) if taiex_prev else 0.0
+    taiex_high = round(taiex_latest["high"], 2)
+    taiex_low = round(taiex_latest["low"], 2)
 
     macro = {
         "tsmc": get_quote("2330.TW"),
@@ -232,7 +297,7 @@ def fetch_yahoo_news():
     try:
         query = urllib.parse.quote("site:tw.stock.yahoo.com 台股 OR ETF OR 高股息")
         url = f"https://news.google.com/rss/search?q={query}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        req = urllib.request.Request(url, headers=HTTP_HEADERS)
         with urllib.request.urlopen(req, timeout=15) as resp:
             xml_data = resp.read()
         root = ET.fromstring(xml_data)
