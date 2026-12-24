@@ -126,36 +126,36 @@
       "range": 0.01
     },
     "dxy": {
-      "close": 106.14,
-      "change": -0.23,
-      "change_pct": -0.22,
+      "close": 106.05,
+      "change": -0.32,
+      "change_pct": -0.3,
       "high": 106.36,
-      "low": 106.13,
-      "range": 0.23
+      "low": 105.97,
+      "range": 0.39
     },
     "usdtwd": {
-      "close": 32.98,
-      "change": -0.1,
-      "change_pct": -0.3,
+      "close": 32.97,
+      "change": -0.11,
+      "change_pct": -0.33,
       "high": 33.12,
       "low": 32.95,
       "range": 0.17
     },
     "nasdaq": {
-      "close": 25028.96,
-      "change": 282.98,
-      "change_pct": 1.14,
-      "high": 25039.29,
-      "low": 24659.3,
-      "range": 379.99
+      "close": 25213.27,
+      "change": 184.31,
+      "change_pct": 0.74,
+      "high": 25245.28,
+      "low": 25108.72,
+      "range": 136.56
     },
     "sox": {
-      "close": 9831.27,
-      "change": 168.63,
-      "change_pct": 1.75,
-      "high": 9857.64,
-      "low": 9499.32,
-      "range": 358.32
+      "close": 9823.63,
+      "change": -7.64,
+      "change_pct": -0.08,
+      "high": 9875.96,
+      "low": 9761.9,
+      "range": 114.06
     }
   },
   "etfs": [
@@ -269,12 +269,12 @@
       "taiex": -0.59
     }
   ],
-  "updated_at": "2026年12月24日 22:12",
+  "updated_at": "2026年12月24日 23:48",
   "news": [
     {
-      "title": "台股最大敵人變「自己人」 ！葉育碩點1隱憂別急著追 無奈嘆：大家唯一共識就是沒共識股市",
-      "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPSWEta2VxN3BTd2xNTTNfLUZTX2ZVSGliNmJnbm5mLU80YUtBd1VXdTEtNTNoaUdxcVNXNTJLMVVnaWtXWmE2LXpDRVFjeDVtZDQydm5mZ0tQN0lDTERvUEFBempPcVBYUWl0VDVESlBJLVM4Y0drbHg4Z0R3bjFYQzZVdjM0RzBQckFEaTU0MVQyamVWdFJqMll5UHFKMlRsSGlQVU0tRjFPbk5iOXBYVEJSa2h6aUhVUjh4RnE0czhhLW50d3hVTGlIN0JMNUtQamk0c2J3UVR5VEtPUmlZa1ZlaWxUY1VUZU5Mb0lNN21YdnYybkNCNzZNc1h6Q3I1bmdmZThSNU9xcElubHliS2NYbUN2SGRFckZMREtUbDRiRS1xYnFIWHEyeU51ckVnZEVJYjJ5SEdXdjZpcTV5T1kwSGtTRmJhc1hZYVhzeFpHOHQwTFFmSVJBVkc3emF4TGpfSlFvSl9qZzdVdTdZV1BUSWNVZ3VXRU0zWEZIT1Q1YXBmem90dmRDcEFoVzFYQk45Y2l5c0JWQQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 12:15:00 GMT"
+      "title": "聖誕連假前不敢買？ 台股收復3萬8 量縮不到6千億元「1周最低」 分析師解答股市",
+      "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOU0lJX3dBZ0FnWnF5SER5TldfU010NWZ5YUxBVlVjdmpYMS03TFcxTkFzQ01oSl9BSVNHVjFiNkZSZU9ILS1xcUpMVWJvcUNSNjlsMnBRUTEtZFdxM25zZDk4Sy04U1RTeWJONktmc1dGdVBlZWZRM0JRS0gyOWVVX0tpZGUtdnRrdzdmU3FTWU1LZUNnaHpzTDFoZzFGTHJfZjRqcjZSb204UXFTQ3V6cEtYYnZJNjVGRklteWplVjVDY0JFTlZxdUNwbUZ0NXVyRGNaQ1lPZ2JOTExKRXJYakVKUVRxY2V3YnBldVhhclgtRk41MXRPNGItSzYyUExadHVhT3Y0RzI3RmcwRHRiUWVWQWdjUWw1UXlMckJxOGc2SFp4OGI2S2FCYTBJM0x5anRVczNodWQyYnBmTTlTcVFyTU85RndjTzN0eWt2TjlLNTBlYlFKZEc1bnYxTlZvamg2akRkVWxEcEtDbTNaUVkxdjYzdmJWeXNGcjlaSVpBOURWRVZwOEw2OW51dHh3YnM5bHpRVzlhQUNmbGhKTDdOXzM4SnVicXgwSkI5RHBvZTJ6bWtKbGRUWTFyV1lMc2NzcEticE1ZZTVXS1picmZUNzdGcmRB?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 07:21:27 GMT"
     },
     {
       "title": "台股2天暴跌2249點！ 多頭總司令看好「這類股」：價值逐漸浮現股市",
@@ -287,14 +287,14 @@
       "pubDate": "Thu, 24 Dec 2026 03:54:15 GMT"
     },
     {
-      "title": "台股吹響反攻號角！終場飆768點、收復3萬8 台積電收2120元股市",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNYXVVeElHMndFc3RQdFFTY003UG1tQVI4aW81d3laSTJiRWJEVW0zVnJ5TU1pSTY1SGNIYTg0OE5yQnNjM194SGxtVXFtdnppSC1sUW9GMDBPSVFzVTQwZXRtV3puY0tUQUpyU3hDekdzY3UyM293R3NxRGZySUJIM2NoTzkzeHlpSUcydnVkT1hhMkVaX2Jsc0ZNLUxkQ1BURzdtYlNRREdER29FZDdDWE8wRVJkSlJSMFZMajJXdGRudTZDZ01kaC03V1JSVHJTbldtUUlMZkxWNnlYa0psaURUQUNfQ05CMHlNRHZFczd2aklCQW9kbGFudzBYdXM0SHQzTk9CSVhIT2NjYlpVd0JQQ3FrSHREalJwQ2VxSVhEQzE5MzJrZVlOdDgzZnVfOGtMTnpmZHNqVUpRdS1wZldnbm1PUWRuN0NQaURfS0FESXVoLVRuLW9SVQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:12:24 GMT"
-    },
-    {
       "title": "台股反彈光通訊仍倒一片...聯亞波若威華星光全跌半根 分析師勸「別貿然接刀」股市",
       "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPcy1SZlR0X1RuOFpweU5WT19ISXVIaUF1WHRycGlIZlZGbXBJUm1ISWg0Qjd1NVBFUjdsT28wdHJIWEs5VnR1R0xsaXhkX3diQ3B4Q3AydEppRWEzSG82Qi1nUURkMU51Zl96R0lvZ1p0Rjk3VHp2bEc0LWlpVHk3T3EyZ2ZpZWh6endWVXplMS1VQ2I1d3BzbXVENjRpY3MwTU5iS1dEa0VPSXJNMVdON0o3QnpmN1ZmUWRtNTNsUXZnaVVHUnVfajNFS3VpNHZucV9yR0ZudWp3SVdRdDRFbURNSVphWTFlTkIzcUhUOHVSVDVmdXI5YWVjNWw1N0JzSDNteHBEV2dLN2REMVJaZWxOc0xQN1k0OUNQd1dOV3hIaC1NZkxNeDFDdnBrbmF5V1kwREo0OGY5eWFFZUM3OGxNc3R0V0xubHF3cExfS0cwdndKczhvajNXSlpJR3cwblRZc1B0cFlqYVBTRXFjR2c1MGxWRlVPSzFyVHlKRTRaWWdJcGktUXVpQWZHbmdvVkFHRFdTNzVTUWN4SFpudWZxekVYaWNyUlRyYW5vU2hHSV92Um9UazNTU2d1U0pXSnRldWVQNlRYMmV4Wk5xYjQ5OTAwVzFNeXhoMHNPRXMwTGVuZVE4MGtQMlVSQ01xMWZkLQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 02:39:24 GMT"
+    },
+    {
+      "title": "台股吹響反攻號角！終場飆768點、收復3萬8 台積電收2120元股市",
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNYXVVeElHMndFc3RQdFFTY003UG1tQVI4aW81d3laSTJiRWJEVW0zVnJ5TU1pSTY1SGNIYTg0OE5yQnNjM194SGxtVXFtdnppSC1sUW9GMDBPSVFzVTQwZXRtV3puY0tUQUpyU3hDekdzY3UyM293R3NxRGZySUJIM2NoTzkzeHlpSUcydnVkT1hhMkVaX2Jsc0ZNLUxkQ1BURzdtYlNRREdER29FZDdDWE8wRVJkSlJSMFZMajJXdGRudTZDZ01kaC03V1JSVHJTbldtUUlMZkxWNnlYa0psaURUQUNfQ05CMHlNRHZFczd2aklCQW9kbGFudzBYdXM0SHQzTk9CSVhIT2NjYlpVd0JQQ3FrSHREalJwQ2VxSVhEQzE5MzJrZVlOdDgzZnVfOGtMTnpmZHNqVUpRdS1wZldnbm1PUWRuN0NQaURfS0FESXVoLVRuLW9SVQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 06:12:24 GMT"
     }
   ]
 }
