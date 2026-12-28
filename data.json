@@ -31,7 +31,7 @@
         "change": -0.19,
         "change_pct": -0.73,
         "market_val": 389550,
-        "volume": 49197,
+        "volume": 47833,
         "weight": 20.03
       },
       {
@@ -53,7 +53,7 @@
         "change": -0.09,
         "change_pct": -0.32,
         "market_val": 386680,
-        "volume": 36766,
+        "volume": 35238,
         "weight": 19.88
       },
       {
@@ -64,7 +64,7 @@
         "change": -0.07,
         "change_pct": -0.25,
         "market_val": 276400,
-        "volume": 15163,
+        "volume": 14777,
         "weight": 14.21
       }
     ]
@@ -121,9 +121,9 @@
       "close": 5.03,
       "change": 0.0,
       "change_pct": 0.0,
-      "high": 5.03,
+      "high": 5.05,
       "low": 5.01,
-      "range": 0.02
+      "range": 0.04
     },
     "dxy": {
       "close": 106.43,
@@ -142,20 +142,20 @@
       "range": 0.11
     },
     "nasdaq": {
-      "close": 25015.85,
-      "change": -171.3,
-      "change_pct": -0.68,
-      "high": 25048.32,
+      "close": 25066.65,
+      "change": -120.5,
+      "change_pct": -0.48,
+      "high": 25071.57,
       "low": 24879.4,
-      "range": 168.92
+      "range": 192.17
     },
     "sox": {
-      "close": 9690.8,
-      "change": -52.45,
-      "change_pct": -0.54,
-      "high": 9738.58,
+      "close": 9741.11,
+      "change": -2.14,
+      "change_pct": -0.02,
+      "high": 9742.49,
       "low": 9571.59,
-      "range": 166.99
+      "range": 170.9
     }
   },
   "etfs": [
@@ -182,7 +182,7 @@
       "change": -0.19,
       "change_pct": -0.73,
       "market_val": 389550,
-      "volume": 49197,
+      "volume": 47833,
       "weight": 15.47
     },
     {
@@ -208,7 +208,7 @@
       "change": -0.09,
       "change_pct": -0.32,
       "market_val": 386680,
-      "volume": 36766,
+      "volume": 35238,
       "weight": 15.35
     },
     {
@@ -221,7 +221,7 @@
       "change": -0.07,
       "change_pct": -0.25,
       "market_val": 276400,
-      "volume": 15163,
+      "volume": 14777,
       "weight": 10.98
     }
   ],
@@ -242,8 +242,8 @@
     },
     {
       "date": "12/21",
-      "lu": -0.26,
-      "brother": -0.56,
+      "lu": 0.75,
+      "brother": 0.74,
       "father": 0.76,
       "taiex": 3.28
     },
@@ -269,12 +269,12 @@
       "taiex": -0.59
     }
   ],
-  "updated_at": "2026年12月29日 01:03",
+  "updated_at": "2026年12月29日 03:18",
   "news": [
     {
-      "title": "台股2027年迎反彈？總經學家談產業革命3階段 輝達、台積電落底時間點曝股市",
-      "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPRVh4dWhtQlNzZlVoSkV4ZGFqOWphYkI1a3ZJMjVXTTd3WWp2eXUzTWd5cjZZaV9Razg1QlE0WTlraEhZb01uV2RUSWMyc0hOUjhaRjZuTGNIc1dyMno5WjdaelN3dmVQblA0NWlFdFA3ZFpPLS1vS3JFUVNhVERqWngyV21EazRCLTdNYXVrQk5GRTlxRzZFUDZTV2xlQ3djZHhLTVJDUmx1NUE3RkprZEdfYm9XR095SnpCd2ttcjBpOTEtS01ucGdxaUM2TGlIMGFGOXl3WmRjWThzSU5uNTVTUi1uNEliTl9EN0F4NGNMSUZiWGNqQkpsMjRScHN5Rm15MURBLTYwMWo1dEhhSXNWZGFVaER0bWwyUkwzQUxTaDVROUVEbjFiQl9vQzcwZHo3ZGhGZ0FjMzV5dGVkdDBLLWt0SlFjN1BvRHo2eHhoQzAtWUhkSzZkcUhnMXFDdng1ZTdzdEpuWUVoSTRpREtDdzluNDhBNXlITVFQQUdQNDNRbXBMMWJKeFNRZlREMVNPTmJpZmx3S0I0WDU1ZXNiTXhaemp1Zl81aW8tR1hXemNWa3c?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 13:15:00 GMT"
+      "title": "台股封關周首日、量縮創1個月最低！投顧董座：有錢寧願遊山玩水也不想亂買股市",
+      "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPY0hCZC00di1NbXczTDZsbkRJYVVWaHEybVVJLTVZOWQ1OHFZdGVoTEJtSEQ2QnVWMVZnaTllU19VNU0tdHMzcXV2NEo5RjR4M1J1RjU5bWlHNloxTlRpcld0bXFWVkRWam1sNEpRQ3hLeE9UZUpUYlBiWGM0WFhTX3AyLVRkWm1ITEFUTFZMTUFSN3psVmVYcFU2S0NfcFd6STVPNG9SOE5LR2VEYVpUbENKT0FSR1FYRjBGaE9NdGxHUGgtWWMzdnlMV1NTWHpUalJ3dVJGWXhYc1JfRUktNnZlRVk4UmZ6Z0l3YmJDbi04WXRxOHZpLXUzOG5OY3dRNjlDOHJpQzkzWE9qVVlNakNoMXFfN0duanZBWVRBeDFHZGM5WExMcktHd2FuOHhPMjVVT2NvU0lHNklFai1QdmM0dWhFUndhT2dxT3czaGRxYzF5dVhiZjh2WDdEdllvcUxsQWpuZFg1X0tGRW5qTGtFMVJJSzRHUm9mbjBvZjJQRkUwMGxXVFFsSnpqb0JIdUgxQUtDelUzTmoxRzVfYWRkSzN0cW9fV1YxLWFmRmY1aVY0NjlYZDgtQ2tqckJHRl9YX2dZZ3h2QUJHTTdOQnNVdHNla3lXSjNlMERKbzFnUFZpdURzWlpjcENYMGk1VnV6RQ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 09:56:35 GMT"
     },
     {
       "title": "年末交易周開局不利！台股開盤下殺近百點 台達電、聯發科逆勢翻紅股市",
