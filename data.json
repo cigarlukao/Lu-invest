@@ -1,161 +1,161 @@
 {
-  "trade_date": "2026/12/29",
+  "trade_date": "2026/12/28",
   "total_lots": 69,
-  "total_value": 2560180,
+  "total_value": 2520330,
   "baseline_value": 2705110,
-  "baseline_diff": -144930,
-  "baseline_diff_pct": -5.36,
+  "baseline_diff": -184780,
+  "baseline_diff_pct": -6.83,
   "brother": {
     "total_lots": 57,
-    "total_value": 1976050,
+    "total_value": 1946040,
     "baseline_value": 2093830,
-    "baseline_diff": -117780,
-    "baseline_diff_pct": -5.63,
+    "baseline_diff": -147790,
+    "baseline_diff_pct": -7.06,
     "etfs": [
       {
         "id": "0056.TW",
         "name": "元大高股息",
         "lots": 11,
-        "close": 45.62,
-        "change": 0.96,
-        "change_pct": 2.15,
-        "market_val": 501820,
-        "volume": 22012,
-        "weight": 25.4
+        "close": 44.66,
+        "change": -0.1,
+        "change_pct": -0.22,
+        "market_val": 491260,
+        "volume": 29109,
+        "weight": 25.24
       },
       {
         "id": "00919.TW",
         "name": "群益台灣精選高息",
         "lots": 15,
-        "close": 26.3,
-        "change": 0.33,
-        "change_pct": 1.27,
-        "market_val": 394500,
-        "volume": 43312,
-        "weight": 19.96
+        "close": 25.97,
+        "change": -0.19,
+        "change_pct": -0.73,
+        "market_val": 389550,
+        "volume": 47833,
+        "weight": 20.02
       },
       {
         "id": "00713.TW",
         "name": "元大台灣高息低波",
         "lots": 7,
-        "close": 57.85,
-        "change": 0.4,
-        "change_pct": 0.7,
-        "market_val": 404950,
-        "volume": 2702,
-        "weight": 20.49
+        "close": 57.45,
+        "change": -0.35,
+        "change_pct": -0.61,
+        "market_val": 402150,
+        "volume": 4662,
+        "weight": 20.67
       },
       {
         "id": "00878.TW",
         "name": "國泰永續高股息",
         "lots": 14,
-        "close": 28.27,
-        "change": 0.65,
-        "change_pct": 2.35,
-        "market_val": 395780,
-        "volume": 25460,
-        "weight": 20.03
+        "close": 27.62,
+        "change": -0.09,
+        "change_pct": -0.32,
+        "market_val": 386680,
+        "volume": 35238,
+        "weight": 19.87
       },
       {
         "id": "00918.TW",
         "name": "大華優利高填息30",
         "lots": 10,
-        "close": 27.9,
-        "change": 0.26,
-        "change_pct": 0.94,
-        "market_val": 279000,
-        "volume": 15216,
-        "weight": 14.12
+        "close": 27.64,
+        "change": -0.07,
+        "change_pct": -0.25,
+        "market_val": 276400,
+        "volume": 14777,
+        "weight": 14.2
       }
     ]
   },
   "father": {
     "total_lots": 12,
-    "total_value": 584130,
+    "total_value": 574290,
     "baseline_value": 611280,
-    "baseline_diff": -27150,
-    "baseline_diff_pct": -4.44,
+    "baseline_diff": -36990,
+    "baseline_diff_pct": -6.05,
     "etfs": [
       {
         "id": "0056.TW",
         "name": "元大高股息",
         "lots": 9,
-        "close": 45.62,
-        "change": 0.96,
-        "change_pct": 2.15,
-        "market_val": 410580,
-        "volume": 22012,
-        "weight": 70.29
+        "close": 44.66,
+        "change": -0.1,
+        "change_pct": -0.22,
+        "market_val": 401940,
+        "volume": 29109,
+        "weight": 69.99
       },
       {
         "id": "00713.TW",
         "name": "元大台灣高息低波",
         "lots": 3,
-        "close": 57.85,
-        "change": 0.4,
-        "change_pct": 0.7,
-        "market_val": 173550,
-        "volume": 2702,
-        "weight": 29.71
+        "close": 57.45,
+        "change": -0.35,
+        "change_pct": -0.61,
+        "market_val": 172350,
+        "volume": 4662,
+        "weight": 30.01
       }
     ]
   },
   "taiex": {
-    "close": 38774.44,
-    "change": 904.1,
-    "change_pct": 2.39,
-    "high": 38928.34,
-    "low": 38116.57,
-    "range": 811.77
+    "close": 37870.34,
+    "change": -169.68,
+    "change_pct": -0.45,
+    "high": 38220.84,
+    "low": 37208.29,
+    "range": 1012.55
   },
   "macro": {
     "tsmc": {
-      "close": 2140.0,
-      "change": 20.0,
-      "change_pct": 0.94,
-      "high": 2155.0,
-      "low": 2125.0,
-      "range": 30.0
+      "close": 2120.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "high": 2135.0,
+      "low": 2090.0,
+      "range": 45.0
     },
     "us10y": {
-      "close": 5.07,
-      "change": 0.03,
-      "change_pct": 0.6,
+      "close": 5.06,
+      "change": 0.02,
+      "change_pct": 0.4,
       "high": 5.07,
       "low": 5.05,
       "range": 0.02
     },
     "dxy": {
-      "close": 106.45,
-      "change": 0.05,
-      "change_pct": 0.05,
-      "high": 106.51,
+      "close": 106.68,
+      "change": 0.28,
+      "change_pct": 0.26,
+      "high": 106.69,
       "low": 106.27,
-      "range": 0.24
+      "range": 0.42
     },
     "usdtwd": {
-      "close": 33.0,
-      "change": 0.01,
-      "change_pct": 0.03,
+      "close": 32.99,
+      "change": 0.0,
+      "change_pct": 0.0,
       "high": 33.11,
-      "low": 32.98,
-      "range": 0.13
+      "low": 32.97,
+      "range": 0.14
     },
     "nasdaq": {
-      "close": 25072.54,
-      "change": -18.09,
-      "change_pct": -0.07,
+      "close": 25015.13,
+      "change": -75.5,
+      "change_pct": -0.3,
       "high": 25114.65,
-      "low": 25029.72,
-      "range": 84.93
+      "low": 25006.94,
+      "range": 107.71
     },
     "sox": {
-      "close": 9744.99,
-      "change": -80.08,
-      "change_pct": -0.82,
+      "close": 9686.81,
+      "change": -138.26,
+      "change_pct": -1.41,
       "high": 9789.49,
-      "low": 9697.96,
-      "range": 91.53
+      "low": 9679.15,
+      "range": 110.34
     }
   },
   "etfs": [
@@ -165,12 +165,12 @@
       "lots": 20,
       "lots_brother": 11,
       "lots_father": 9,
-      "close": 45.62,
-      "change": 0.96,
-      "change_pct": 2.15,
-      "market_val": 912400,
-      "volume": 22012,
-      "weight": 35.64
+      "close": 44.66,
+      "change": -0.1,
+      "change_pct": -0.22,
+      "market_val": 893200,
+      "volume": 29109,
+      "weight": 35.44
     },
     {
       "id": "00919.TW",
@@ -178,12 +178,12 @@
       "lots": 15,
       "lots_brother": 15,
       "lots_father": 0,
-      "close": 26.3,
-      "change": 0.33,
-      "change_pct": 1.27,
-      "market_val": 394500,
-      "volume": 43312,
-      "weight": 15.41
+      "close": 25.97,
+      "change": -0.19,
+      "change_pct": -0.73,
+      "market_val": 389550,
+      "volume": 47833,
+      "weight": 15.46
     },
     {
       "id": "00713.TW",
@@ -191,12 +191,12 @@
       "lots": 10,
       "lots_brother": 7,
       "lots_father": 3,
-      "close": 57.85,
-      "change": 0.4,
-      "change_pct": 0.7,
-      "market_val": 578500,
-      "volume": 2702,
-      "weight": 22.6
+      "close": 57.45,
+      "change": -0.35,
+      "change_pct": -0.61,
+      "market_val": 574500,
+      "volume": 4662,
+      "weight": 22.79
     },
     {
       "id": "00878.TW",
@@ -204,12 +204,12 @@
       "lots": 14,
       "lots_brother": 14,
       "lots_father": 0,
-      "close": 28.27,
-      "change": 0.65,
-      "change_pct": 2.35,
-      "market_val": 395780,
-      "volume": 25460,
-      "weight": 15.46
+      "close": 27.62,
+      "change": -0.09,
+      "change_pct": -0.32,
+      "market_val": 386680,
+      "volume": 35238,
+      "weight": 15.34
     },
     {
       "id": "00918.TW",
@@ -217,59 +217,59 @@
       "lots": 10,
       "lots_brother": 10,
       "lots_father": 0,
-      "close": 27.9,
-      "change": 0.26,
-      "change_pct": 0.94,
-      "market_val": 279000,
-      "volume": 15216,
-      "weight": 10.9
+      "close": 27.64,
+      "change": -0.07,
+      "change_pct": -0.25,
+      "market_val": 276400,
+      "volume": 14777,
+      "weight": 10.97
     }
   ],
   "chart": [
     {
-      "date": "12/21",
+      "date": "12/18",
       "lu": 0.0,
       "brother": 0.0,
       "father": 0.0,
       "taiex": 0.0
     },
     {
+      "date": "12/21",
+      "lu": 1.49,
+      "brother": 1.6,
+      "father": 1.11,
+      "taiex": 2.82
+    },
+    {
       "date": "12/22",
-      "lu": -1.03,
-      "brother": -0.97,
-      "father": -1.26,
-      "taiex": -2.16
+      "lu": 0.44,
+      "brother": 0.62,
+      "father": -0.16,
+      "taiex": 0.6
     },
     {
       "date": "12/23",
-      "lu": -2.54,
-      "brother": -2.44,
-      "father": -2.91,
-      "taiex": -5.69
+      "lu": -1.1,
+      "brother": -0.88,
+      "father": -1.83,
+      "taiex": -3.03
     },
     {
       "date": "12/24",
-      "lu": -1.67,
-      "brother": -1.54,
-      "father": -2.08,
-      "taiex": -3.75
+      "lu": -0.21,
+      "brother": 0.03,
+      "father": -0.99,
+      "taiex": -1.03
     },
     {
       "date": "12/28",
-      "lu": -2.07,
-      "brother": -1.97,
-      "father": -2.41,
-      "taiex": -4.18
-    },
-    {
-      "date": "12/29",
-      "lu": -0.52,
-      "brother": -0.45,
-      "father": -0.74,
-      "taiex": -1.89
+      "lu": -0.61,
+      "brother": -0.4,
+      "father": -1.33,
+      "taiex": -1.48
     }
   ],
-  "updated_at": "2026年12月29日 23:18",
+  "updated_at": "2026年12月30日 00:41",
   "news": [
     {
       "title": "台股市況差！凱基金取消7.2億股現增背後原因股市",
@@ -282,9 +282,9 @@
       "pubDate": "Tue, 29 Dec 2026 08:10:01 GMT"
     },
     {
-      "title": "台股飆破900點重返38K！外資趁機出清009816逾4700張 再放血「小台積電」捲1.2億元股市",
-      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNbUJTX2JCZ2trVGFaLUIxZldRZlNxZVJ0ZEtoUUxLM19FNWVZRFFYQ0NGVHFDa3JScDhMcVJmTG1pc2pyeDJMYmYxTXdnTnFPOVVwNERKRGJWXzMtOWpzdWlSLUVQdDBNZDJ3cDFmSU5RdDBQOVRxbVJUbFN0QWhqVS1iOHgyaHNtN1h0RGNsNTJteUFCdUY0VzhFc2RUV2RZcFBIaThObUl2RVdnVzEzeXgtOFFBWkRSU1g2SmpTdDQ2MlZTdkMzYl9lRWNtNWoyN1dLcWp2VFJyWnZnWnZjeER1blhGZVNvcW5qX3dUT2xTeTF2ckQ1NDJoc0RqZGJyYjkzS1NuczdRNHpoQkxZT1VaZkE0SWFlcldPOFhkY2xFeExwdHdEUEtJZF9MYzRnTHRuZ1MzNm83cmJTLUQ0SnItNmE2Q1hDRnlobTZYVThWbndWMnNicHlFSFVyXy1XWE5YR2hVVUxsWGNOOVpOanhxMEF4eHlWc1cxV1ZZcmxOUk4wanQ5eDRDRQ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 10:30:00 GMT"
+      "title": "中華資安、安碁資訊攜手炸百億！台股10檔「裝臉綠」突飆漲停一次看 資安股過半成主戰場股市",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQQTFESXl5Rm9EcFJiMU9HYzFmckZMNTNham1zMmxMVGVqT1NUMHByRURneWs0X0dDcEJsamlTM0xtczRlZ2hVckxKYjdfcVlRbkx2QlJuYlNlQ0U5YTNfQ2h0UXdsVnVtUjl4REtUWEtzd1ZWZW81N0ZvaTRhdmhMb1pBUGVNdklMRnQ1bGJILVNJdzNKS2JJeS1JU1BCZTVVNkhQQnI1VGJWQTczZXktcVBDWmFXbWNhM1ZXODhyNHBQMlh0SFU1S1E2RWpHRDFLUHJ0X2czZnRCQTJrU09XRFlnRUk0aWRQVHNGckZDcVNJdmdXNTh0R3ZlVFNUbmp1eExRR25mQ19xYndwSk5wWi1BM25hNnU0N2hUZ2dLbkRlN05OaHIwbm0wb09kblJVSU5wWi1PM1QtYTM5b1Zka1VHaFp1VEpqeHF6N1llZ0FYNTZmUE9BRXhrLTAxOEdiLVotMmVMQy1YcFNHWmVKS3loS0V3Mmc?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 07:40:00 GMT"
     },
     {
       "title": "2027台股「天崩開局」是好事？阮慕驊點名「這檔ETF」含息報酬率勝0050 曝明年4大操作策略股市",
@@ -292,9 +292,9 @@
       "pubDate": "Tue, 29 Dec 2026 05:32:40 GMT"
     },
     {
-      "title": "中華資安、安碁資訊攜手炸百億！台股10檔「裝臉綠」突飆漲停一次看 資安股過半成主戰場股市",
-      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQQTFESXl5Rm9EcFJiMU9HYzFmckZMNTNham1zMmxMVGVqT1NUMHByRURneWs0X0dDcEJsamlTM0xtczRlZ2hVckxKYjdfcVlRbkx2QlJuYlNlQ0U5YTNfQ2h0UXdsVnVtUjl4REtUWEtzd1ZWZW81N0ZvaTRhdmhMb1pBUGVNdklMRnQ1bGJILVNJdzNKS2JJeS1JU1BCZTVVNkhQQnI1VGJWQTczZXktcVBDWmFXbWNhM1ZXODhyNHBQMlh0SFU1S1E2RWpHRDFLUHJ0X2czZnRCQTJrU09XRFlnRUk0aWRQVHNGckZDcVNJdmdXNTh0R3ZlVFNUbmp1eExRR25mQ19xYndwSk5wWi1BM25hNnU0N2hUZ2dLbkRlN05OaHIwbm0wb09kblJVSU5wWi1PM1QtYTM5b1Zka1VHaFp1VEpqeHF6N1llZ0FYNTZmUE9BRXhrLTAxOEdiLVotMmVMQy1YcFNHWmVKS3loS0V3Mmc?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 07:40:00 GMT"
+      "title": "晶片管制連維修都管！11檔台股「7受惠4承壓」名單曝光 台積電、鴻海上榜股市",
+      "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNbTlFdXlFdk5iZUMzVFdXZXhOZHYzd1NNZEJoNF9vdG5SNFRjNVhZYjNHZktOcUVwSkdhc3NUUHBJT0xjeC1ha0lwdjBpYmtobnB3TWJIZ0NDLWxjU1cydGRpUnUyTnFVMVk0VV9XWWhzclRRUHcxWlVvdEhqTGpHVGhId0hRczJOVU54VFg1SERxWUpEY094dkR3RzN5NTVBd0dENDIyeWMzWkFLTnNZNF9kX2UzLUNtN2MweXF2YW9MX2pNdV9aMDI5cG01MFhvaVR6emV2MWZLaFNJOGRaTGdGSWN5X3EwTjZXTENVa2JnZlBDWFF1OHNuRW1DRC0tbzhJUXlsdTk4Q2Z1eURIN0paZWg2eDlHa1I3ME1uaGlrNEJGeE9IU2U0R0hidDdhdGo0eHoyMGlrS3pYdFlwN0NQZEkzWXd5MXlQb1lqTnNTUGo3VTFSUUhPNG84N2xrQmRUTUp5SFQxRjBocmF4MGgwNFQxME8xSEE?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 06:25:00 GMT"
     }
   ]
 }
