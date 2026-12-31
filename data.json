@@ -1,161 +1,161 @@
 {
-  "trade_date": "2026/12/29",
+  "trade_date": "2026/12/31",
   "total_lots": 69,
-  "total_value": 2560180,
+  "total_value": 2564400,
   "baseline_value": 2705110,
-  "baseline_diff": -144930,
-  "baseline_diff_pct": -5.36,
+  "baseline_diff": -140710,
+  "baseline_diff_pct": -5.2,
   "brother": {
     "total_lots": 57,
-    "total_value": 1976050,
+    "total_value": 1980210,
     "baseline_value": 2093830,
-    "baseline_diff": -117780,
-    "baseline_diff_pct": -5.63,
+    "baseline_diff": -113620,
+    "baseline_diff_pct": -5.43,
     "etfs": [
       {
         "id": "0056.TW",
         "name": "元大高股息",
         "lots": 11,
-        "close": 45.62,
-        "change": 0.96,
-        "change_pct": 2.15,
-        "market_val": 501820,
-        "volume": 21331,
-        "weight": 25.4
+        "close": 45.46,
+        "change": -0.3,
+        "change_pct": -0.66,
+        "market_val": 500060,
+        "volume": 23461,
+        "weight": 25.25
       },
       {
         "id": "00919.TW",
         "name": "群益台灣精選高息",
         "lots": 15,
-        "close": 26.3,
-        "change": 0.33,
-        "change_pct": 1.27,
-        "market_val": 394500,
-        "volume": 42685,
-        "weight": 19.96
+        "close": 26.2,
+        "change": -0.17,
+        "change_pct": -0.64,
+        "market_val": 393000,
+        "volume": 36999,
+        "weight": 19.85
       },
       {
         "id": "00713.TW",
         "name": "元大台灣高息低波",
         "lots": 7,
-        "close": 57.85,
-        "change": 0.4,
-        "change_pct": 0.7,
-        "market_val": 404950,
-        "volume": 2636,
-        "weight": 20.49
+        "close": 58.35,
+        "change": 0.05,
+        "change_pct": 0.09,
+        "market_val": 408450,
+        "volume": 2832,
+        "weight": 20.63
       },
       {
         "id": "00878.TW",
         "name": "國泰永續高股息",
         "lots": 14,
-        "close": 28.27,
-        "change": 0.65,
-        "change_pct": 2.35,
-        "market_val": 395780,
-        "volume": 24886,
-        "weight": 20.03
+        "close": 28.35,
+        "change": -0.07,
+        "change_pct": -0.25,
+        "market_val": 396900,
+        "volume": 23262,
+        "weight": 20.04
       },
       {
         "id": "00918.TW",
         "name": "大華優利高填息30",
         "lots": 10,
-        "close": 27.9,
-        "change": 0.26,
-        "change_pct": 0.94,
-        "market_val": 279000,
-        "volume": 15001,
-        "weight": 14.12
+        "close": 28.18,
+        "change": 0.06,
+        "change_pct": 0.21,
+        "market_val": 281800,
+        "volume": 16171,
+        "weight": 14.23
       }
     ]
   },
   "father": {
     "total_lots": 12,
-    "total_value": 584130,
+    "total_value": 584190,
     "baseline_value": 611280,
-    "baseline_diff": -27150,
-    "baseline_diff_pct": -4.44,
+    "baseline_diff": -27090,
+    "baseline_diff_pct": -4.43,
     "etfs": [
       {
         "id": "0056.TW",
         "name": "元大高股息",
         "lots": 9,
-        "close": 45.62,
-        "change": 0.96,
-        "change_pct": 2.15,
-        "market_val": 410580,
-        "volume": 21331,
-        "weight": 70.29
+        "close": 45.46,
+        "change": -0.3,
+        "change_pct": -0.66,
+        "market_val": 409140,
+        "volume": 23461,
+        "weight": 70.04
       },
       {
         "id": "00713.TW",
         "name": "元大台灣高息低波",
         "lots": 3,
-        "close": 57.85,
-        "change": 0.4,
-        "change_pct": 0.7,
-        "market_val": 173550,
-        "volume": 2636,
-        "weight": 29.71
+        "close": 58.35,
+        "change": 0.05,
+        "change_pct": 0.09,
+        "market_val": 175050,
+        "volume": 2832,
+        "weight": 29.96
       }
     ]
   },
   "taiex": {
-    "close": 38774.44,
-    "change": 904.1,
-    "change_pct": 2.39,
-    "high": 38928.34,
-    "low": 38116.57,
-    "range": 811.77
+    "close": 38835.27,
+    "change": -240.64,
+    "change_pct": -0.62,
+    "high": 39039.16,
+    "low": 38490.02,
+    "range": 549.14
   },
   "macro": {
     "tsmc": {
-      "close": 2140.0,
-      "change": 20.0,
-      "change_pct": 0.94,
-      "high": 2155.0,
-      "low": 2125.0,
+      "close": 2150.0,
+      "change": -25.0,
+      "change_pct": -1.15,
+      "high": 2165.0,
+      "low": 2135.0,
       "range": 30.0
     },
     "us10y": {
-      "close": 5.06,
-      "change": -0.0,
-      "change_pct": -0.0,
-      "high": 5.09,
-      "low": 5.06,
-      "range": 0.03
+      "close": 5.18,
+      "change": 0.12,
+      "change_pct": 2.37,
+      "high": 5.18,
+      "low": 5.13,
+      "range": 0.05
     },
     "dxy": {
-      "close": 106.86,
-      "change": 0.05,
-      "change_pct": 0.05,
-      "high": 107.02,
-      "low": 106.7,
-      "range": 0.32
+      "close": 107.19,
+      "change": 0.19,
+      "change_pct": 0.18,
+      "high": 107.32,
+      "low": 106.71,
+      "range": 0.61
     },
     "usdtwd": {
-      "close": 33.07,
-      "change": 0.01,
-      "change_pct": 0.03,
-      "high": 33.12,
-      "low": 32.99,
-      "range": 0.13
+      "close": 33.09,
+      "change": 0.08,
+      "change_pct": 0.24,
+      "high": 33.16,
+      "low": 33.02,
+      "range": 0.14
     },
     "nasdaq": {
-      "close": 24787.92,
-      "change": -148.41,
-      "change_pct": -0.6,
-      "high": 24999.65,
-      "low": 24772.05,
-      "range": 227.6
+      "close": 24555.05,
+      "change": -174.77,
+      "change_pct": -0.71,
+      "high": 24704.32,
+      "low": 24515.24,
+      "range": 189.08
     },
     "sox": {
-      "close": 9537.28,
-      "change": -97.52,
-      "change_pct": -1.01,
-      "high": 9714.92,
-      "low": 9523.23,
-      "range": 191.69
+      "close": 9389.08,
+      "change": -102.27,
+      "change_pct": -1.08,
+      "high": 9479.74,
+      "low": 9368.67,
+      "range": 111.07
     }
   },
   "etfs": [
@@ -165,12 +165,12 @@
       "lots": 20,
       "lots_brother": 11,
       "lots_father": 9,
-      "close": 45.62,
-      "change": 0.96,
-      "change_pct": 2.15,
-      "market_val": 912400,
-      "volume": 21331,
-      "weight": 35.64
+      "close": 45.46,
+      "change": -0.3,
+      "change_pct": -0.66,
+      "market_val": 909200,
+      "volume": 23461,
+      "weight": 35.45
     },
     {
       "id": "00919.TW",
@@ -178,12 +178,12 @@
       "lots": 15,
       "lots_brother": 15,
       "lots_father": 0,
-      "close": 26.3,
-      "change": 0.33,
-      "change_pct": 1.27,
-      "market_val": 394500,
-      "volume": 42685,
-      "weight": 15.41
+      "close": 26.2,
+      "change": -0.17,
+      "change_pct": -0.64,
+      "market_val": 393000,
+      "volume": 36999,
+      "weight": 15.33
     },
     {
       "id": "00713.TW",
@@ -191,12 +191,12 @@
       "lots": 10,
       "lots_brother": 7,
       "lots_father": 3,
-      "close": 57.85,
-      "change": 0.4,
-      "change_pct": 0.7,
-      "market_val": 578500,
-      "volume": 2636,
-      "weight": 22.6
+      "close": 58.35,
+      "change": 0.05,
+      "change_pct": 0.09,
+      "market_val": 583500,
+      "volume": 2832,
+      "weight": 22.75
     },
     {
       "id": "00878.TW",
@@ -204,12 +204,12 @@
       "lots": 14,
       "lots_brother": 14,
       "lots_father": 0,
-      "close": 28.27,
-      "change": 0.65,
-      "change_pct": 2.35,
-      "market_val": 395780,
-      "volume": 24886,
-      "weight": 15.46
+      "close": 28.35,
+      "change": -0.07,
+      "change_pct": -0.25,
+      "market_val": 396900,
+      "volume": 23262,
+      "weight": 15.48
     },
     {
       "id": "00918.TW",
@@ -217,84 +217,84 @@
       "lots": 10,
       "lots_brother": 10,
       "lots_father": 0,
-      "close": 27.9,
-      "change": 0.26,
-      "change_pct": 0.94,
-      "market_val": 279000,
-      "volume": 15001,
-      "weight": 10.9
+      "close": 28.18,
+      "change": 0.06,
+      "change_pct": 0.21,
+      "market_val": 281800,
+      "volume": 16171,
+      "weight": 10.99
     }
   ],
   "chart": [
     {
-      "date": "12/21",
+      "date": "12/23",
       "lu": 0.0,
       "brother": 0.0,
       "father": 0.0,
       "taiex": 0.0
     },
     {
-      "date": "12/22",
-      "lu": -1.03,
-      "brother": -0.97,
-      "father": -1.26,
-      "taiex": -2.16
-    },
-    {
-      "date": "12/23",
-      "lu": -2.54,
-      "brother": -2.44,
-      "father": -2.91,
-      "taiex": -5.69
-    },
-    {
       "date": "12/24",
-      "lu": -1.67,
-      "brother": -1.54,
-      "father": -2.08,
-      "taiex": -3.75
+      "lu": 0.9,
+      "brother": 0.92,
+      "father": 0.85,
+      "taiex": 2.06
     },
     {
       "date": "12/28",
-      "lu": -2.07,
-      "brother": -1.97,
-      "father": -2.41,
-      "taiex": -4.18
+      "lu": 0.49,
+      "brother": 0.48,
+      "father": 0.51,
+      "taiex": 1.61
     },
     {
       "date": "12/29",
-      "lu": -0.52,
-      "brother": -0.45,
-      "father": -0.74,
-      "taiex": -1.89
+      "lu": 2.08,
+      "brother": 2.03,
+      "father": 2.23,
+      "taiex": 4.03
+    },
+    {
+      "date": "12/30",
+      "lu": 2.58,
+      "brother": 2.55,
+      "father": 2.69,
+      "taiex": 4.84
+    },
+    {
+      "date": "12/31",
+      "lu": 2.25,
+      "brother": 2.25,
+      "father": 2.24,
+      "taiex": 4.2
     }
   ],
-  "updated_at": "2026年12月31日 00:21",
+  "updated_at": "2026年12月31日 22:47",
   "news": [
     {
-      "title": "爆紅台股、ETF出爐！「這1檔」掛牌半年就狠甩0050奪冠股市",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNZmRsbFE0SWFPbkJ4U1VmZkpBT2ppdXoyYmQ5SmNBQzVPRXA2TWswRFIwNGloVTFCNVJrR1lMOW5mcmFrNHk2VG9fQUlONWJBRmllUjZ5LV96cXhnS1FQN3N2cW1iOW9QUlJaNVlNVS1uS1dQLVV6QktFN2hmcVVIRUx4Ym8yZUREdUFBN2V6bzhXTENjQkZENUdDV09QZy1kMkRDWC1JU21XYVJjeGo2RjF6UGxVNDFaMzNJWHpLaGlTbGtlWDV0eDFYbjBHVjFXeG9Gd3R5YVlBWGNyREF6eVlPN1pjQUR5dEtnUmpvclhWQXV1ZGFPNjhMcnFRbGh5NEhDMXFxSDdESmdlazE3NXpYNUZGd1VSdU1GMUUybzE1M2RjNVE4TEtubDUxaDA2bzZ0UlFR?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 08:01:22 GMT"
+      "title": "今年台股賺多少？ 他盤點績效哭了：賺800萬⭢賠300萬股市",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNRjVlbEYtQl9CZ05ESG5MTnVMcWlYakFaQ1NMZDdvUDZiN3ZCVTE2ODNXTVIxWlViWG9MU1VUdTRpRGo2cEpxZS15ZklBc2pub2hXa3V6cUliY2tyOUcyNFpSZ0dJeVFOMHhQcWd6UmlEVWlJdTZZT3JmRlVLVVVZTGNwblRFd2pNa2tCTlFIRS1DX1RfUkJzOC1mSDNGZGJ0R0N6NnNiSGgtTERUM3RKNU1sRTctZ0tsWkxCQzBPMVRLSWlZd195clE3N216MmtzM2hUWDVzeVpFMTdwbEYxcmItUXlMWVVQM21laTUwRmVCN3lFY3pCODJ1a3BfSkNVQ08xZEFSZzFEa2h5dm9DM244aTFkajJORnl1dzhUOG45WWdJMmdIbDRJb2xkamFZeGRuVVU2VzN4VjBJLW5V?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 10:55:00 GMT"
     },
     {
-      "title": "又一檔！台股市況差 崇越20億元可轉債募集喊延三個月股市",
-      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPX1N3VmtxZ1lIWHU5c0trZkhQck5FWHFsR0hReFJvdC1zaHNqOTZkRnhqWVJJZl9ES0lHUnV0d1JBNWlkTDFOYnBqMWVDeHZLZVpQbTZBS0RyTkQyT21EUENQYTd3NlI4bUNhaFQweGdWcWJYZnNJVlA3ZmprdXVreWtvTUI1bXQ3OVZnVjRPWU5DTjFoeWMyenJSNzlSdXhONnVaSlhJc3U2V2VlQnRkRllrOVRQdXB3bFZMSjFrcVdQa2RIbGZKMDZac2d1a2lFUHpWV3F5b3BPSVRmeWNIdnc3dEtNTURqZzROZnhIQTgtWWpLVmN6b3ZtWS1pWGVKOF9HdU9BekJiLWxOVnZhek9rTkhzNjI4VVFOaVFycWpOWThYWG1OZ1h3ZVN0Y2kxWVJUaFZoazlsNnpuUEd5cTlXUldCZnJCZ0NwOWxsbERxTTlHdEhERDNCUDY2bFRkQXlFVUpHODNxV0lrMDd6UGV6OA?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 07:49:02 GMT"
+      "title": "買0050、台積電太無聊！ 他想找「拚翻倍ETF」網推這檔：外資瘋狂來回掃股市",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPejZjaU5QdkxmbVB3R0UtMjh5dmp0MDhjNHFWTHB5ZjluN3B5Mi1kOHpLdlFKa1ZiN2xEM1I2QWxHM2g2Q3Rta3ZlZEhVUmpfWXNnVHBMcHh1czZCRnhFLUZQdkJDaEU5TlpvWG5YZW4wX29PNDNtclNicERwRXZmYk1vMHdfOUpUSGVLd1B0TmtvOWVsVW1TLWtvclQxblkwUmVYVVVoelkzRG8yUmJFN1kzdUoyY1ZYMU1LdkhFU1FfOVIxVTlpZVlIaDZFRlR6M1pUQnl4YlRfcEZvUlQzUk1USHdseUhRTDZQLXZYY1lId21FdWFGbU9sRFdpZXFMNTlDTUhHOFpxWklNUGxVVi1wSlJ2RW1FUlRMX3J0Vzc5b2luRXlJQTJsOGZZWC1zUE9XMTBn?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 11:05:00 GMT"
     },
     {
-      "title": "誰在尾盤偷拉？台股成交量凍到今年次低！電子雙王救回3萬9、資安大軍漲停開趴｜Yahoo財經掃描股市",
-      "link": "https://news.google.com/rss/articles/CBMixARBVV95cUxQVnZrcElIVW5JT3MtTFFDQjBuNkxWSUVVQ3VRamZrbDJlNjFCS1ZhSm0yZEZQc1F5Z1NYX1ZaQkdJVlFwNjc2ZVZwanBCLVE5QVN5MEI5ZWJ2eDlZYjZvVHhoRHFrcXdLV0drQ3cxVjNMUUZRTFBIeWs2c19BRDdRSDJqYzVfckotLU9VYVNMQ2pSM1pkaS1RM2NsRW1obXVZNnNwa3VlNHlIOVJ4WjRPTzNHbXBfc0JISFR1ZHRwbUROamZQSWpJSTVXZjR4ZlBZNFVvdHhQQ1VSYUhXZ2RrQmU3R0x5M3JYaExIS2szS3dQNjVrc2pPeDBUZU0xa0lVSmcxQ0FvUkt2MWs2UUEzemN1VzRldXE5VEFHMTAySEpBZ2syeHl3eE5mNHY3MUpnQzF1OS1NaFp0Ulp0WW9SVldUN2Y2ZkhqM1RxZ2R3aFc0VDMyVE9hX1plNnhKUmozRkg0a185U0xyR1BEd3llV1BPLWFDXzgwU0JPbkNmYVZKZWljc2E0X3R3MFRhOXBmRkhrR0wzV0RUMTFudnJHR3ZiZWpYbUpyaFQwT080Q0hIS3l5SnllSTc2OU5Rb0dfYU5WUGViLW95RVM4cVkyTksyU3k4cnNyajNyRDZKVmplczRGVV9RZ0Y2MzFJV2I1cWJzaGFhZ1JLeXJRSGZ4OUtkS1haVmQ1Zmg4bDJoNC1oMEpEN2oxNGRCZUtlb0RxZ0lKbUU2c0ZnNmRWYzR2anFpT3NHZFBaWk4zM2Z0anVOZzFN?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 09:10:48 GMT"
+      "title": "台股封關收黑、外資大賣214億！台新新光金逆勢獲敲逾5萬張稱冠「這檔金融」明年現金股利拚2元同入榜股市",
+      "link": "https://news.google.com/rss/articles/CBMixwRBVV95cUxONDdMMXhIbVF6VkMzeVgyNlhiLXlVQVhYQWoxYy1YbncwVXB1S0tJUU01LTUyNlpBX2tGcEpsME1UdWh3bzZTSTNKTkFxNjUtR2NaQ0pzbVJQeS0wLTFEcy1LV0paa2pLU0pTNTdqeTY5aHhESmxtZ21jdmxlN09hZWJLT09SYWlydmh0ckY4Z1dIeDZxQWNtcmpoRHRHREVCVDRadDlQTk5VMDNuVzVNZmpOTnNpYUo3d3V4aXlmRlFLREJLRC1iWWd4LVFfR3F4emxuX2FadkkybXVOM1Y2TDBCNDZ6a2FzT1pEc1h1Q2JWaWZFelV5aXh0QzhoLUVObmVNdElrRUEyUkdIRDhIbVdUb2swZWdvNHpBblhzaklDWFJIOWZHM1hDcWMza0V4MnBJaF9Gcmo2SGRWVU14WHpVYVhTSV9lX3lfUWNpZHJ5LTdKMDMxOFZEaHFfRWV5aHlINXB2bzQtcHpnc1BoWFUwVGZJNThKOWh5eTViR3JJT2g5UlVab1JFM2RKZDIzUnM5ZlM1ZGQ1YWtWN0pfUTd0bzBtY1k2WVJwcmxiZHZVQjBURDk5dnF4SHdpQzFHY2E5SnB5emc3bENtRFNaM0ZoMUczQmVWeUtybm9yU0JoR0JiSDJ5V3hfVUxWUDh3YVJUbzQwdnBVZGl2Ynp0ekhpOWhRNEYweFoyaW5vcG5FM0tFNDFaWjM3TElybUhYMFY3ZFhKMU9DQjZvVklva1ZmckRvT2FEM0ZLVDl3WWF3VDk1S0hB?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 12:15:00 GMT"
     },
     {
-      "title": "台股封關倒數！陳重銘點出2027年3大市場變數 開紅盤前先想好4件事：10年後差很多股市",
-      "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOWU1vc2JLZkdCZjU4TzAxZnFwTXBmYWRqYWRXZGlfa0FJVDJfR19WenluM1lXMkJQQlY3alVEWjJVT1RKNk82dng4OFZCV2FsTWg2OHNFMG9EanJwREQyRXdWN2dvdjc3Z05za0pGT3pYTjBhVFlDZkhDRi1VT1pqd0Q5a2FCaDQzLXVISUU0TThNVUlZbzB2Q3FKdjd4Vm51MkR4S29UM2hQOGZ5TTdnVHM2NVRpd3YtdC12bjJTdzd1VTV2dDZ6bTI3d29CdHJ5azdoQ0Q4TDdPWmN3SEFQN2FFUzNCUXRjRmJ0aVdyWVdJTi04TmhaeXhPeW5xWXczYjJ1dlYwLWRUNUVhSmRSWmI2emhZSVdVbEVpd1M3R0djbjVFYlRjdmF5bEJaZm5Va0JLamhKZU1XbjczbXBkczRrdEVuZDZFdk0yZlk1Y3g0c1FINmdBZDhBY2s1eDB3NmRIUm1XcWI3VEVKN0ZsZFlsa2QtTWxFQlo5NkdMTXlQQWpOd1NrNG5lLVF6U1RKRHFYOEY0b2hQcEJfUGpROU5nOFd4TGd2VFdUcnUwTTFTRjZpQWYydnVMNC1TRlQyMzZrT1U2RFNZYU1STGFnQm9HSGt3RkJyejEtRUtR?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 09:47:00 GMT"
+      "title": "台股封關日再玩大逃殺！凱基金重挫近5％遭砍逾3萬張淪外資提款機「這檔」遭00929換股剔除也入列股市",
+      "link": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPdmJ1WVR5TTJGdmJwTUlFb3hLeEFialJKMzRCY0dBWF85SXN2cE9lajRFc3BWSU1vZDFYWjlOWFMwZkg0aDVfR1JWUWRnYVlNaFNqSVM5LTlRcHZ3VzJ3MVVhMmZzSm9xTWh0dVZaSTh2ejEtbFZ4QTgwX2VseEg0Ukp6WDBRWF91d0hCajU2cXRhdGx4Y0R6UkxFejM0N0hGSnZkWFNLQkd6QjhCUWhaTjF6U1EtOEg3QjI2MnoyNGJPOG1GdjFRRjRVTEdjc1lTNTNDanlhYXBLTWxBWktiTjlPWFNhQV90b0NOQzNyREhhSWg0Y2I5cGZHRlllelNBNGtySnlSa1ZYMDZCOGtJR2MxaVEzTEFWOXI5SC1zWUowQjhOelR4ZUlHRk1vZnN5Y3J1NnFLa0VZR3BVLW9tZllfOUctbEtkRkF2OEt5anpya09QeWI0VXEta0E0S3dXanh6dm8zVFpKUlMyYWEzdVZyRlVxMXBtZ0JDZG9MaDROYkhnYkN2cVhhWE40Vk92LV9ROGhLRS1FSjZybi1qUUJjZWtvc3I0RjFvcXc2cHg2ZFQteTQ1SHpzNGZzdmhIWGFMUXAtWGwzLVBwQml6U0N5UmtvbXowaS01T2kzcVpkN2tkYkpGSlhvMTZwbW9qYzVWb2IzMWk3T1pQNFdWcWRTY1h4R2FKeHVvWVdyYXN5amhQU0xlbGpqbkpuMjU4RmFreXRR?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 12:30:00 GMT"
     },
     {
-      "title": "台股站穩3萬9卻沒量？縮到4584億元「一年次低」 名師：外資散戶準備放假了股市",
-      "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxQeFpPWDhUMFdhUjloREJ4Z2lzMjM5bEFUbWFWbmR2NUhsempkbEhVZ3I4Q1FVdzBXM0NKbVlEWk9fLXVCZFhSYVpQOXVkbVpXVFJYUklSMlpjNi04SWJkTHMtZ0VURmxVS3AxVWU0U1NNM1M2endmYS11TE9uODJJQ1Mwa1NkQVB3VTV5X0ZZN2gxeUxkelJTb2phYmV6Ri1OV2hqMTRjcHNSLVJjaU1mN2lrQS1FNkQtSkpEUHdCdUFDZFZJdHc3N2R1Q3dlTVdsNFd4TWtVaE9KZkpVZzhPM3lKc0Z5ZU1USFNOVGRJVW1iUHgtZUFET3lHMlc0WVA3X0otUEVVakU4Z09qdEkyNkpsTlZJTWk0Z1NyUWEtR21TSDY2UzdHZ3ZEU0pSY2JUX2RiMjdrcmstYlJJb3hRNERLTTEzX3dZcVdxY0tNMGtNQnoxVHBaNWJvUS1hUGd6RmdrUFkyeWxUOGRsemtMX2ZzdDY1dk1ONllQbUdzVzBMZExLbEJwc0xjVWpmTWk5ejNvcDFtT0U3NHBrVkl4eUlvdkx5Z0EyclFUd05hS25uRm1xTXp2LVFhZmlBQ3hPWWd6V1RhZVEzODhXamY3NXQ4OExydVJG?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 05:55:05 GMT"
+      "title": "以為台股閉眼買都賺！他3個月虧近1500萬刪App 嘆當沖、波段都賠：和反彈無關了股市",
+      "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxORzlvLXBrYkxNWnJvVndYRzRMamphQUl3Zm9hbHVOVHkzNkhQLVQyZ3ZhdTF1M01RZ0FUV2hxOXNRSWxBMDFzejFobU1mR29lR1EyX3VSdW82Q1c3alpRRkNXMVRPZkFtNVRhNHpJUVpLLXdVR3dKWmp2Uy1SU051WWlJQVJlbVlrRUxaTnVtandnQjIyamFqM1hTZGlMMUs4TTVMWDVPRVh5eG9MenlFaUh2NmdIV0M2aVlsUUtRaXhGekYyX0ZOTUlYWXQxcGxuUzkwUWIzVE9Pdm1iZUFZYlBnTTNnUUlic2pCSlZpY1hpal90VWFKcVpMelZfYUdqZTFGR2VpYXJoa1NYNlB0YnR0MDlTOFZodlBBMEEyQURFbFMwejZtT3lZX1A3eFR5UFc5ZU9DRWUxeXRBZzNrS3dJUF9Xckl1VklLcjZBV0dEdU1TamcwUEp0QVBTeXFDNGI1N2J3c2wwRFpXX1MzS0UxeE5iZC1qSDlFa0w2dmtwYnhPYkVsN0JsMkhmMUU5T3VBbC02eEItbFJxbVdBT2w0VnI3R2ZlUGZuV0w0MlNmMEhLR1BYUmE1SERZZlZ5em9LdEEzNA?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 08:27:00 GMT"
     }
   ]
 }
